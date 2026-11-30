@@ -1741,7 +1741,7 @@
   "40247": {
    "school_name": "Peregrine",
    "website": "http://www.peregrine.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.peregrine.tas.edu.au/fees/",
@@ -1750,12 +1750,29 @@
    "crawl": {
     "pages": 4,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, full fee for the first child; child_2/3 are the published full fees for the second and third-and-later child (lower income-tested fees are also published)",
+    "by_year": [
+     {
+      "years": "P-10",
+      "tuition": 5120,
+      "child_2": 4608,
+      "child_3": 2560
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.peregrine.tas.edu.au/wp-content/uploads/2026/11/2027-Fees-and-Parent-Contribution-at-Peregrine.pdf"
    }
   },
   "40250": {
    "school_name": "St Brendan-Shaw College",
    "website": "http://www.sbsc.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sbsc.tas.edu.au/enrolments/fees-and-finance"
@@ -1763,12 +1780,34 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (compulsory year-level levies listed separately)",
+    "by_year": [
+     {
+      "years": "7-8",
+      "tuition": 4247
+     },
+     {
+      "years": "9-10",
+      "tuition": 4419
+     },
+     {
+      "years": "11-12",
+      "tuition": 4585
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sbsc.tas.edu.au/enrolments/fees-and-finance"
    }
   },
   "40251": {
    "school_name": "St Patrick's College",
    "website": "http://www.stpatricks.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpatricks.tas.edu.au/enrolments/school-fees",
@@ -1779,12 +1818,27 @@
    "crawl": {
     "pages": 12,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "7-12",
+      "tuition": 5280
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stpatricks.tas.edu.au/enrolments/school-fees",
+    "discount": "Family discount per student: 10% with 3 children in Catholic schools, 20% with 4 (or 3 at the college), 30% with 5 or more (or 4 at the college)."
    }
   },
   "40252": {
    "school_name": "Marist Regional College",
    "website": "http://www.mrc.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.mrc.tas.edu.au/enrolments/fees-financial-support"
@@ -1792,12 +1846,31 @@
    "crawl": {
     "pages": 6,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "7-10",
+      "tuition": 4340
+     },
+     {
+      "years": "11-12",
+      "tuition": 4650
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.mrc.tas.edu.au/enrolments/fees-financial-support",
+    "discount": "Tasmanian Catholic family discount: 10% off tuition for each child with 3 children enrolled, 20% with 4, 30% with 5 or more."
    }
   },
   "40257": {
    "school_name": "Calvin Christian School",
    "website": "http://www.calvin.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.calvin.tas.edu.au/fees",
@@ -1806,12 +1879,39 @@
    "crawl": {
     "pages": 12,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one student",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 5495
+     },
+     {
+      "years": "3-6",
+      "tuition": 5861
+     },
+     {
+      "years": "7-10",
+      "tuition": 7414
+     },
+     {
+      "years": "11-12",
+      "tuition": 7414
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/67036824125d811700501da7/t/6a75018be94d480a7b19c7d6/1786053003476/Fees+Tuition+Calvin+2027.pdf",
+    "notes": "Christian Schools Tasmania publishes family discounts on page two of the schedule."
    }
   },
   "40259": {
    "school_name": "Sunrise Christian School Fullarton",
    "website": "http://www.sunrise.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sunrise.sa.edu.au/fullarton/enrolment/fees",
@@ -1823,6 +1923,29 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (includes IT, camps and excursions levies, stationery and books)",
+    "by_year": [
+     {
+      "years": "R-3",
+      "tuition": 6420
+     },
+     {
+      "years": "4-5",
+      "tuition": 6730
+     },
+     {
+      "years": "6",
+      "tuition": 6890
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sunrise.sa.edu.au/uploads/2027FeeScheduleMetro.pdf",
+    "discount": "Sibling discount across Sunrise Christian School and Temple Christian College: 20% with 2 students, 30% with 3, 40% with 4, 5th and later students free."
    }
   },
   "40262": {
@@ -1884,7 +2007,7 @@
   "40270": {
    "school_name": "Emmanuel Christian School",
    "website": "http://www.cst.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.cst.tas.edu.au/tuition-fees",
@@ -1896,12 +2019,35 @@
    "crawl": {
     "pages": 7,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one student",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 4339
+     },
+     {
+      "years": "3-6",
+      "tuition": 4628
+     },
+     {
+      "years": "7-10",
+      "tuition": 5785
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/66fb90c256f32a023f82d27e/t/68b67321a8be346081fd00c6/1756787489265/Fees+Tuition+Emmanuel+2026.pdf",
+    "notes": "Christian Schools Tasmania publishes family discounts on page two of the schedule."
    }
   },
   "40271": {
    "school_name": "Northern Christian School",
    "website": "https://www.northern.tas.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.northern.tas.edu.au/fees",
@@ -1910,12 +2056,31 @@
    "crawl": {
     "pages": 8,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one student",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 3709
+     },
+     {
+      "years": "3-6",
+      "tuition": 3956
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/5aa8af18266c07fe6b4909a9/t/6a86482e1c42837eca3baeec/1787185198375/Fees+Tuition+Northern+2027.pdf",
+    "notes": "Christian Schools Tasmania publishes family discounts on page two of the schedule."
    }
   },
   "40272": {
    "school_name": "Channel Christian School",
    "website": "http://www.cst.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.cst.tas.edu.au/tuition-fees",
@@ -1927,12 +2092,31 @@
    "crawl": {
     "pages": 7,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one student",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 4913
+     },
+     {
+      "years": "3-6",
+      "tuition": 5241
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/66bd91d3cd168565032367e4/t/68b66726752b1e0137f60c8b/1756784422108/Fees+Tuition+Channel+2026.pdf",
+    "notes": "Christian Schools Tasmania publishes family discounts on page two of the schedule."
    }
   },
   "40273": {
    "school_name": "Australian Christian College - Hobart",
    "website": "https://www.acc.edu.au/hobart/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.acc.edu.au/hobart/fees/"
@@ -1940,6 +2124,29 @@
    "crawl": {
     "pages": 3,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual fee for the first child; child_2/3 are the published fees for the second and third child; no fee from the fourth child",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 3660,
+      "child_2": 3220,
+      "child_3": 2560
+     },
+     {
+      "years": "7-10",
+      "tuition": 4000,
+      "child_2": 3520,
+      "child_3": 2800
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.acc.edu.au/hobart/fees/"
    }
   },
   "40275": {
@@ -2064,7 +2271,7 @@
   "40318": {
    "school_name": "Sunrise Christian School Marion",
    "website": "https://sunrise.sa.edu.au/marion/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sunrise.sa.edu.au/fullarton/enrolment/fees",
@@ -2076,6 +2283,37 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (includes IT and laptop hire, camps, Middle School levy, stationery and books)",
+    "by_year": [
+     {
+      "years": "R-3",
+      "tuition": 6420
+     },
+     {
+      "years": "4-5",
+      "tuition": 6730
+     },
+     {
+      "years": "6",
+      "tuition": 6890
+     },
+     {
+      "years": "7",
+      "tuition": 7432
+     },
+     {
+      "years": "8-9",
+      "tuition": 8512
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://sunrise.sa.edu.au/uploads/2027FeeScheduleMarion.pdf",
+    "discount": "Sibling discount across Sunrise Christian School and Temple Christian College: 20% with 2 students, 30% with 3, 40% with 4, 5th and later students free."
    }
   },
   "40331": {
@@ -2090,7 +2328,7 @@
   "40332": {
    "school_name": "Daramalan College",
    "website": "http://www.daramalan.act.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.daramalan.act.edu.au/fee-schedule/",
@@ -2099,12 +2337,34 @@
    "crawl": {
     "pages": 10,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition plus levy per student (the school publishes term amounts and a yearly total; P&F levy excluded)",
+    "by_year": [
+     {
+      "years": "7-8",
+      "total": 13884
+     },
+     {
+      "years": "9-10",
+      "total": 14844
+     },
+     {
+      "years": "11-12",
+      "total": 16320
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.daramalan.act.edu.au/fee-schedule/"
    }
   },
   "40333": {
    "school_name": "Marist College Canberra",
    "website": "http://www.maristc.act.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://media.digistormhosting.com.au/mcc-au-act-102-website-2025/documents/2027-School-Fee-Schedule-Final.pdf?v=1795135831"
@@ -2112,12 +2372,116 @@
    "crawl": {
     "pages": 12,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total is tuition plus general levy (a $1,462 capital levy per family is added on top)",
+    "by_year": [
+     {
+      "years": "4",
+      "tuition": 11940,
+      "total": 13736
+     },
+     {
+      "years": "5",
+      "tuition": 11940,
+      "total": 13921
+     },
+     {
+      "years": "6",
+      "tuition": 11940,
+      "total": 14032
+     },
+     {
+      "years": "7",
+      "tuition": 15378,
+      "total": 17676
+     },
+     {
+      "years": "8",
+      "tuition": 15378,
+      "total": 17713
+     },
+     {
+      "years": "9",
+      "tuition": 15378,
+      "total": 18269
+     },
+     {
+      "years": "10",
+      "tuition": 15378,
+      "total": 19178
+     },
+     {
+      "years": "11",
+      "tuition": 17728,
+      "total": 19687
+     },
+     {
+      "years": "12",
+      "tuition": 17728,
+      "total": 19953
+     }
+    ],
+    "other_compulsory": "Capital levy $1,462 per family",
+    "source": "school_website",
+    "source_url": "https://media.digistormhosting.com.au/mcc-au-act-102-website-2025/documents/2027-School-Fee-Schedule-Final.pdf?v=1795135831",
+    "components": [
+     {
+      "name": "General levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "4",
+        "amount": 1796
+       },
+       {
+        "years": "5",
+        "amount": 1981
+       },
+       {
+        "years": "6",
+        "amount": 2092
+       },
+       {
+        "years": "7",
+        "amount": 2298
+       },
+       {
+        "years": "8",
+        "amount": 2335
+       },
+       {
+        "years": "9",
+        "amount": 2891
+       },
+       {
+        "years": "10",
+        "amount": 3800
+       },
+       {
+        "years": "11",
+        "amount": 1959
+       },
+       {
+        "years": "12",
+        "amount": 2225
+       }
+      ]
+     },
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 1462
+     }
+    ]
    }
   },
   "40334": {
    "school_name": "St Edmund's College Canberra",
    "website": "https://sec.act.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sec.act.edu.au/enrolments/college-fees/",
@@ -2126,12 +2490,111 @@
    "crawl": {
     "pages": 11,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the general levy",
+    "by_year": [
+     {
+      "years": "4",
+      "tuition": 5200,
+      "total": 8550
+     },
+     {
+      "years": "5",
+      "tuition": 5200,
+      "total": 8650
+     },
+     {
+      "years": "6",
+      "tuition": 6900,
+      "total": 10500
+     },
+     {
+      "years": "7",
+      "tuition": 7500,
+      "total": 11325
+     },
+     {
+      "years": "8",
+      "tuition": 9100,
+      "total": 12800
+     },
+     {
+      "years": "9",
+      "tuition": 9100,
+      "total": 13400
+     },
+     {
+      "years": "10",
+      "tuition": 9900,
+      "total": 14500
+     },
+     {
+      "years": "11",
+      "tuition": 10700,
+      "total": 14600
+     },
+     {
+      "years": "12",
+      "tuition": 10700,
+      "total": 15000
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://sec.act.edu.au/wp-content/uploads/2025/12/2026-Schedule-of-Fees-4.pdf",
+    "components": [
+     {
+      "name": "General levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "4",
+        "amount": 3350
+       },
+       {
+        "years": "5",
+        "amount": 3450
+       },
+       {
+        "years": "6",
+        "amount": 3600
+       },
+       {
+        "years": "7",
+        "amount": 3825
+       },
+       {
+        "years": "8",
+        "amount": 3700
+       },
+       {
+        "years": "9",
+        "amount": 4300
+       },
+       {
+        "years": "10",
+        "amount": 4600
+       },
+       {
+        "years": "11",
+        "amount": 3900
+       },
+       {
+        "years": "12",
+        "amount": 4300
+       }
+      ]
+     }
+    ]
    }
   },
   "40343": {
    "school_name": "Araluen Christian College",
    "website": "http://www.acc.nt.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://acc.nt.edu.au/community/enrolment/fee-schedule/",
@@ -2142,12 +2605,58 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published amounts for the second (35% off), third (75% off) and fourth-and-later (90% off) child",
+    "by_year": [
+     {
+      "years": "1-4",
+      "tuition": 4640,
+      "child_2": 3016,
+      "child_3": 1160,
+      "child_4": 464
+     },
+     {
+      "years": "5-6",
+      "tuition": 4800,
+      "child_2": 3120,
+      "child_3": 1200,
+      "child_4": 480
+     },
+     {
+      "years": "7-8",
+      "tuition": 6840,
+      "child_2": 4446,
+      "child_3": 1710,
+      "child_4": 684
+     },
+     {
+      "years": "9",
+      "tuition": 7190,
+      "child_2": 4673.5,
+      "child_3": 1797.5,
+      "child_4": 719
+     },
+     {
+      "years": "10",
+      "tuition": 8470,
+      "child_2": 5505.5,
+      "child_3": 2117.5,
+      "child_4": 847
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://acc.nt.edu.au/wp-content/uploads/sites/3/2026/09/ACC-2027-Fees.pdf"
    }
   },
   "40344": {
    "school_name": "Holy Family Catholic Primary School",
    "website": "http://www.holyfamilynt.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.holyfamilynt.catholic.edu.au/fees-and-levies.html",
@@ -2158,6 +2667,20 @@
    "crawl": {
     "pages": 10,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 2432
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.holyfamilynt.catholic.edu.au/uploads/6/9/1/3/6913181/2027_domestic_school_fee_schedule_2027_holy_family.pdf"
    }
   },
   "40345": {
@@ -2180,7 +2703,7 @@
   "40346": {
    "school_name": "O'Loughlin Catholic College",
    "website": "http://www.oloughlin.nt.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.oloughlin.nt.edu.au/enrolments/college-fee-structure-process/",
@@ -2189,12 +2712,30 @@
    "crawl": {
     "pages": 11,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "7-9",
+      "tuition": 6450
+     },
+     {
+      "years": "10-12",
+      "tuition": 6950
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://os-data-2.s3-ap-southeast-2.amazonaws.com/oloughlin/bundle6/secondary_domestic_school_fee_schedule_2027_final.pdf"
    }
   },
   "40347": {
    "school_name": "Our Lady of the Sacred Heart Catholic College",
    "website": "http://www.olshalice.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olshalice.catholic.edu.au/enrolment/college-fees/",
@@ -2204,12 +2745,34 @@
    "crawl": {
     "pages": 15,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-4",
+      "tuition": 3910
+     },
+     {
+      "years": "5-8",
+      "tuition": 5750
+     },
+     {
+      "years": "9-12",
+      "tuition": 7200
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://s3-ap-southeast-2.amazonaws.com/os-data-2/olshalicesprings/documents/school_fee_as_2027.pdf"
    }
   },
   "40348": {
    "school_name": "Sacred Heart Catholic Primary School",
    "website": "https://www.shpsnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://shpsnt.catholic.edu.au/home-default/enrolment-procedures/fees-and-levies/",
@@ -2218,12 +2781,26 @@
    "crawl": {
     "pages": 11,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 2673
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://shpsnt.catholic.edu.au/wp-content/uploads/2026/07/School-Fees-Schedule-2026-SH.pdf"
    }
   },
   "40349": {
    "school_name": "St Francis of Assisi Catholic Primary School",
    "website": "http://www.sfasnt.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sfasnt.catholic.edu.au/early-learning-centre/hours-of-operation-and-fees/",
@@ -2232,12 +2809,26 @@
    "crawl": {
     "pages": 8,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 2261
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sfasnt.catholic.edu.au/wp-content/uploads/2026/10/St-Francis-of-Assisi-Catholic-Primary-School-Fee-Schedule-2027.pdf"
    }
   },
   "40350": {
    "school_name": "St John's Catholic College",
    "website": "http://www.stjohnsnt.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://os-data-2.s3-ap-southeast-2.amazonaws.com/stjohnsnt-catholic/bundle26/2027_school_fees.pdf"
@@ -2245,12 +2836,30 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "total annual fee per student including operational levy (domestic)",
+    "by_year": [
+     {
+      "years": "7-9",
+      "total": 4507
+     },
+     {
+      "years": "10-12",
+      "total": 5986
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://os-data-2.s3-ap-southeast-2.amazonaws.com/stjohnsnt-catholic/bundle26/2027_school_fees.pdf"
    }
   },
   "40351": {
    "school_name": "St Joseph's Catholic College",
    "website": "https://www.stjoeys.college/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjoeys.college/policies-fees-forms"
@@ -2258,12 +2867,38 @@
    "crawl": {
     "pages": 6,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 2783
+     },
+     {
+      "years": "7-9",
+      "tuition": 4660
+     },
+     {
+      "years": "10",
+      "tuition": 5730
+     },
+     {
+      "years": "11-12",
+      "tuition": 6096
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjoeys.college/_d/2117"
    }
   },
   "40352": {
    "school_name": "St Mary's Catholic Primary School",
    "website": "http://www.stmarysnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stmarysnt.catholic.edu.au/primary-school/enrolment-fees/",
@@ -2275,6 +2910,20 @@
    "crawl": {
     "pages": 8,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "Annual school fee per student (includes tuition, operational, resource and building levies)",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 2700
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stmarysnt.catholic.edu.au/wp-content/uploads/2026/09/Primary-School-Fee-2027-2.pdf"
    }
   },
   "40353": {
@@ -2300,7 +2949,7 @@
   "40356": {
    "school_name": "Muirden Senior College",
    "website": "http://www.muirden.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://muirden.sa.edu.au/fees/"
@@ -2308,6 +2957,22 @@
    "crawl": {
     "pages": 3,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "billing_unit": "per_student",
+    "basis": "annual tuition per full-time student",
+    "by_year": [
+     {
+      "years": "11-12",
+      "tuition": 10500
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://muirden.sa.edu.au/fees/",
+    "concession": "Students eligible for a school card pay $3,500."
    }
   },
   "40357": {
@@ -3136,7 +3801,7 @@
   "40630": {
    "school_name": "Guilford Young College",
    "website": "http://www.gyc.tas.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.gyc.tas.edu.au/fees",
@@ -3145,6 +3810,20 @@
    "crawl": {
     "pages": 6,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one student",
+    "by_year": [
+     {
+      "years": "11-12",
+      "tuition": 6760
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.gyc.tas.edu.au/fees"
    }
   },
   "40644": {
@@ -3375,7 +4054,7 @@
   "40700": {
    "school_name": "University Senior College at Adelaide University - Jordan Campus",
    "website": "http://www.usc.adelaide.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://adelaide.edu.au/study/how-to-apply/entry-requirements/non-tuition-fees/",
@@ -3387,6 +4066,28 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the services fee",
+    "by_year": [
+     {
+      "years": "10-12",
+      "tuition": 13490,
+      "total": 15860
+     }
+    ],
+    "other_compulsory": "Services fee $2,370 a year",
+    "source": "school_website",
+    "source_url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/university-senior-college/pdfs/usc-tuition-fees-schedule-2027.pdf",
+    "components": [
+     {
+      "name": "Services fee",
+      "unit": "per_student",
+      "amount": 2370
+     }
+    ]
    }
   },
   "40701": {
@@ -3624,7 +4325,7 @@
   "40783": {
    "school_name": "St Patrick's Technical College",
    "website": "http://www.stpatstech.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://stpatstech.sa.edu.au/fees/",
@@ -3633,6 +4334,28 @@
    "crawl": {
     "pages": 9,
     "errors": 1
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per full-time campus-based student; total adds the resource fee",
+    "by_year": [
+     {
+      "years": "10-12",
+      "tuition": 4275,
+      "total": 4660
+     }
+    ],
+    "other_compulsory": "Resource fee $385 a year",
+    "source": "school_website",
+    "source_url": "https://stpatstech.sa.edu.au/wp-content/uploads/2026/02/SPTC-Fee-Schedule.pdf",
+    "components": [
+     {
+      "name": "Resource fee",
+      "unit": "per_student",
+      "amount": 385
+     }
+    ]
    }
   },
   "40789": {
@@ -5154,7 +5877,7 @@
   "40958": {
    "school_name": "Good Shepherd Lutheran College",
    "website": "https://www.goodshepherd.nt.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.goodshepherd.nt.edu.au/enrol/fees",
@@ -5164,12 +5887,56 @@
    "crawl": {
     "pages": 10,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; Year 6 total adds the Canberra trip",
+    "by_year": [
+     {
+      "years": "T-2",
+      "tuition": 4470
+     },
+     {
+      "years": "3",
+      "tuition": 4530
+     },
+     {
+      "years": "4-5",
+      "tuition": 4730
+     },
+     {
+      "years": "6",
+      "tuition": 5902,
+      "total": 7502
+     },
+     {
+      "years": "7",
+      "tuition": 7516
+     },
+     {
+      "years": "8-9",
+      "tuition": 9156
+     },
+     {
+      "years": "10",
+      "tuition": 9190
+     },
+     {
+      "years": "11-12",
+      "tuition": 8736
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://media.digistormhosting.com.au/gslc-au-nt-1564-website-2025/content/2027-T-12-Fees.pdf?v=1794268166",
+    "sibling": "Sibling discounts on tuition: 15% for the second child, 30% for the third, 60% for the fourth."
    }
   },
   "40960": {
    "school_name": "Nazareth Catholic College - Flinders Park Campus",
    "website": "https://www.nazareth.org.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.nazareth.org.au/enrolment/fees/"
@@ -5177,6 +5944,40 @@
    "crawl": {
     "pages": 12,
     "errors": 1
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student (full fee; a half fee applies to school card holders)",
+    "by_year": [
+     {
+      "years": "R-5",
+      "tuition": 2840
+     },
+     {
+      "years": "6",
+      "tuition": 3050
+     },
+     {
+      "years": "7",
+      "tuition": 6090
+     },
+     {
+      "years": "8-9",
+      "tuition": 6900
+     },
+     {
+      "years": "10",
+      "tuition": 7940
+     },
+     {
+      "years": "11-12",
+      "tuition": 8130
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.nazareth.org.au/wp-content/uploads/2026/11/College-Financial-Information-2027-Final-for-website-release-date-20-November-2026.pdf"
    }
   },
   "40961": {
@@ -5209,7 +6010,7 @@
   "40963": {
    "school_name": "St Aloysius Catholic College",
    "website": "http://www.staloysius.tas.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.staloysius.tas.edu.au/college-fees",
@@ -5221,6 +6022,39 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (Year 6 includes a $1,500 camp)",
+    "by_year": [
+     {
+      "years": "P-4",
+      "tuition": 3100
+     },
+     {
+      "years": "5",
+      "tuition": 3600
+     },
+     {
+      "years": "6-8",
+      "tuition": 5150
+     },
+     {
+      "years": "9-12",
+      "tuition": 5900
+     }
+    ],
+    "other_compulsory": "Capital levy $320 per family per year",
+    "source": "school_website",
+    "source_url": "https://www.staloysius.tas.edu.au/_file/media/16360/2026_schedule_of_fees.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 320
+     }
+    ]
    }
   },
   "40964": {
@@ -5244,7 +6078,7 @@
   "40966": {
    "school_name": "Pinnacle College - Elizabeth East Campus",
    "website": "http://www.pinnacle.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://pinnacle.sa.edu.au/wp-content/uploads/2026/10/Pinnacle-2027-Fee-Schedule_Final.pdf"
@@ -5252,6 +6086,38 @@
    "crawl": {
     "pages": 4,
     "errors": 1
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3239,
+      "child_2": 2753,
+      "child_3": 2267,
+      "child_4": 810
+     },
+     {
+      "years": "7-10",
+      "tuition": 4049,
+      "child_2": 3442,
+      "child_3": 2834,
+      "child_4": 1012
+     },
+     {
+      "years": "11-12",
+      "tuition": 4874,
+      "child_2": 4143,
+      "child_3": 3412,
+      "child_4": 1218
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://pinnacle.sa.edu.au/wp-content/uploads/2026/10/Pinnacle-2027-Fee-Schedule_Final.pdf"
    }
   },
   "40967": {
@@ -85715,7 +86581,7 @@
   "49686": {
    "school_name": "Catherine McAuley School",
    "website": "http://www.cms.catholic.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://cms.catholic.edu.au/enrolment/fees-finance"
@@ -85723,12 +86589,30 @@
    "crawl": {
     "pages": 10,
     "errors": 5
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (full fee; lower income fee also published)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1500,
+      "child_2": 1275,
+      "child_3": 900
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cms.catholic.edu.au/enrolment/fees-finance",
+    "sibling": "No fee for the fourth child."
    }
   },
   "49687": {
    "school_name": "St Francis Xavier's Regional Catholic School",
    "website": "http://www.sfx.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sfx.catholic.edu.au/enrolment/school-fees",
@@ -85739,6 +86623,24 @@
    "crawl": {
     "pages": 10,
     "errors": 6
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (full fee)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3300,
+      "child_2": 2440,
+      "child_3": 1915,
+      "child_4": 835
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sfx.catholic.edu.au/__files/f/28630/2026_School_Fees__Charges_Information.pdf"
    }
   },
   "49688": {
@@ -85755,7 +86657,7 @@
   "49689": {
    "school_name": "Gleeson College",
    "website": "http://www.gleeson.sa.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://gleeson.catholic.edu.au/fees/",
@@ -85765,12 +86667,42 @@
    "crawl": {
     "pages": 8,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (low income fee also published)",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 5050
+     },
+     {
+      "years": "8",
+      "tuition": 7860
+     },
+     {
+      "years": "9",
+      "tuition": 8620
+     },
+     {
+      "years": "10",
+      "tuition": 8900
+     },
+     {
+      "years": "11-12",
+      "tuition": 9330
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://gleeson.catholic.edu.au/wp-content/uploads/2026/04/Gleeson-College-2026-Fee-Information.pdf"
    }
   },
   "49690": {
    "school_name": "St Columba College",
    "website": "http://www.stcolumba.com.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stcolumba.sa.edu.au/enrolment/school-fees",
@@ -85780,6 +86712,47 @@
    "crawl": {
     "pages": 10,
     "errors": 6
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no charge for the fourth and later child)",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 3300,
+      "child_2": 2310,
+      "child_3": 1320
+     },
+     {
+      "years": "3-6",
+      "tuition": 3600,
+      "child_2": 2520,
+      "child_3": 1440
+     },
+     {
+      "years": "7",
+      "tuition": 4100,
+      "child_2": 2870,
+      "child_3": 1640
+     },
+     {
+      "years": "8-9",
+      "tuition": 4900,
+      "child_2": 3430,
+      "child_3": 1960
+     },
+     {
+      "years": "10-12",
+      "tuition": 5800,
+      "child_2": 4060,
+      "child_3": 2320
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "eBook licence $180 (Years 6-12); camps by year level",
+    "source": "school_website",
+    "source_url": "https://www.stcolumba.sa.edu.au/files/66448/2027_Fee_Schedule.pdf"
    }
   },
   "49691": {
@@ -85811,7 +86784,7 @@
   "49693": {
    "school_name": "Blackfriars Priory School",
    "website": "https://blackfriars.sa.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://blackfriars.sa.edu.au/enrol/fees/",
@@ -85820,12 +86793,62 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (covers tuition and educational materials)",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 4830
+     },
+     {
+      "years": "3",
+      "tuition": 7040
+     },
+     {
+      "years": "4",
+      "tuition": 7440
+     },
+     {
+      "years": "5-6",
+      "tuition": 7890
+     },
+     {
+      "years": "7",
+      "tuition": 10160
+     },
+     {
+      "years": "8",
+      "tuition": 12500
+     },
+     {
+      "years": "9",
+      "tuition": 12200
+     },
+     {
+      "years": "10",
+      "tuition": 12080
+     },
+     {
+      "years": "11",
+      "tuition": 12100
+     },
+     {
+      "years": "12",
+      "tuition": 12440
+     }
+    ],
+    "other_compulsory": "Capital levy $451",
+    "source": "school_website",
+    "source_url": "https://blackfriars.sa.edu.au/wp-content/uploads/2026/01/2026SchoolFeesSchedule.pdf"
    }
   },
   "49694": {
    "school_name": "Christian Brothers College - Senior Campus",
    "website": "http://www.cbc.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.cbc.sa.edu.au/fees/",
@@ -85834,12 +86857,42 @@
    "crawl": {
     "pages": 11,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 5383
+     },
+     {
+      "years": "3-6",
+      "tuition": 7802
+     },
+     {
+      "years": "7",
+      "tuition": 9738
+     },
+     {
+      "years": "8-9",
+      "tuition": 11490
+     },
+     {
+      "years": "10-12",
+      "tuition": 12596
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.cbc.sa.edu.au/fees/"
    }
   },
   "49695": {
    "school_name": "St Mary's Memorial School",
    "website": "http://www.stmarmem.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://stmarmem.catholic.edu.au/enrolment/school-fees"
@@ -85847,12 +86900,27 @@
    "crawl": {
     "pages": 8,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for one child (lower income fee also published)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3900
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://stmarmem.catholic.edu.au/enrolment/school-fees",
+    "sibling": "Per-child fee falls with family size: $3,471 each with 2 children ($6,942 total), $3,198 each with 3 ($9,594), $2,925 each with 4 ($11,700)."
    }
   },
   "49696": {
    "school_name": "Dominican School",
    "website": "http://www.dominican.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.dominican.catholic.edu.au/enrolment/school-fees",
@@ -85861,12 +86929,30 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2780,
+      "child_2": 1807,
+      "child_3": 1251,
+      "child_4": 556
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.dominican.catholic.edu.au/enrolment/school-fees"
    }
   },
   "49698": {
    "school_name": "Kildare College",
    "website": "http://www.kildare.catholic.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.kildare.catholic.edu.au/enrolment/fees",
@@ -85875,12 +86961,31 @@
    "crawl": {
     "pages": 12,
     "errors": 4
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition and resource fee per student (standard fee)",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 3500
+     },
+     {
+      "years": "8-12",
+      "tuition": 5500
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.kildare.catholic.edu.au/__files/f/48889/1._2026_Tuition_and_Resource_Fee_Structure.pdf",
+    "sibling": "Sibling discounts at the college: 10% for the 2nd sibling, 40% for the 3rd, 70% for the 4th (not for Year 7)."
    }
   },
   "49699": {
    "school_name": "Loreto College",
    "website": "http://www.loreto.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.loreto.sa.edu.au/enrolment/fees/",
@@ -85889,12 +86994,78 @@
    "crawl": {
     "pages": 15,
     "errors": 1
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the compulsory fixed or resource fee",
+    "by_year": [
+     {
+      "years": "R-1",
+      "tuition": 9020,
+      "total": 14890
+     },
+     {
+      "years": "2",
+      "tuition": 9980,
+      "total": 15850
+     },
+     {
+      "years": "3",
+      "tuition": 10225,
+      "total": 16240
+     },
+     {
+      "years": "4",
+      "tuition": 11355,
+      "total": 17370
+     },
+     {
+      "years": "5",
+      "tuition": 12525,
+      "total": 18540
+     },
+     {
+      "years": "6",
+      "tuition": 12710,
+      "total": 19625
+     },
+     {
+      "years": "7",
+      "tuition": 13365,
+      "total": 20280
+     },
+     {
+      "years": "8",
+      "tuition": 14365,
+      "total": 21280
+     },
+     {
+      "years": "9",
+      "tuition": 14900,
+      "total": 21815
+     },
+     {
+      "years": "10",
+      "tuition": 15925,
+      "total": 22840
+     },
+     {
+      "years": "11-12",
+      "tuition": 17115,
+      "total": 24030
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.loreto.sa.edu.au/app/uploads/2026/11/Loreto-College-Domestic-Fee-Schedule-2027.pdf",
+    "sibling": "Tuition reductions: 15% for the second child, 30% for the third, 60% for the fourth and later."
    }
   },
   "49700": {
    "school_name": "Tenison Woods College",
    "website": "http://www.tenison.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.tenison.catholic.edu.au/enrolment/fees",
@@ -85903,12 +87074,39 @@
    "crawl": {
     "pages": 14,
     "errors": 2
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual basic tuition per student (non school card)",
+    "by_year": [
+     {
+      "years": "R-5",
+      "tuition": 3400
+     },
+     {
+      "years": "6-7",
+      "tuition": 4260
+     },
+     {
+      "years": "8-9",
+      "tuition": 4870
+     },
+     {
+      "years": "10-12",
+      "tuition": 5300
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.tenison.catholic.edu.au/files/45408500/Fee_Schedule_2027.pdf",
+    "sibling": "Each student pays 10% less with 2 children enrolled and 25% less with 3; school card holders pay half."
    }
   },
   "49702": {
    "school_name": "Mercedes College",
    "website": "http://www.mercedes.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.mercedes.catholic.edu.au/fees/",
@@ -85917,6 +87115,81 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the compulsory fixed or resource fee",
+    "by_year": [
+     {
+      "years": "R",
+      "tuition": 12080,
+      "total": 13230
+     },
+     {
+      "years": "1",
+      "tuition": 12080,
+      "total": 13250
+     },
+     {
+      "years": "2",
+      "tuition": 12080,
+      "total": 13400
+     },
+     {
+      "years": "3",
+      "tuition": 13050,
+      "total": 14530
+     },
+     {
+      "years": "4",
+      "tuition": 13050,
+      "total": 14540
+     },
+     {
+      "years": "5",
+      "tuition": 13050,
+      "total": 14610
+     },
+     {
+      "years": "6",
+      "tuition": 15190,
+      "total": 18440
+     },
+     {
+      "years": "7",
+      "tuition": 15190,
+      "total": 16830
+     },
+     {
+      "years": "8",
+      "tuition": 15190,
+      "total": 17200
+     },
+     {
+      "years": "9",
+      "tuition": 15400,
+      "total": 17770
+     },
+     {
+      "years": "10",
+      "tuition": 18080,
+      "total": 20630
+     },
+     {
+      "years": "11",
+      "tuition": 18080,
+      "total": 19870
+     },
+     {
+      "years": "12",
+      "tuition": 18080,
+      "total": 19800
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.mercedes.catholic.edu.au/wp-content/uploads/2026/05/2026_Annual-Fee-Schedule_FA2.pdf"
    }
   },
   "49703": {
@@ -85935,7 +87208,7 @@
   "49704": {
    "school_name": "Our Lady of the Sacred Heart College",
    "website": "http://www.olsh.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olsh.catholic.edu.au/enrol/fees/",
@@ -85944,12 +87217,13 @@
    "crawl": {
     "pages": 15,
     "errors": 0
-   }
+   },
+   "note": "Only the international student fee schedule is published among the pages fetched; no domestic fees found."
   },
   "49705": {
    "school_name": "Rostrevor College",
    "website": "http://www.rostrevor.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.rostrevor.sa.edu.au/enrolments/fees",
@@ -85958,12 +87232,50 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student",
+    "by_year": [
+     {
+      "years": "R",
+      "tuition": 4990
+     },
+     {
+      "years": "1-2",
+      "tuition": 6490
+     },
+     {
+      "years": "3-4",
+      "tuition": 7990
+     },
+     {
+      "years": "5-6",
+      "tuition": 9490
+     },
+     {
+      "years": "7",
+      "tuition": 9990
+     },
+     {
+      "years": "8-9",
+      "tuition": 12490
+     },
+     {
+      "years": "10-12",
+      "tuition": 15490
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cdn.rostrevor.sa.edu.au/assets/documents/2026-Fees-Charges.pdf?v=1764219290"
    }
   },
   "49706": {
    "school_name": "St Aloysius College",
    "website": "https://www.sac.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sac.sa.edu.au/enrolments/school-fees/"
@@ -85971,12 +87283,76 @@
    "crawl": {
     "pages": 14,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (service and IT service fees listed separately)",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 5515
+     },
+     {
+      "years": "3-6",
+      "tuition": 8386
+     },
+     {
+      "years": "7",
+      "tuition": 9265
+     },
+     {
+      "years": "8-9",
+      "tuition": 10738
+     },
+     {
+      "years": "10-12",
+      "tuition": 12137
+     }
+    ],
+    "other_compulsory": "Service fee $779-$986 and IT service fee $575 (Years 3-12) per student",
+    "source": "school_website",
+    "source_url": "https://www.sac.sa.edu.au/enrolments/school-fees/",
+    "components": [
+     {
+      "name": "Service fee",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "R-2",
+        "amount": 779
+       },
+       {
+        "years": "3-6",
+        "amount": 828
+       },
+       {
+        "years": "7-9",
+        "amount": 908
+       },
+       {
+        "years": "10-12",
+        "amount": 986
+       }
+      ]
+     },
+     {
+      "name": "IT service fee",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "3-12",
+        "amount": 575
+       }
+      ]
+     }
+    ]
    }
   },
   "49707": {
    "school_name": "St Dominic's Priory College",
    "website": "http://www.stdominics.sa.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://stdominics.sa.edu.au/enrolment/fees"
@@ -85984,12 +87360,66 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "billing_unit": "per_student",
+    "basis": "total annual fees per student",
+    "by_year": [
+     {
+      "years": "R",
+      "tuition": 6490
+     },
+     {
+      "years": "1-2",
+      "tuition": 7900
+     },
+     {
+      "years": "3",
+      "tuition": 8450
+     },
+     {
+      "years": "4",
+      "tuition": 8580
+     },
+     {
+      "years": "5",
+      "tuition": 9090
+     },
+     {
+      "years": "6",
+      "tuition": 9340
+     },
+     {
+      "years": "7",
+      "tuition": 10060
+     },
+     {
+      "years": "8-10",
+      "tuition": 10720
+     },
+     {
+      "years": "11-12",
+      "tuition": 11710
+     }
+    ],
+    "other_compulsory": "Compulsory capital levy $550 per family per year",
+    "source": "school_website",
+    "source_url": "https://stdominics.sa.edu.au/enrolment/fees",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 550
+     }
+    ]
    }
   },
   "49708": {
    "school_name": "Saint Ignatius' College - Senior School Campus",
    "website": "http://www.ignatius.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://ignatius.sa.edu.au/enrolment/fee-schedule",
@@ -85999,12 +87429,48 @@
    "crawl": {
     "pages": 16,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the compulsory fixed or resource fee",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 9284,
+      "total": 13431
+     },
+     {
+      "years": "3-4",
+      "tuition": 12507,
+      "total": 16654
+     },
+     {
+      "years": "5-6",
+      "tuition": 14048,
+      "total": 18195
+     },
+     {
+      "years": "7-10",
+      "tuition": 16267,
+      "total": 20382
+     },
+     {
+      "years": "11-12",
+      "tuition": 18368,
+      "total": 22483
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cdn.ignatius.sa.edu.au/downloads/2026-Fee-Schedule_Saint-Ignatius-College.pdf",
+    "sibling": "Tuition reductions: 15% for the second child, 30% for the third, 60% for the fourth and later."
    }
   },
   "49709": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjobarmera.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjobarmera.catholic.edu.au/enrolment/school-fees"
@@ -86012,12 +87478,13 @@
    "crawl": {
     "pages": 8,
     "errors": 8
-   }
+   },
+   "note": "Fee page shows 2023 fees only; no current figures among the pages fetched."
   },
   "49710": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjsh.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjsh.catholic.edu.au/enrolment/school-fees",
@@ -86026,12 +87493,31 @@
    "crawl": {
     "pages": 3,
     "errors": 13
+   },
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2500,
+      "child_2": 2250,
+      "child_3": 2000,
+      "child_4": 1750
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sjsh.catholic.edu.au/enrolment/school-fees"
    }
   },
   "49711": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjspl.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjspl.catholic.edu.au/fees/",
@@ -86040,12 +87526,47 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no charge from the fourth child)",
+    "by_year": [
+     {
+      "years": "R-3",
+      "tuition": 3760,
+      "child_2": 3200,
+      "child_3": 2260
+     },
+     {
+      "years": "4-6",
+      "tuition": 4000,
+      "child_2": 3400,
+      "child_3": 2400
+     },
+     {
+      "years": "7-9",
+      "tuition": 5750,
+      "child_2": 4890,
+      "child_3": 3450
+     },
+     {
+      "years": "10-12",
+      "tuition": 5950,
+      "child_2": 5060,
+      "child_3": 3570
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sjspl.catholic.edu.au/wp-content/uploads/2024/01/Fee-Schedule.pdf"
    }
   },
   "49712": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjsr.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjsr.catholic.edu.au/enrolment/school-fees"
@@ -86053,12 +87574,13 @@
    "crawl": {
     "pages": 7,
     "errors": 9
-   }
+   },
+   "note": "Fee page shows 2025 fees only; no 2026 or later figures among the pages fetched."
   },
   "49713": {
    "school_name": "Mary MacKillop College",
    "website": "http://www.marymackillop.sa.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.marymackillop.sa.edu.au/fees",
@@ -86068,6 +87590,33 @@
    "crawl": {
     "pages": 12,
     "errors": 4
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student (not income tested)",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 4500
+     },
+     {
+      "years": "8",
+      "tuition": 6500
+     },
+     {
+      "years": "9",
+      "tuition": 8700
+     },
+     {
+      "years": "10-12",
+      "tuition": 9200
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.marymackillop.sa.edu.au/__files/d/145265/2027_Fee_Schedule.pdf",
+    "sibling": "Internal sibling discount: 11% for the second sibling, 25% for the third and later."
    }
   },
   "49714": {
@@ -86087,7 +87636,7 @@
   "49715": {
    "school_name": "Cabra Dominican College",
    "website": "http://www.cabra.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.cabra.catholic.edu.au/enrolment/fees/",
@@ -86096,12 +87645,38 @@
    "crawl": {
     "pages": 9,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual compulsory fee per student",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 8980
+     },
+     {
+      "years": "8-9",
+      "tuition": 10580
+     },
+     {
+      "years": "10",
+      "tuition": 12480
+     },
+     {
+      "years": "11-12",
+      "tuition": 12780
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.cabra.catholic.edu.au/wp-content/uploads/2026/11/Approved_2027-Cabra-Fees-Guide_Prospectus-Mailout_18Nov26.pdf"
    }
   },
   "49716": {
    "school_name": "St Mary's College",
    "website": "http://www.stmarys.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stmarys.sa.edu.au/enrolment/fees/",
@@ -86110,6 +87685,56 @@
    "crawl": {
     "pages": 15,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition, one child",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 5720
+     },
+     {
+      "years": "3",
+      "tuition": 5780
+     },
+     {
+      "years": "4",
+      "tuition": 6400
+     },
+     {
+      "years": "5",
+      "tuition": 7010
+     },
+     {
+      "years": "6",
+      "tuition": 7620
+     },
+     {
+      "years": "7",
+      "tuition": 9300
+     },
+     {
+      "years": "8",
+      "tuition": 10510
+     },
+     {
+      "years": "9",
+      "tuition": 11120
+     },
+     {
+      "years": "10",
+      "tuition": 11620
+     },
+     {
+      "years": "11-12",
+      "tuition": 11970
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stmarys.sa.edu.au/wp-content/uploads/2026/10/St-Marys-College-Fee-Schedule-2027.pdf"
    }
   },
   "49717": {
@@ -86128,7 +87753,7 @@
   "49718": {
    "school_name": "Star of the Sea School",
    "website": "http://www.star.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.star.catholic.edu.au/enrolment/school-fees"
@@ -86136,6 +87761,21 @@
    "crawl": {
     "pages": 7,
     "errors": 9
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee, one child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3990
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.star.catholic.edu.au/enrolment/school-fees",
+    "sibling": "Family totals: $7,182 for 2 children, $9,576 for 3, $11,176 for 4."
    }
   },
   "49719": {
@@ -86150,7 +87790,7 @@
   "49720": {
    "school_name": "St Michael's College - Secondary Campus",
    "website": "http://www.smc.sa.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://smc.sa.edu.au/enrolment/fee-structure/",
@@ -86159,12 +87799,50 @@
    "crawl": {
     "pages": 7,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (building fund levy charged per family)",
+    "by_year": [
+     {
+      "years": "R-3",
+      "tuition": 6440
+     },
+     {
+      "years": "4-6",
+      "tuition": 7907
+     },
+     {
+      "years": "7-9",
+      "tuition": 11186
+     },
+     {
+      "years": "10",
+      "tuition": 11885
+     },
+     {
+      "years": "11-12",
+      "tuition": 12584
+     }
+    ],
+    "other_compulsory": "Building fund levy $405 per family",
+    "source": "school_website",
+    "source_url": "https://smc.sa.edu.au/wp-content/uploads/2026/11/Annual-Fee-Schedule-2027-2.pdf",
+    "components": [
+     {
+      "name": "Building fund levy",
+      "unit": "per_family",
+      "amount": 405
+     }
+    ],
+    "sibling": "Family discount on tuition: 12% for the 2nd child, 22% for the 3rd, 100% for the 4th and 5th."
    }
   },
   "49721": {
    "school_name": "Saint David's Parish School",
    "website": "http://www.stdavids.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stdavids.catholic.edu.au/enrolments/school-fees",
@@ -86173,12 +87851,29 @@
    "crawl": {
     "pages": 10,
     "errors": 6
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no fee for the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2700,
+      "child_2": 2300,
+      "child_3": 1890
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stdavids.catholic.edu.au/__files/f/31045/School_Fees_Charges_Information_2027.pdf"
    }
   },
   "49722": {
    "school_name": "Holy Family Catholic School",
    "website": "http://www.holyfamily.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.holyfamily.catholic.edu.au/contact-us/school-fees/",
@@ -86188,6 +87883,30 @@
    "crawl": {
     "pages": 7,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-1",
+      "tuition": 2083,
+      "child_2": 1458,
+      "child_3": 1250
+     },
+     {
+      "years": "2-6",
+      "tuition": 2560,
+      "child_2": 1792,
+      "child_3": 1536,
+      "child_4": 306
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.holyfamily.catholic.edu.au/wp-content/uploads/2026/11/2027-Fee-Schedule-Payment-Options.pdf"
    }
   },
   "49723": {
@@ -86205,7 +87924,7 @@
   "49724": {
    "school_name": "School of the Nativity",
    "website": "http://www.nativity.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://nativity.catholic.edu.au/enrolment/fees/",
@@ -86214,12 +87933,30 @@
    "crawl": {
     "pages": 12,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2800,
+      "child_2": 2520,
+      "child_3": 2240,
+      "child_4": 2100
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://nativity.catholic.edu.au/enrolment/fees/"
    }
   },
   "49725": {
    "school_name": "St Martin de Porres School",
    "website": "http://www.smdps.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.smdps.catholic.edu.au/Enrolment/school-fees",
@@ -86229,12 +87966,47 @@
    "crawl": {
     "pages": 13,
     "errors": 3
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student; total adds the compulsory swimming, camp and device charges",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 3480,
+      "total": 3570
+     },
+     {
+      "years": "3",
+      "tuition": 3480,
+      "total": 3670
+     },
+     {
+      "years": "4",
+      "tuition": 3480,
+      "total": 3905
+     },
+     {
+      "years": "5",
+      "tuition": 3480,
+      "total": 4085
+     },
+     {
+      "years": "6",
+      "tuition": 3480,
+      "total": 4105
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.smdps.catholic.edu.au/__files/f/20013/2027_Fee_Schedule_SMDPS.pdf"
    }
   },
   "49726": {
    "school_name": "Xavier College - Head Campus",
    "website": "https://www.xavier.catholic.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.xavier.catholic.edu.au/enrolment/fees/",
@@ -86243,6 +88015,29 @@
    "crawl": {
     "pages": 15,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee for a one-child family",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3060
+     },
+     {
+      "years": "7-9",
+      "tuition": 6130
+     },
+     {
+      "years": "10-12",
+      "tuition": 6490
+     }
+    ],
+    "other_compulsory": "Camp and retreat levy $500 (Years R-9) or $350 (Years 10-12)",
+    "source": "school_website",
+    "source_url": "https://www.xavier.catholic.edu.au/wp-content/uploads/2025/11/XC_FeeStructure_27.pdf",
+    "sibling": "Fee per child falls with family size: R-6 $2,810 / $2,560 / $2,310 per child with 2 / 3 / 4+ children; Years 7-9 $5,650 / $5,170 / $4,690; Years 10-12 $6,010 / $5,530 / $5,050."
    }
   },
   "49727": {
@@ -86274,7 +88069,7 @@
   "49730": {
    "school_name": "Immaculate Heart of Mary School",
    "website": "http://www.ihm.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.ihm.catholic.edu.au/enrolment/fees"
@@ -86282,12 +88077,29 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no fee for the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2990,
+      "child_2": 1794,
+      "child_3": 1196
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.ihm.catholic.edu.au/enrolment/fees"
    }
   },
   "49731": {
    "school_name": "St John Bosco School",
    "website": "http://www.sjb.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjb.catholic.edu.au/your-enrolment/school-fees",
@@ -86296,12 +88108,13 @@
    "crawl": {
     "pages": 9,
     "errors": 7
-   }
+   },
+   "note": "Fee page shows 2025 fees only; no 2026 or later figures among the pages fetched."
   },
   "49732": {
    "school_name": "St Francis of Assisi School",
    "website": "http://www.sfoa.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sfoa.catholic.edu.au/student-life/extra-curricular-activities/instrumental-tuition",
@@ -86310,12 +88123,26 @@
    "crawl": {
     "pages": 8,
     "errors": 8
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (a lower income fee is also published)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2990
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sfoa.catholic.edu.au/enrolment/school-fees"
    }
   },
   "49733": {
    "school_name": "St John The Apostle Parish School",
    "website": "http://www.stjohns.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjohns.catholic.edu.au/enrolment/financial-information/fee-support"
@@ -86323,12 +88150,30 @@
    "crawl": {
     "pages": 12,
     "errors": 4
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2160,
+      "child_2": 1640,
+      "child_3": 1400,
+      "child_4": 710
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjohns.catholic.edu.au/enrolment/financial-information"
    }
   },
   "49734": {
    "school_name": "St Joseph's School",
    "website": "http://stjoclar.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://stjoclar.catholic.edu.au/enrolment/school-fees"
@@ -86336,12 +88181,30 @@
    "crawl": {
     "pages": 8,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (a lower income fee is also published)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3170
+     },
+     {
+      "years": "7-9",
+      "tuition": 3400
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://stjoclar.catholic.edu.au/enrolment/school-fees"
    }
   },
   "49735": {
    "school_name": "St Gabriel's School",
    "website": "http://www.sgs.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sgs.catholic.edu.au/tours-enrolments/fee-structures",
@@ -86350,12 +88213,29 @@
    "crawl": {
     "pages": 10,
     "errors": 6
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no fee from the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2300,
+      "child_2": 1960,
+      "child_3": 550
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://sgs.catholic.edu.au/__files/f/22316/School_Fees_Schedule_2026_v2.pdf"
    }
   },
   "49736": {
    "school_name": "St Therese School",
    "website": "http://www.sts.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sts.catholic.edu.au/enrolment/fees"
@@ -86363,6 +88243,24 @@
    "crawl": {
     "pages": 8,
     "errors": 8
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3800,
+      "child_2": 3550,
+      "child_3": 3300,
+      "child_4": 3050
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sts.catholic.edu.au/enrolment/fees"
    }
   },
   "49737": {
@@ -86379,7 +88277,7 @@
   "49738": {
    "school_name": "St Anthony's School",
    "website": "http://www.stantedw.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stantedw.catholic.edu.au/enrolment/school-fees"
@@ -86387,12 +88285,27 @@
    "crawl": {
     "pages": 10,
     "errors": 6
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee, one child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2950
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stantedw.catholic.edu.au/enrolment/school-fees",
+    "sibling": "Published family totals: $5,752.50 for 2 children, $8,407.00 for 3 or 4."
    }
   },
   "49739": {
    "school_name": "St Patrick's Special School",
    "website": "http://www.stpats.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpats.catholic.edu.au/enrolment/school-fees",
@@ -86401,12 +88314,26 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (a lower income fee is also published)",
+    "by_year": [
+     {
+      "years": "U",
+      "tuition": 2450
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stpats.catholic.edu.au/enrolment/school-fees"
    }
   },
   "49740": {
    "school_name": "St Mary Magdalene's School",
    "website": "http://www.smm.catholic.edu.au/",
-   "status": "fetched",
+   "status": "described",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.smm.catholic.edu.au/enrolment/tuition-fee-free/"
@@ -86414,12 +88341,20 @@
    "crawl": {
     "pages": 7,
     "errors": 0
+   },
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "pricing_model": "custom",
+    "summary": "The school presents itself as tuition fee free; its enrolment page lists only a $250 annual resource levy per student.",
+    "source": "school_website",
+    "source_url": "https://www.smm.catholic.edu.au/enrolment/tuition-fee-free/"
    }
   },
   "49741": {
    "school_name": "St Thomas More School",
    "website": "http://www.sttmore.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sttmore.catholic.edu.au/enrolment/fees-and-financial-information/",
@@ -86428,12 +88363,26 @@
    "crawl": {
     "pages": 12,
     "errors": 1
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 990
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://sttmore.catholic.edu.au/wp-content/uploads/2026/05/Fee-Structure-and-Financial-Information-for-Families-2026.pdf"
    }
   },
   "49742": {
    "school_name": "St Joseph's Parish School",
    "website": "http://www.stjoglad.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjoglad.catholic.edu.au/enrolment/fees"
@@ -86441,7 +88390,8 @@
    "crawl": {
     "pages": 5,
     "errors": 11
-   }
+   },
+   "note": "Fee page shows 2020 fees only; no current figures among the pages fetched."
   },
   "49743": {
    "school_name": "Our Lady of La Vang School",
@@ -86457,7 +88407,7 @@
   "49744": {
    "school_name": "Our Lady of Grace School",
    "website": "http://olog.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olog.catholic.edu.au/enrolments/fee-structures"
@@ -86465,12 +88415,30 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3800,
+      "child_2": 3116,
+      "child_3": 2850,
+      "child_4": 2470
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.olog.catholic.edu.au/enrolments/fee-structures"
    }
   },
   "49745": {
    "school_name": "St Thomas' School",
    "website": "http://www.stg.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stg.catholic.edu.au/about/fees",
@@ -86480,12 +88448,30 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 4040,
+      "child_2": 3555,
+      "child_3": 2666,
+      "child_4": 2020
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stg.catholic.edu.au/__files/f/15673/STG_2027_Fee_Schedule.pdf"
    }
   },
   "49746": {
    "school_name": "St Martin's Catholic Primary School",
    "website": "http://www.smg.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.smg.catholic.edu.au/enrolments/fees"
@@ -86493,12 +88479,26 @@
    "crawl": {
     "pages": 8,
     "errors": 8
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (a lower income fee is also published); sibling discounts apply",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2990
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.smg.catholic.edu.au/enrolments/fees"
    }
   },
   "49747": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjh.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjh.catholic.edu.au/school-fees-information/",
@@ -86510,7 +88510,8 @@
    "crawl": {
     "pages": 15,
     "errors": 0
-   }
+   },
+   "note": "Fees are shown only after submitting an email address in a form on the fee page."
   },
   "49748": {
    "school_name": "Nazareth Catholic College - Findon Campus",
@@ -86524,7 +88525,7 @@
   "49749": {
    "school_name": "St James School",
    "website": "http://www.stjames.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjames.catholic.edu.au/enrolment/fees"
@@ -86532,12 +88533,26 @@
    "crawl": {
     "pages": 5,
     "errors": 10
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (a lower income fee is also published)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1990
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjames.catholic.edu.au/enrolment/fees"
    }
   },
   "49750": {
    "school_name": "St Brigid's School",
    "website": "http://www.stb.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stb.catholic.edu.au/b-enrolment-b/school-fees"
@@ -86545,12 +88560,30 @@
    "crawl": {
     "pages": 9,
     "errors": 7
+   },
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no fee for the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1900,
+      "child_2": 1330,
+      "child_3": 1140
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stb.catholic.edu.au/b-enrolment-b/school-fees"
    }
   },
   "49751": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjk.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjk.catholic.edu.au/enrolment/affordable-school-fees"
@@ -86558,12 +88591,27 @@
    "crawl": {
     "pages": 11,
     "errors": 4
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fee, one child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 4025
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjk.catholic.edu.au/enrolment/affordable-school-fees",
+    "sibling": "Published family totals: $7,255 for 2 children, $9,670 for 3 or 4."
    }
   },
   "49752": {
    "school_name": "St Francis School",
    "website": "http://www.sflockleys.catholic.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sflockleys.catholic.edu.au/enrolments/school-fees-1",
@@ -86574,6 +88622,21 @@
    "crawl": {
     "pages": 12,
     "errors": 4
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee, one child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3480
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sflockleys.catholic.edu.au/files/16351/2027_School_Fees.pdf",
+    "sibling": "Published family totals: $6,090 for 2 children, $8,530 for 3 or 4."
    }
   },
   "49753": {
