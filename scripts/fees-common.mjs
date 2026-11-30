@@ -110,6 +110,7 @@ export const SCOPES = {
   'nsw-all': school => school.state === 'NSW' && school.sector !== 'Government',
   'vic-all': school => school.state === 'VIC' && school.sector !== 'Government',
   'qld-all': school => school.state === 'QLD' && school.sector !== 'Government',
+  'wa-all': school => school.state === 'WA' && school.sector !== 'Government',
 };
 
 export function loadSchools() {
