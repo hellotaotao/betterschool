@@ -105193,7 +105193,7 @@
   "52527": {
    "school_name": "SEDA College (Victoria)",
    "website": "https://seda.vic.edu.au/",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 8,
@@ -105203,7 +105203,13 @@
     "https://seda.vic.edu.au/join-us/student-fees/",
     "https://seda.vic.edu.au/wp-content/uploads/2026/09/2027-Statement-of-Student-Fees-with-Payment-Schedules-V3.pdf"
    ],
-   "note": "Fees vary by sports program; no single fee per year level."
+   "fees_description": {
+    "fee_year": 2027,
+    "pricing_model": "by_program",
+    "summary": "2027 student fees by program (full fee, including tuition, uniform, notebook and compulsory excursions): Sports Development Program $6,695 for Year 11 and $7,125 for new Year 12; Football Development Program $7,495 and $8,145; High Performance Program $9,295 and $10,195.",
+    "source": "school_website",
+    "source_url": "https://seda.vic.edu.au/wp-content/uploads/2026/09/2027-Statement-of-Student-Fees-with-Payment-Schedules-V3.pdf"
+   }
   },
   "52529": {
    "school_name": "SEDA College (Victoria) - AFL - Sunshine",
