@@ -3441,7 +3441,7 @@
    "school_name": "St Joseph's Catholic Primary School Como - Oyster Bay",
    "website": "https://stjcomo.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -3975,7 +3975,7 @@
    "school_name": "St Aloysius College Cronulla",
    "website": "https://stalscronulla.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -21712,7 +21712,7 @@
    "school_name": "St Brendan's Catholic Primary School",
    "website": "https://stbannandale.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -21778,7 +21778,7 @@
    "school_name": "St Francis Xavier's Catholic Primary School",
    "website": "https://stfxarncliffe.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -21844,7 +21844,7 @@
    "school_name": "St Vincent's College Ashfield",
    "website": "https://svcashfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -21952,7 +21952,7 @@
    "school_name": "St John's Catholic Primary School",
    "website": "https://stjauburn.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22018,7 +22018,7 @@
    "school_name": "St Joseph the Worker Catholic Primary School",
    "website": "https://stjwauburn.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22068,10 +22068,10 @@
      },
      {
       "years": "6",
-      "total": 3722,
-      "child_2": 2976,
-      "child_3": 2582,
-      "child_4": 1557
+      "total": 3301,
+      "child_2": 2555,
+      "child_3": 2161,
+      "child_4": 1136
      }
     ],
     "sibling_amounts_basis": "per_child",
@@ -22084,7 +22084,7 @@
    "school_name": "Fr John Therry Catholic Primary School Balmain - Rozelle",
    "website": "https://fjtbalmain.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22150,7 +22150,7 @@
    "school_name": "St Felix Catholic Primary School",
    "website": "https://stfbankstown.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22216,7 +22216,7 @@
    "school_name": "St Brendan's Catholic Primary School",
    "website": "https://stbbankstown.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22282,7 +22282,7 @@
    "school_name": "St Michael's Catholic Primary School",
    "website": "https://stmbelfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22400,7 +22400,7 @@
    "school_name": "Regina Coeli Catholic Primary School",
    "website": "https://rcbeverlyhills.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22466,7 +22466,7 @@
    "school_name": "St Gabriel's Catholic Primary School Bexley",
    "website": "https://stgbexley.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22532,7 +22532,7 @@
    "school_name": "Mater Dei Catholic Primary School",
    "website": "https://mdblakehurst.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22598,7 +22598,7 @@
    "school_name": "Galilee Catholic Primary School",
    "website": "https://galileebondi.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22664,7 +22664,7 @@
    "school_name": "Holy Cross Catholic Primary School",
    "website": "https://hcpswoollahra.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22730,7 +22730,7 @@
    "school_name": "John the Baptist Catholic Primary School",
    "website": "https://jbbonnyrigg.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22796,7 +22796,7 @@
    "school_name": "Our Lady of Mt Carmel Catholic Primary School Mount Pritchard",
    "website": "https://olmcmtpritchard.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22862,7 +22862,7 @@
    "school_name": "Mary Immaculate Catholic Primary School",
    "website": "https://mibossleypark.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22928,7 +22928,7 @@
    "school_name": "St Bernard's Catholic Primary School",
    "website": "https://stbbotany.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -22994,7 +22994,7 @@
    "school_name": "St Thomas More's Catholic Primary School Brighton Le Sands",
    "website": "https://stmbrighton.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23119,7 +23119,7 @@
    "school_name": "St Mel's Catholic Primary School",
    "website": "https://stmcampsie.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23185,7 +23185,7 @@
    "school_name": "Our Lady of Fatima Catholic Primary School",
    "website": "https://olfcaringbah.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23251,7 +23251,7 @@
    "school_name": "Blessed Sacrament Catholic Primary School",
    "website": "https://bscliftongardens.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23317,7 +23317,7 @@
    "school_name": "St Anthony's Catholic Primary School",
    "website": "https://staclovelly.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23383,7 +23383,7 @@
    "school_name": "St Mary's Catholic Primary School",
    "website": "https://stmconcord.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23449,7 +23449,7 @@
    "school_name": "St Ambrose Catholic Primary School",
    "website": "https://stambconcord.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23515,7 +23515,7 @@
    "school_name": "St Brigid's Catholic Primary School",
    "website": "https://stbcoogee.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23581,7 +23581,7 @@
    "school_name": "St Aloysius Catholic Primary School",
    "website": "https://stacronulla.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23647,7 +23647,7 @@
    "school_name": "Holy Innocents' Catholic Primary School",
    "website": "https://hicroydon.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23725,7 +23725,7 @@
    "school_name": "St Michael's Catholic Primary School",
    "website": "https://stmdaceyville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23791,7 +23791,7 @@
    "school_name": "St Therese's Catholic Primary School",
    "website": "https://sttdenistone.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23857,7 +23857,7 @@
    "school_name": "St Mark's Catholic Primary School",
    "website": "https://stmdrummoyne.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23923,7 +23923,7 @@
    "school_name": "St Paul of the Cross Catholic Primary School",
    "website": "https://stpcdulwichhill.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -23989,7 +23989,7 @@
    "school_name": "Our Lady of Lourdes Catholic Primary School",
    "website": "https://ololearlwood.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24055,7 +24055,7 @@
    "school_name": "St Kevin's Catholic Primary School",
    "website": "https://stkeastwood.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24121,7 +24121,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjenfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24187,7 +24187,7 @@
    "school_name": "St John Bosco Catholic Primary School",
    "website": "https://sjbpsengadine.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24253,7 +24253,7 @@
    "school_name": "St Pius' Catholic Primary School",
    "website": "https://stpenmore.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24319,7 +24319,7 @@
    "school_name": "St Mary's Catholic Primary School",
    "website": "https://stmerskineville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24385,7 +24385,7 @@
    "school_name": "Our Lady of the Rosary Catholic Primary School",
    "website": "https://olrfairfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24451,7 +24451,7 @@
    "school_name": "All Hallows Catholic Primary School",
    "website": "https://ahpsfivedock.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24517,7 +24517,7 @@
    "school_name": "St Mary's Catholic Primary School",
    "website": "https://stmgeorgeshall.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24583,7 +24583,7 @@
    "school_name": "Our Lady Queen of Peace Catholic Primary School",
    "website": "https://olqpgladesville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24649,7 +24649,7 @@
    "school_name": "St James Catholic Primary School",
    "website": "https://stjglebe.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24715,7 +24715,7 @@
    "school_name": "St John Vianney Catholic Primary School",
    "website": "https://stjvgreenacre.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24781,7 +24781,7 @@
    "school_name": "St Catherine Labouré Catholic Primary School",
    "website": "https://sclgymea.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24847,7 +24847,7 @@
    "school_name": "St Joan of Arc Catholic Primary School",
    "website": "https://stjahaberfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24913,7 +24913,7 @@
    "school_name": "Marion Catholic Primary School",
    "website": "https://marionhorsleypark.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -24979,7 +24979,7 @@
    "school_name": "Good Shepherd Catholic Primary School",
    "website": "https://gshoxtonpark.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25045,7 +25045,7 @@
    "school_name": "Villa Maria Catholic Primary School",
    "website": "https://vmhuntershill.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25111,7 +25111,7 @@
    "school_name": "St Mary's Star of the Sea Catholic Primary School",
    "website": "https://stmsshurstville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25177,7 +25177,7 @@
    "school_name": "Our Lady of the Rosary Catholic Primary School",
    "website": "https://olrkensington.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25243,7 +25243,7 @@
    "school_name": "Our Lady of Fatima Catholic Primary School",
    "website": "https://olfkingsgrove.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25309,7 +25309,7 @@
    "school_name": "St Patrick's Catholic Primary School",
    "website": "https://stpatskogarah.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25375,7 +25375,7 @@
    "school_name": "St Therese's Catholic Primary School",
    "website": "https://sttlakemba.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25441,7 +25441,7 @@
    "school_name": "St Michael's Catholic Primary School",
    "website": "https://stmlanecove.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25507,7 +25507,7 @@
    "school_name": "St Fiacre's Catholic Primary School",
    "website": "https://stfleichhardt.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25573,7 +25573,7 @@
    "school_name": "St Joachim's Catholic Primary School",
    "website": "https://stjlidcombe.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25639,7 +25639,7 @@
    "school_name": "All Saints Catholic College",
    "website": "https://ascc.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25747,7 +25747,7 @@
    "school_name": "St Francis Xavier's Catholic Primary School",
    "website": "https://stfxlurnea.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25813,7 +25813,7 @@
    "school_name": "St Andrew's Catholic Primary School",
    "website": "https://stamalabar.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25879,7 +25879,7 @@
    "school_name": "St Mary - St Joseph Catholic Primary School",
    "website": "https://smsjmaroubra.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -25945,7 +25945,7 @@
    "school_name": "St Aidan's Catholic Primary School",
    "website": "https://stamaroubra.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26011,7 +26011,7 @@
    "school_name": "St Brigid's Catholic Primary School",
    "website": "https://stbmarrickville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26077,7 +26077,7 @@
    "school_name": "St Anthony's Catholic Primary School",
    "website": "https://stamarsfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26143,7 +26143,7 @@
    "school_name": "St Therese Catholic Primary School",
    "website": "https://sttmascot.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26209,7 +26209,7 @@
    "school_name": "Sacred Heart Catholic Primary School Matraville",
    "website": "https://shmatraville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26275,7 +26275,7 @@
    "school_name": "St Michael's Catholic Primary School",
    "website": "https://smpsmeadowbank.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26341,7 +26341,7 @@
    "school_name": "Holy Family Catholic Primary School",
    "website": "https://hfmenai.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26407,7 +26407,7 @@
    "school_name": "St Therese Catholic Primary School",
    "website": "https://sttsadleir.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26473,7 +26473,7 @@
    "school_name": "Our Lady Star of the Sea Catholic Primary School Miranda",
    "website": "https://olssmiranda.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26539,7 +26539,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjmoorebank.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26605,7 +26605,7 @@
    "school_name": "Sacred Heart Catholic Primary School",
    "website": "https://shmosman.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26671,7 +26671,7 @@
    "school_name": "St Columba's Catholic Primary School",
    "website": "https://scpsleichhardt.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26737,7 +26737,7 @@
    "school_name": "Holy Spirit Catholic Primary School",
    "website": "https://hsnryde.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26803,7 +26803,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjoatley.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26869,7 +26869,7 @@
    "school_name": "St Francis of Assisi Regional Catholic Primary School",
    "website": "https://stfpaddington.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -26935,7 +26935,7 @@
    "school_name": "St Therese Catholic Primary School",
    "website": "https://sttpadstow.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27059,7 +27059,7 @@
   "43445": {
    "school_name": "St Declan's Catholic Primary School",
    "website": "https://stdpenshurst.syd.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://stdpenshurst.syd.catholic.edu.au/enrolment/school-fees-and-assistance"
@@ -27068,13 +27068,72 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "No fee page among the pages fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "first child, annual, Sydney Catholic Schools total including building levy",
+    "by_year": [
+     {
+      "years": "K",
+      "total": 3932,
+      "child_2": 2894,
+      "child_3": 2428,
+      "child_4": 1218
+     },
+     {
+      "years": "1",
+      "total": 3932,
+      "child_2": 2894,
+      "child_3": 2428,
+      "child_4": 1218
+     },
+     {
+      "years": "2",
+      "total": 3942,
+      "child_2": 2904,
+      "child_3": 2438,
+      "child_4": 1228
+     },
+     {
+      "years": "3",
+      "total": 4187,
+      "child_2": 3124,
+      "child_3": 2598,
+      "child_4": 1228
+     },
+     {
+      "years": "4",
+      "total": 4187,
+      "child_2": 3124,
+      "child_3": 2598,
+      "child_4": 1228
+     },
+     {
+      "years": "5",
+      "total": 4187,
+      "child_2": 3124,
+      "child_3": 2598,
+      "child_4": 1228
+     },
+     {
+      "years": "6",
+      "total": 4429,
+      "child_2": 3366,
+      "child_3": 2840,
+      "child_4": 1470
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "sibling": "2nd child 10% off tuition, 3rd 35%, 4th 100%; building levy charged once per family (Sydney Catholic Schools)",
+    "source": "scs_endpoint",
+    "source_url": "https://stdpenshurst.syd.catholic.edu.au/enrolment/school-fees-and-assistance"
+   }
   },
   "43446": {
    "school_name": "St Jerome's Catholic Primary School",
    "website": "https://stjpunchbowl.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27140,7 +27199,7 @@
    "school_name": "Our Lady of the Sacred Heart Catholic Primary School",
    "website": "https://olshrandwick.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27206,7 +27265,7 @@
    "school_name": "St Margaret Mary's Catholic Primary School",
    "website": "https://stmmrandwick.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27272,7 +27331,7 @@
    "school_name": "St Peter Chanel Catholic Primary School",
    "website": "https://spcregentspark.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27338,7 +27397,7 @@
    "school_name": "St Luke's Catholic Primary School",
    "website": "https://stlrevesby.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27404,7 +27463,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjriverwood.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27470,7 +27529,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjrockdale.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27536,7 +27595,7 @@
    "school_name": "McAuley Catholic Primary School",
    "website": "https://mcauley.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27602,7 +27661,7 @@
    "school_name": "St Charles Catholic Primary School",
    "website": "https://scpsryde.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27668,7 +27727,7 @@
    "school_name": "St Finbar's Catholic Primary School Sans Souci",
    "website": "https://stfsanssouci.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27734,7 +27793,7 @@
    "school_name": "Immaculate Heart of Mary Catholic Primary School",
    "website": "https://ihmsefton.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27800,7 +27859,7 @@
    "school_name": "St Gertrude's Catholic Primary School",
    "website": "https://stgsmithfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27866,7 +27925,7 @@
    "school_name": "St Raphael's Catholic Primary School",
    "website": "https://strhurstville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27932,7 +27991,7 @@
    "school_name": "St Michael's Catholic Primary School",
    "website": "https://stmstanmore.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -27998,7 +28057,7 @@
    "school_name": "St Martha's Catholic Primary School",
    "website": "https://stmstrathfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28064,7 +28123,7 @@
    "school_name": "St Anne's Catholic Primary School",
    "website": "https://stastrathfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28130,7 +28189,7 @@
    "school_name": "St Patrick's Catholic Primary School",
    "website": "https://stpsummerhill.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28196,7 +28255,7 @@
    "school_name": "St Patrick's Catholic Primary School",
    "website": "https://stpsutherland.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28262,7 +28321,7 @@
    "school_name": "St Mary's Cathedral College",
    "website": "https://smccsydney.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28370,7 +28429,7 @@
    "school_name": "Sacred Heart Catholic Primary School",
    "website": "https://shvillawood.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28436,7 +28495,7 @@
    "school_name": "Our Lady of Mount Carmel Catholic Primary School",
    "website": "https://olmcwaterloo.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28502,7 +28561,7 @@
    "school_name": "St Charles' Catholic Primary School Waverley",
    "website": "https://stcwaverley.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28568,7 +28627,7 @@
    "school_name": "St Francis de Sales Catholic Primary School",
    "website": "https://stfdswoolooware.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28634,7 +28693,7 @@
    "school_name": "Christ the King Catholic Primary School Bass Hill",
    "website": "https://ctkbasshill.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28700,7 +28759,7 @@
    "school_name": "St Catherine of Siena Catholic Primary School",
    "website": "https://stcosprestons.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28766,7 +28825,7 @@
    "school_name": "Casimir Catholic College",
    "website": "https://casimirmarrickville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28825,7 +28884,7 @@
    "school_name": "De La Salle College, Revesby Heights",
    "website": "https://dlsrevesby.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28884,7 +28943,7 @@
    "school_name": "Our Lady of the Sacred Heart College",
    "website": "https://olshkensington.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -28943,7 +29002,7 @@
    "school_name": "Trinity Catholic College",
    "website": "https://trinity.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29002,7 +29061,7 @@
    "school_name": "Bethany College",
    "website": "https://bethanyhurstville.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "admissions": {
     "entry_points": [
      "7"
@@ -29073,7 +29132,7 @@
    "school_name": "St Ursula's College",
    "website": "https://stursulakingsgrove.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29132,7 +29191,7 @@
    "school_name": "Marist College Kogarah",
    "website": "https://mckogarah.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29191,7 +29250,7 @@
    "school_name": "Marist Catholic College North Shore",
    "website": "https://mccns.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29299,7 +29358,7 @@
    "school_name": "Corpus Christi College Maroubra",
    "website": "https://cccmaroubra.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29358,7 +29417,7 @@
    "school_name": "Marist Catholic College Penshurst",
    "website": "https://maristpenshurst.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29417,7 +29476,7 @@
    "school_name": "Brigidine College Randwick",
    "website": "https://bcrandwick.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29476,7 +29535,7 @@
    "school_name": "Marcellin College",
    "website": "https://marcellinrandwick.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29535,7 +29594,7 @@
    "school_name": "La Salle Catholic College",
    "website": "https://lasalle.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29594,7 +29653,7 @@
    "school_name": "Freeman Catholic College",
    "website": "https://freemanbonnyrigg.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29653,7 +29712,7 @@
    "school_name": "Our Lady of Mercy Catholic College Burraneer",
    "website": "https://olmcburraneer.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29712,7 +29771,7 @@
    "school_name": "De La Salle Catholic College, Caringbah",
    "website": "https://dlscaringbah.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29771,7 +29830,7 @@
    "school_name": "St John Bosco College",
    "website": "https://sjbcengadine.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29830,7 +29889,7 @@
    "school_name": "Patrician Brothers' College Fairfield",
    "website": "https://pbcfairfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29903,7 +29962,7 @@
    "school_name": "Aquinas Catholic College",
    "website": "https://aquinasmenai.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -29962,7 +30021,7 @@
    "school_name": "St Patrick's College Sutherland",
    "website": "https://spcsutherland.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30021,7 +30080,7 @@
    "school_name": "Mary MacKillop Catholic College",
    "website": "https://mmcwakeley.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30080,7 +30139,7 @@
    "school_name": "Marist College Eastwood",
    "website": "https://maristeastwood.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "admissions": {
     "entry_points": [
      "7"
@@ -30199,7 +30258,7 @@
    "school_name": "Holy Spirit Catholic College",
    "website": "https://holyspiritlakemba.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30258,7 +30317,7 @@
    "school_name": "Holy Cross College",
    "website": "https://hccryde.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "admissions": {
     "entry_points": [
      "7"
@@ -30329,7 +30388,7 @@
    "school_name": "Marist Sisters' College Woolwich",
    "website": "https://mscwoolwich.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30388,7 +30447,7 @@
    "school_name": "Holy Spirit Catholic Primary School",
    "website": "https://hscarneshill.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30454,7 +30513,7 @@
    "school_name": "St Christopher's Catholic Primary School",
    "website": "https://stcholsworthy.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -30520,7 +30579,7 @@
    "school_name": "Clancy Catholic College",
    "website": "https://clancy.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -34772,7 +34831,7 @@
    "school_name": "Mount St Joseph Milperra",
    "website": "https://msj.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -35447,7 +35506,7 @@
    "school_name": "St Clare's College",
    "website": "https://stclares.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -59817,7 +59876,7 @@
   "46235": {
    "school_name": "Donvale Christian College",
    "website": "http://www.donvale.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 11,
@@ -59828,7 +59887,40 @@
     "https://www.donvale.vic.edu.au/uploads/Fee-Schedule-2026.pdf",
     "https://www.donvale.vic.edu.au/uploads/Fee-Schedule-2025.pdf"
    ],
-   "note": "2027 fee schedule text shows year-level levies but not tuition."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (a resource levy by year level is added)",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 9830
+     },
+     {
+      "years": "3-6",
+      "tuition": 11140
+     },
+     {
+      "years": "7-10",
+      "tuition": 14410
+     },
+     {
+      "years": "11-12",
+      "tuition": 15945
+     }
+    ],
+    "other_compulsory": "Building levy $1,385 per family; resource levy $225-$2,530 per student by year level",
+    "source": "school_website",
+    "source_url": "https://www.donvale.vic.edu.au/uploads/Fee-Schedule-2027.pdf",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_family",
+      "amount": 1385
+     }
+    ],
+    "sibling": "Tuition discounts: 20% for the 2nd child, 40% for the 3rd, 100% for the 4th and later; family tuition capped at $31,895."
+   }
   },
   "46236": {
    "school_name": "Berengarra School",
@@ -60162,7 +60254,7 @@
   "46251": {
    "school_name": "Northside Christian College",
    "website": "http://www.ncc.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 12,
@@ -60173,7 +60265,53 @@
     "https://ncc.vic.edu.au/fee-schedule",
     "https://www.ncc.vic.edu.au/pdf/2026%20School%20Fee%20Payment%20Agreement.pdf"
    ],
-   "note": "Fee schedule page text holds no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child (VCE rate for Years 11-12; Vocational Major $7,208); a student program levy is added",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 5300
+     },
+     {
+      "years": "1-2",
+      "tuition": 5724
+     },
+     {
+      "years": "3",
+      "tuition": 6148
+     },
+     {
+      "years": "4-6",
+      "tuition": 6572
+     },
+     {
+      "years": "7-8",
+      "tuition": 6996
+     },
+     {
+      "years": "9-10",
+      "tuition": 7420
+     },
+     {
+      "years": "11-12",
+      "tuition": 7844
+     }
+    ],
+    "other_compulsory": "Capital maintenance levy $976 per family",
+    "source": "school_website",
+    "source_url": "https://acrobat.adobe.com/id/urn:aaid:sc:AP:aa18bc77-cd5d-4550-a400-95b758a285b6",
+    "components": [
+     {
+      "name": "Capital maintenance levy",
+      "unit": "per_family",
+      "amount": 976
+     }
+    ],
+    "sibling": "Tuition discounts: 25% for the 2nd child, 65% for the 3rd, 100% for the 4th.",
+    "read_via": "fee table published only as an image in an Adobe document viewer, read by eye"
+   }
   },
   "46252": {
    "school_name": "St John's College Preston",
@@ -98049,7 +98187,7 @@
    "school_name": "Southern Cross Catholic College",
    "website": "https://sccc.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -100821,7 +100959,7 @@
    "school_name": "Our Lady of the Assumption Catholic Primary School",
    "website": "https://olanorthstrathfield.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -102249,7 +102387,7 @@
    "school_name": "Eileen O'Connor Catholic College",
    "website": "https://eocc.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -103830,7 +103968,7 @@
    "school_name": "St Patrick's Catholic Primary School",
    "website": "https://stpmortlake.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -103896,7 +104034,7 @@
    "school_name": "St Anthony of Padua Catholic College",
    "website": "https://stapaustral.syd.catholic.edu.au",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
@@ -108801,7 +108939,7 @@
   "52990": {
    "school_name": "Tombolo Academy",
    "website": "https://tombolo.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://tombolo.vic.edu.au/wp-content/uploads/2026/03/Tombolo-Fee-Levy-Schedule-2026.pdf",
@@ -108811,7 +108949,26 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "The fee and levy schedules are PDFs whose fee tables did not come through as text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; total adds the compulsory excursion cost and ICT levy",
+    "by_year": [
+     {
+      "years": "U",
+      "tuition": 15546,
+      "total": 16511
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://tombolo.vic.edu.au/wp-content/uploads/2026/09/Tombolo-Fee-Levy-Schedule-2027.pdf",
+    "read_via": "PDF text layer splits the digits (\"$1 5,546\"); amounts checked against the rendered page",
+    "ocr_unconfirmed": [
+     15546,
+     16511
+    ]
+   }
   },
   "52991": {
    "school_name": "Lyrebird College",
@@ -110954,7 +111111,7 @@
    "school_name": "St Joseph's Catholic Primary School",
    "website": "https://stjrosebery.syd.catholic.edu.au/",
    "status": "found",
-   "checked": "2026-11-12",
+   "checked": "2026-12-01",
    "fees": {
     "fee_year": 2027,
     "billing_unit": "per_student",
