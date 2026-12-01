@@ -6004,13 +6004,28 @@
   "40939": {
    "school_name": "Trinity College Senior",
    "website": "http://www.trinity.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "11-12",
+      "tuition": 8000
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "40940": {
@@ -88817,13 +88832,34 @@
   "49723": {
    "school_name": "Thomas More College",
    "website": "http://www.tmc.catholic.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; total adds the curriculum levy",
+    "by_year": [
+     {
+      "years": "7-9",
+      "tuition": 3300,
+      "total": 5025
+     },
+     {
+      "years": "10-12",
+      "tuition": 4100,
+      "total": 5825
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.tmc.catholic.edu.au/images/2027_Fee___Levy_Schedule.pdf?m=677f190d9dd63ba0800106192ffb158a",
+    "sibling": "Tuition discounts: 20% for the second child, 35% for the third, 90% for any further children."
    }
   },
   "49724": {
@@ -89970,13 +90006,30 @@
   "49769": {
    "school_name": "St Augustine's Parish School",
    "website": "http://www.saps.catholic.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first student; child_2/3 are the published fees for the second and third sibling; fourth and later free",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1990,
+      "child_2": 1393,
+      "child_3": 995
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.saps.catholic.edu.au/images/St_Augustine_s_Parish_School_Fees_2026.pdf?m=ad0ec9748306b618da51825d1d3226fa"
    }
   },
   "49770": {
@@ -90271,13 +90324,28 @@
   "49781": {
    "school_name": "Antonio Catholic School",
    "website": "http://www.antonio.catholic.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per student (sibling discounts apply)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2200
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.antonio.catholic.edu.au/school-fees.html",
+    "read_via": "fee page read in a browser (the site refuses the crawler)"
    }
   },
   "49782": {
@@ -91091,13 +91159,62 @@
   "49804": {
    "school_name": "Cedar College",
    "website": "https://www.cedarcollege.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child (includes camps, excursions, laptops); child_2/3 are the published fees for the second and third child; fourth child free",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 6340,
+      "child_2": 5072,
+      "child_3": 3804
+     },
+     {
+      "years": "3-6",
+      "tuition": 6550,
+      "child_2": 5072,
+      "child_3": 3930
+     },
+     {
+      "years": "7-9",
+      "tuition": 7280,
+      "child_2": 5824,
+      "child_3": 4368
+     },
+     {
+      "years": "10",
+      "tuition": 8100,
+      "child_2": 6480,
+      "child_3": 4860
+     },
+     {
+      "years": "11-12",
+      "tuition": 8300,
+      "child_2": 6640,
+      "child_3": 4980
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Capital levy $400 per family per year",
+    "source": "school_website",
+    "source_url": "https://cedarcollege.sa.edu.au/school-fees/",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 400
+     }
+    ],
+    "read_via": "fee page read in a browser (the site refuses the crawler)"
    }
   },
   "49805": {
@@ -91751,25 +91868,79 @@
   "49820": {
    "school_name": "Trinity College South",
    "website": "http://www.trinity.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "R-4",
+      "tuition": 5080
+     },
+     {
+      "years": "5-7",
+      "tuition": 5430
+     },
+     {
+      "years": "8",
+      "tuition": 6310
+     },
+     {
+      "years": "9-10",
+      "tuition": 7340
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "49821": {
    "school_name": "Trinity College Blakeview",
    "website": "http://www.trinity.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "R-4",
+      "tuition": 5080
+     },
+     {
+      "years": "5-7",
+      "tuition": 5430
+     },
+     {
+      "years": "8",
+      "tuition": 6310
+     },
+     {
+      "years": "9-10",
+      "tuition": 7340
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "49822": {
@@ -91841,13 +92012,40 @@
   "49823": {
    "school_name": "Trinity College Gawler River",
    "website": "http://www.trinity.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "R-4",
+      "tuition": 5080
+     },
+     {
+      "years": "5-7",
+      "tuition": 5430
+     },
+     {
+      "years": "8",
+      "tuition": 6310
+     },
+     {
+      "years": "9-10",
+      "tuition": 7340
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "49824": {
@@ -92104,13 +92302,40 @@
   "49830": {
    "school_name": "Trinity College North",
    "website": "http://www.trinity.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "R-4",
+      "tuition": 5080
+     },
+     {
+      "years": "5-7",
+      "tuition": 5430
+     },
+     {
+      "years": "8",
+      "tuition": 6310
+     },
+     {
+      "years": "9-10",
+      "tuition": 7340
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "49831": {
@@ -95161,14 +95386,15 @@
   "49997": {
    "school_name": "Communities@Work Galilee School",
    "website": "https://commsatwork.org/services/community/galilee-school/",
-   "status": "blocked",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
-   }
+   },
+   "note": "The listed website is the operator Communities at Work; its Galilee School page states no fees."
   },
   "49998": {
    "school_name": "Trinity Christian School",
@@ -95820,13 +96046,43 @@
   "50162": {
    "school_name": "Milkwood Steiner School",
    "website": "http://www.milkwood.nt.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "UND_ERR_CONNECT_TIMEOUT"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual total fee per student (tuition plus resources fee, invoiced per term)",
+    "by_year": [
+     {
+      "years": "T",
+      "total": 6398.43
+     },
+     {
+      "years": "1-2",
+      "total": 6599.33
+     },
+     {
+      "years": "3-6",
+      "total": 8382.17
+     },
+     {
+      "years": "7-8",
+      "total": 8679.03
+     },
+     {
+      "years": "9-10",
+      "total": 10058
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.milkwood.nt.edu.au/wp-content/uploads/2026/09/2027-Milkwood-School-Fee-Schedule.pdf"
    }
   },
   "50163": {
@@ -108368,13 +108624,32 @@
   "53194": {
    "school_name": "Trinity College Roseworthy",
    "website": "https://www.trinity.sa.edu.au/schools/roseworthy",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full tuition fee per student (Trinity College fee sheet, all campuses)",
+    "by_year": [
+     {
+      "years": "R-4",
+      "tuition": 5080
+     },
+     {
+      "years": "5",
+      "tuition": 5430
+     }
+    ],
+    "other_compulsory": "Compulsory capital development levy $300 for the first child",
+    "source": "school_website",
+    "source_url": "https://www.trinity.sa.edu.au/uploads/Resources/PDFS/Enrolments/Fee-Sheet_FINAL.pdf",
+    "sibling": "Tuition sibling discounts: 15% for the 2nd child, 30% for the 3rd, 100% for the 4th and later."
    }
   },
   "53195": {
