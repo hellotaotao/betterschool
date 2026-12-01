@@ -325,6 +325,7 @@
       "feesFamilyTotalNoYear": "一孩家庭全年合计。学校页面没写年份（{date} 查看）。",
       "feesDescribedYearLabel": "{year} 年收费说明",
       "feesDescribedNoYear": "学校公布的收费说明（{date} 查看）。",
+      "feesOlderNote": "这是我们在学校网站上找到的最新一份收费表（{date} 查看）。学费每年都会调整，请把它当作今年学费的参考。",
       "feesDescribedFallback": "学校按特殊规则公布收费，具体金额与说明请查看学校收费表。",
       "feesBasisTotal": "学校公布的必缴费用合计。",
       "feesBasisTuition": "只含学费，学校另列的必缴杂费未计入。",

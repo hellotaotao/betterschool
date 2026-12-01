@@ -2,6 +2,7 @@ import type { School } from '@/types/school';
 import {
   annualFigure,
   hasSiblingRows,
+  isOlderSchedule,
   isPerFamilyFee,
   rowFigureKind,
   type FeeComponent,
@@ -91,6 +92,9 @@ function FeesPanel({ t, locale, school, record }: { t: Copy; locale: Locale; sch
             ? formatMessage(t.feesDescribedYearLabel, { year: described.fee_year })
             : formatMessage(t.feesDescribedNoYear, { date: record.checked })}
         </p>
+        {isOlderSchedule(described.fee_year, record.checked) && (
+          <p className="mt-1 text-[13px] text-muted">{formatMessage(t.feesOlderNote, { date: record.checked })}</p>
+        )}
         <p className="mt-2 text-[14px] leading-relaxed text-ink">
           {locale === 'en' ? described.summary : t.feesDescribedFallback}
         </p>
@@ -154,6 +158,9 @@ function FeesPanel({ t, locale, school, record }: { t: Copy; locale: Locale; sch
           ? formatMessage(subtitleTemplate, { year: fees.fee_year })
           : formatMessage(subtitleTemplate, { date: record.checked })}
       </p>
+      {isOlderSchedule(fees.fee_year, record.checked) && (
+        <p className="mt-1 text-[13px] text-muted">{formatMessage(t.feesOlderNote, { date: record.checked })}</p>
+      )}
 
       {showSiblingTable ? (
         <div className="mt-3 overflow-x-auto">

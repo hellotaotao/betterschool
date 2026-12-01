@@ -3,6 +3,7 @@ import {
   annualFigure,
   getFeeRecord,
   hasSiblingRows,
+  isOlderSchedule,
   isPerFamilyFee,
   leadFeeRow,
   rowFigureKind,
@@ -35,6 +36,15 @@ describe('fee helpers', () => {
     expect(rowFigureKind({ years: '7', per_term: 1200, terms: 4 })).toBe('per_term');
     expect(annualFigure({ years: '7', per_term: 1200, terms: 4 })).toBe(4800);
     expect(leadFeeRow(baseFees({ by_year: [{ years: 'K-6', tuition: 3000 }, { years: '7-12', tuition: 7000 }] }))?.years).toBe('7-12');
+  });
+});
+
+describe('isOlderSchedule', () => {
+  it('flags a schedule for a year before the check, not the current or next year', () => {
+    expect(isOlderSchedule(2025, '2026-11-30')).toBe(true);
+    expect(isOlderSchedule(2026, '2026-11-30')).toBe(false);
+    expect(isOlderSchedule(2027, '2026-11-30')).toBe(false);
+    expect(isOlderSchedule(null, '2026-11-30')).toBe(false);
   });
 });
 

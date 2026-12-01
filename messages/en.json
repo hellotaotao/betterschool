@@ -325,6 +325,7 @@
       "feesFamilyTotalNoYear": "One-child family total per year. The school’s page does not state the year (checked {date}).",
       "feesDescribedYearLabel": "{year} fee policy",
       "feesDescribedNoYear": "Published fee policy (checked {date}).",
+      "feesOlderNote": "This is the most recent schedule we found on the school’s website (checked {date}). Fees change from year to year, so treat it as a guide to the current year.",
       "feesDescribedFallback": "See the school’s fee schedule for details.",
       "feesBasisTotal": "The total of compulsory fees, as the school publishes it.",
       "feesBasisTuition": "Tuition only. Other compulsory charges are listed separately by the school.",

@@ -9,6 +9,10 @@ import {
   BILLING_UNITS, COMPONENT_PERIODS, PRICING_MODELS, RAW_DIR, SIBLING_BASES, STATUSES, loadLedger, loadSchools, readRawPages,
 } from './fees-common.mjs';
 
+// Older schedules are kept when a school publishes nothing newer: fees move a
+// few per cent a year, so last year's figure is a fair guide, and the school
+// page says the schedule is older than the year it was checked in.
+const MIN_FEE_YEAR = 2024;
 const SOURCES = new Set(['school_website', 'scs_endpoint', 'diocese_schedule']);
 const DOLLAR_AMOUNT = /\$\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{2}))?/g;
 const errors = [];
@@ -96,7 +100,7 @@ for (const [id, entry] of Object.entries(ledger.schools)) {
     } else {
       if (desc.fee_year === null) {
         if (!desc.year_note) fail(id, 'fees_description fee_year null without year_note');
-      } else if (!Number.isInteger(desc.fee_year) || desc.fee_year < 2025 || desc.fee_year > 2028) {
+      } else if (!Number.isInteger(desc.fee_year) || desc.fee_year < MIN_FEE_YEAR || desc.fee_year > 2028) {
         fail(id, `fees_description fee_year ${desc.fee_year}`);
       }
       if (!PRICING_MODELS.has(desc.pricing_model)) fail(id, `fees_description pricing_model ${desc.pricing_model}`);
@@ -126,7 +130,7 @@ for (const [id, entry] of Object.entries(ledger.schools)) {
   // and says so; the checked date is then the only dating there is.
   if (fees.fee_year === null) {
     if (!fees.year_note) fail(id, 'fee_year null without year_note');
-  } else if (!Number.isInteger(fees.fee_year) || fees.fee_year < 2025 || fees.fee_year > 2028) fail(id, `fee_year ${fees.fee_year}`);
+  } else if (!Number.isInteger(fees.fee_year) || fees.fee_year < MIN_FEE_YEAR || fees.fee_year > 2028) fail(id, `fee_year ${fees.fee_year}`);
   if (fees.billing_unit != null && !BILLING_UNITS.has(fees.billing_unit)) fail(id, `billing_unit ${fees.billing_unit}`);
   if (!SOURCES.has(fees.source)) fail(id, `source ${fees.source}`);
   if (!fees.source_url) fail(id, 'no source_url');

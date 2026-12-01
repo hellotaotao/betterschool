@@ -75,7 +75,7 @@
   "40003": {
    "school_name": "Holy Rosary Catholic School",
    "website": "http://www.holyrosary.tas.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.holyrosary.tas.edu.au/enrolment-and-fees",
@@ -87,7 +87,27 @@
     "pages": 13,
     "errors": 0
    },
-   "note": "Latest fee schedule found is for 2025 (schedule_of_fees_2025.pdf); no 2026 or later schedule among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1970
+     }
+    ],
+    "other_compulsory": "Capital levy $310 per family per year",
+    "source": "school_website",
+    "source_url": "https://holyrosaryclaremont.schoolzineplus.com/_file/media/8739/schedule_of_fees_2025.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 310
+     }
+    ]
+   }
   },
   "40004": {
    "school_name": "Immaculate Heart of Mary Catholic School",
@@ -128,7 +148,7 @@
   "40005": {
    "school_name": "John Calvin School",
    "website": "http://www.jcs.tas.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.jcs.tas.edu.au/documents/JCS%20Tuition%20fee%20schedule%20info%20form%202025.pdf"
@@ -137,7 +157,20 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Latest fee schedule found is for 2025; no 2026 or later schedule among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child (non-member families); 10% more for each additional enrolment",
+    "by_year": [
+     {
+      "years": "P-10",
+      "tuition": 7060.88
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.jcs.tas.edu.au/documents/JCS%20Tuition%20fee%20schedule%20info%20form%202025.pdf"
+   }
   },
   "40006": {
    "school_name": "Larmenier Catholic School",
@@ -273,7 +306,7 @@
   "40010": {
    "school_name": "Our Lady of Mercy Catholic School",
    "website": "http://www.olom.tas.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://olomcsdeloraine.schoolzineplus.com/_file/media/3412/_student_fees_letter_for_2025.docx_1_.pdf"
@@ -282,7 +315,27 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "Latest fee letter found is for 2025; no 2026 or later schedule among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1770
+     }
+    ],
+    "other_compulsory": "Capital levy $290 per family per year",
+    "source": "school_website",
+    "source_url": "https://olomcsdeloraine.schoolzineplus.com/_file/media/3412/_student_fees_letter_for_2025.docx_1_.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 290
+     }
+    ]
+   }
   },
   "40011": {
    "school_name": "Sacred Heart Catholic School",
@@ -959,7 +1012,7 @@
   "40033": {
    "school_name": "North West Christian School",
    "website": "https://northwestchristianschool.com.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://northwestchristianschool.com.au/enrolment/fees",
@@ -969,7 +1022,32 @@
     "pages": 9,
     "errors": 0
    },
-   "note": "Fee page shows the 2025 schedule only; no 2026 or later figures among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual fees per student including building and consumables levies",
+    "by_year": [
+     {
+      "years": "P-2",
+      "total": 2650
+     },
+     {
+      "years": "3-6",
+      "total": 3150
+     },
+     {
+      "years": "7-10",
+      "total": 3900
+     },
+     {
+      "years": "11-12",
+      "total": 4100
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://northwestchristianschool.com.au/enrolment/fees"
+   }
   },
   "40035": {
    "school_name": "St Michael's Collegiate School",
@@ -1221,7 +1299,7 @@
   "40042": {
    "school_name": "St Paul's Catholic School",
    "website": "http://www.stpauls.tas.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpauls.tas.edu.au/wp-content/uploads/2025/02/Schedule-of-fees-2025.pdf"
@@ -1230,7 +1308,27 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Latest fee schedule found is for 2025; no 2026 or later schedule among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1470
+     }
+    ],
+    "other_compulsory": "Capital levy $310 per family per year",
+    "source": "school_website",
+    "source_url": "https://www.stpauls.tas.edu.au/wp-content/uploads/2025/02/Schedule-of-fees-2025.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 310
+     }
+    ]
+   }
   },
   "40043": {
    "school_name": "Circular Head Christian School",
@@ -2233,16 +2331,37 @@
   "40275": {
    "school_name": "Saint Mary MacKillop College Albury",
    "website": "http://smmc.nsw.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-12",
    "crawl": {
     "pages": 4,
     "errors": 0
    },
-   "note": "The only fees published are marked effective from 1 January 2024.",
    "fee_pages": [
     "https://www.smmc.nsw.edu.au/school-fees"
-   ]
+   ],
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (fees effective from 1 January 2024)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 2770
+     },
+     {
+      "years": "7-10",
+      "tuition": 3510
+     },
+     {
+      "years": "11-12",
+      "tuition": 3860
+     }
+    ],
+    "other_compulsory": "Stationery/computer fee $100 a year; secondary textbook hire $120 a year",
+    "source": "school_website",
+    "source_url": "https://www.smmc.nsw.edu.au/school-fees"
+   }
   },
   "40276": {
    "school_name": "St Dominic Savio School",
@@ -6387,7 +6506,7 @@
   "43130": {
    "school_name": "St Patrick's Primary School",
    "website": "http://www.stpatsbega.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://stpatsbega.schoolzineplus.com/_file/media/5783/school_fee_schedule_2024.pdf"
@@ -6396,7 +6515,21 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_family",
+    "basis": "family total per term for one child (CEO tuition, school resource fee and student resource fee), 4 terms a year",
+    "by_year": [
+     {
+      "years": "K-6",
+      "per_term": 798.25,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://stpatsbega.schoolzineplus.com/_file/media/5783/school_fee_schedule_2024.pdf"
+   }
   },
   "43131": {
    "school_name": "St Joseph's Primary School",
@@ -6465,17 +6598,38 @@
   "43135": {
    "school_name": "Sacred Heart Central School",
    "website": "http://www.shcoota.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-12",
    "crawl": {
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee table published is for 2024.",
    "fee_pages": [
     "https://www.shcoota.nsw.edu.au/school-fees",
     "https://shcscootamundra.schoolzineplus.com/_file/media/6181/school_fees_2026.pdf"
-   ]
+   ],
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (school and student resource levies are added)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 1500
+     },
+     {
+      "years": "7-8",
+      "tuition": 2244
+     },
+     {
+      "years": "9-10",
+      "tuition": 2316
+     }
+    ],
+    "other_compulsory": "School resource levy $1,457 per family; student resource levy about $412-$414 per student",
+    "source": "school_website",
+    "source_url": "https://www.shcoota.nsw.edu.au/school-fees"
+   }
   },
   "43136": {
    "school_name": "St Mary's Primary School",
@@ -31642,7 +31796,7 @@
   "43558": {
    "school_name": "St Philomena's Catholic Primary School Bathurst",
    "website": "http://www.stphilsbathurst.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://www.stphilsbathurst.catholic.edu.au/school-fees-",
@@ -31653,7 +31807,40 @@
     "pages": 5,
     "errors": 1
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 1712
+     },
+     {
+      "years": "1-2",
+      "tuition": 1771
+     },
+     {
+      "years": "3-4",
+      "tuition": 1712
+     },
+     {
+      "years": "5-6",
+      "tuition": 2084
+     }
+    ],
+    "other_compulsory": "Diocesan capital works levy $572.00 per family",
+    "source": "school_website",
+    "source_url": "https://www.stphilsbathurst.catholic.edu.au/_file/media/193/bthstp_2024_single_fee.pdf",
+    "components": [
+     {
+      "name": "Capital works levy",
+      "unit": "per_family",
+      "amount": 572
+     }
+    ],
+    "sibling": "School fee discounts: 15% for the 2nd child, 30% for the 3rd, 45% for the 4th and later."
+   }
   },
   "43559": {
    "school_name": "St Edward's Catholic Primary School Canowindra",
@@ -31672,7 +31859,7 @@
   "43560": {
    "school_name": "Sacred Heart Catholic Primary School Coolah",
    "website": "https://sacredheartcoolah.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://sacredheartcoolah.catholic.edu.au/fee-schedule",
@@ -31682,7 +31869,32 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student",
+    "by_year": [
+     {
+      "years": "K-4",
+      "tuition": 1551
+     },
+     {
+      "years": "5-6",
+      "tuition": 2044
+     }
+    ],
+    "other_compulsory": "Diocesan capital works levy $586.00 per family",
+    "source": "school_website",
+    "source_url": "https://shcpscoolah.schoolzineplus.com/_file/media/1913/colshp_2025_single_fee_1_1_.pdf",
+    "components": [
+     {
+      "name": "Capital works levy",
+      "unit": "per_family",
+      "amount": 586
+     }
+    ],
+    "sibling": "School fee discounts: 15% for the 2nd child, 30% for the 3rd, 45% for the 4th and later."
+   }
   },
   "43561": {
    "school_name": "St Brigid's Catholic Primary School Coonamble",
@@ -32106,7 +32318,7 @@
   "43576": {
    "school_name": "St Laurence's Catholic Primary School Dubbo",
    "website": "https://www.stlaurences.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://stlcpsdubbo.schoolzineplus.com/_file/media/1080/2025_fee_schedule.pdf"
@@ -32115,7 +32327,32 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student",
+    "by_year": [
+     {
+      "years": "K-4",
+      "tuition": 2027
+     },
+     {
+      "years": "5-6",
+      "tuition": 2339
+     }
+    ],
+    "other_compulsory": "Diocesan capital works levy $586.00 per family",
+    "source": "school_website",
+    "source_url": "https://stlcpsdubbo.schoolzineplus.com/_file/media/1080/2025_fee_schedule.pdf",
+    "components": [
+     {
+      "name": "Capital works levy",
+      "unit": "per_family",
+      "amount": 586
+     }
+    ],
+    "sibling": "School fee discounts: 15% for the 2nd child, 30% for the 3rd, 45% for the 4th and later."
+   }
   },
   "43577": {
    "school_name": "La Salle Academy Lithgow",
@@ -32366,7 +32603,7 @@
   "43585": {
    "school_name": "St John's Parish School",
    "website": "https://cobar.wf.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-18",
    "fee_pages": [
     "https://cobar.wf.catholic.edu.au/enroling-my-child/school-fees/"
@@ -32377,7 +32614,21 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_family",
+    "basis": "annual school fees for a one-child family",
+    "by_year": [
+     {
+      "years": "K-6",
+      "total": 1597.55
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cobar.wf.catholic.edu.au/enroling-my-child/school-fees/",
+    "sibling": "Published family totals: $2519.15 for 2 children, $3180.15 for 3, $3428.15 for 4."
+   }
   },
   "43586": {
    "school_name": "St Joseph's Parish School",
@@ -32398,7 +32649,7 @@
   "43587": {
    "school_name": "St Michael's Parish School",
    "website": "https://deniliquin.wf.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-18",
    "fee_pages": [
     "https://deniliquin.wf.catholic.edu.au/enroling-my-child/school-fees/"
@@ -32409,7 +32660,21 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "full yearly fee total for a one-child family (based on the highest IT levy)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "total": 2047.5
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://deniliquin.wf.catholic.edu.au/enroling-my-child/school-fees/",
+    "sibling": "Published family totals: $3,507.18 for 2 children, $4,665.14 for 3, $5,699.37 with a 4th or later child."
+   }
   },
   "43588": {
    "school_name": "St Laurence's Parish School",
@@ -32952,7 +33217,7 @@
   "43622": {
    "school_name": "Sacred Heart Primary School",
    "website": "http://web.shkww.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://shkww.catholic.edu.au/fees/"
@@ -32961,7 +33226,22 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for one child; total adds the resource fee and building levy",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 1970,
+      "total": 2190
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://shkww.catholic.edu.au/fees/",
+    "sibling": "Tuition for further children: $1576 for the 2nd (20% off), $985 for the 3rd (50% off), $197 for the 4th (90% off)."
+   }
   },
   "43623": {
    "school_name": "Henschke Primary School",
@@ -44445,7 +44725,7 @@
   "45650": {
    "school_name": "St Augustine's School",
    "website": "http://www.samaryborough.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://staugmaryborough.schoolzineplus.com/_file/media/2375/st_augustine_s_ps_fees_and_levies_2025.pdf",
@@ -44455,7 +44735,49 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); resource fee per student and capital levy per family are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 890
+     }
+    ],
+    "other_compulsory": "Capital levy $340 per family; resource fee $275-$360 per student by year level",
+    "source": "school_website",
+    "source_url": "https://www.samaryborough.catholic.edu.au/_file/media/2375/st_augustine_s_ps_fees_and_levies_2025.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 340
+     },
+     {
+      "name": "Resource fee",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P",
+        "amount": 290
+       },
+       {
+        "years": "1-2",
+        "amount": 275
+       },
+       {
+        "years": "3-4",
+        "amount": 330
+       },
+       {
+        "years": "5-6",
+        "amount": 360
+       }
+      ]
+     }
+    ]
+   }
   },
   "45651": {
    "school_name": "St Mary's School",
@@ -48521,19 +48843,50 @@
   "45828": {
    "school_name": "St Patrick's School",
    "website": "http://www.stpstratford.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [],
    "crawl": {
     "pages": 8,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child) (family fee rises slightly with more children)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1380
+     }
+    ],
+    "other_compulsory": "Capital fee $300 per family; excursion levy $140 and curriculum levy $200 per child",
+    "source": "school_website",
+    "source_url": "https://stpstratford.schoolzineplus.com/_file/media/1780/2026_parent_handbook_copy.pdf",
+    "components": [
+     {
+      "name": "Capital fee",
+      "unit": "per_family",
+      "amount": 300
+     },
+     {
+      "name": "Excursion levy",
+      "unit": "per_student",
+      "amount": 140
+     },
+     {
+      "name": "Curriculum levy",
+      "unit": "per_student",
+      "amount": 200
+     }
+    ],
+    "sibling": "Family fee: $1400 for 2 children, $1435 for 3 or 4."
+   }
   },
   "45829": {
    "school_name": "St Joseph's School",
    "website": "http://www.trafalgar.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://www.trafalgar.catholic.edu.au/school-fees",
@@ -48543,7 +48896,37 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "yearly fee for a one-student family: family fee plus capital levy, plus that child's year-level levies",
+    "by_year": [
+     {
+      "years": "P-2",
+      "total": 1617
+     },
+     {
+      "years": "3",
+      "total": 1882
+     },
+     {
+      "years": "4",
+      "total": 1892
+     },
+     {
+      "years": "5",
+      "total": 2022
+     },
+     {
+      "years": "6",
+      "total": 2087
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://stjtrafalgar.schoolzineplus.com/_file/media/2722/fee_structure_final_2025.pdf",
+    "sibling": "A second child adds only their year-level levies; the family fee and capital levy are not charged again."
+   }
   },
   "45830": {
    "school_name": "St Patrick's School",
@@ -50423,7 +50806,7 @@
   "45923": {
    "school_name": "St Vincent de Paul's School",
    "website": "http://www.stvmorwell.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://www.stvmorwell.catholic.edu.au/school-fees-and-booklist",
@@ -50434,7 +50817,40 @@
     "pages": 16,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); a per-student levy (including camp) is added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1100
+     }
+    ],
+    "other_compulsory": "Per-student levy including camp $500 (Prep-Year 2), $900 (Years 3-4), $650 (Years 5-6)",
+    "source": "school_website",
+    "source_url": "https://stvmorwell.schoolzineplus.com/_file/media/1892/parent_notification_2025_fee_schedule_newsletter_article.pdf",
+    "components": [
+     {
+      "name": "Student levy and camp",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 500
+       },
+       {
+        "years": "3-4",
+        "amount": 900
+       },
+       {
+        "years": "5-6",
+        "amount": 650
+       }
+      ]
+     }
+    ]
+   }
   },
   "45924": {
    "school_name": "St Mary's School",
@@ -50897,14 +51313,40 @@
   "45944": {
    "school_name": "Ss Peter & Paul's School",
    "website": "http://www.sppdcstr.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child) (family fee rises with more children)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2380
+     }
+    ],
+    "other_compulsory": "Capital levy $310 per family; book and curriculum levy $290, excursion levy $100 and swimming levy $110 per child",
+    "source": "school_website",
+    "source_url": "https://www.sppdcstr.catholic.edu.au/enrolment",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 310
+     },
+     {
+      "name": "Book and curriculum levy",
+      "unit": "per_student",
+      "amount": 290
+     }
+    ],
+    "sibling": "Family fee: $2,840 for 2 children, $3,280 for 3 or more."
+   }
   },
   "45945": {
    "school_name": "St Mary of the Angels College",
@@ -52929,7 +53371,7 @@
   "46051": {
    "school_name": "St Augustine's School",
    "website": "http://www.safranksth.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://www.safranksth.catholic.edu.au/page/206/School-Fees"
@@ -52938,7 +53380,37 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); student levy and maintenance levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1885
+     }
+    ],
+    "other_compulsory": "Student levy $505.00 per child; building maintenance levy $335.00 and grounds maintenance levy $315.00 per family",
+    "source": "school_website",
+    "source_url": "https://www.safranksth.catholic.edu.au/page/206/School-Fees",
+    "components": [
+     {
+      "name": "Student levy",
+      "unit": "per_student",
+      "amount": 505
+     },
+     {
+      "name": "Building maintenance levy",
+      "unit": "per_family",
+      "amount": 335
+     },
+     {
+      "name": "Grounds maintenance levy",
+      "unit": "per_family",
+      "amount": 315
+     }
+    ]
+   }
   },
   "46052": {
    "school_name": "St Francis of Assisi School",
@@ -53365,14 +53837,48 @@
   "46073": {
    "school_name": "Our Lady of Fatima School",
    "website": "http://www.fatimarosebud.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); a year-level student levy is added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2011.7
+     }
+    ],
+    "other_compulsory": "Student levy $570 (Prep-Year 2), $590 (Years 3-4), $690 (Years 5-6)",
+    "source": "school_website",
+    "source_url": "https://0c6753ab-aea8-4be7-8704-a69eb1dafe91.filesusr.com/ugd/eebaf5_66a95d0ffbdb4380abeae84475cf7baa.pdf",
+    "components": [
+     {
+      "name": "Student levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 570
+       },
+       {
+        "years": "3-4",
+        "amount": 590
+       },
+       {
+        "years": "5-6",
+        "amount": 690
+       }
+      ]
+     }
+    ],
+    "sibling": "Family fee: $2,373.03 for 2 children, $2,395.41 for 3 or 4."
+   }
   },
   "46074": {
    "school_name": "St Justin's School",
@@ -54230,7 +54736,7 @@
   "46119": {
    "school_name": "Trinity Catholic School",
    "website": "http://www.tcs.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://tcs.catholic.edu.au/enrolment/school-fees/"
@@ -54239,7 +54745,32 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); tuition and activity levies per child are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1353
+     }
+    ],
+    "other_compulsory": "Building levy $100 per family; tuition levy $460, excursions $160 and swimming $130 per child",
+    "source": "school_website",
+    "source_url": "https://tcs.catholic.edu.au/enrolment/school-fees/",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_family",
+      "amount": 100
+     },
+     {
+      "name": "Tuition levy",
+      "unit": "per_student",
+      "amount": 460
+     }
+    ]
+   }
   },
   "46120": {
    "school_name": "DOXA School Bendigo",
@@ -55330,7 +55861,7 @@
   "46161": {
    "school_name": "Bayview College",
    "website": "http://www.bayview.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://bayview.vic.edu.au/enrolment/fees/"
@@ -55339,7 +55870,37 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 5960
+     },
+     {
+      "years": "8",
+      "tuition": 6220
+     },
+     {
+      "years": "9",
+      "tuition": 6560
+     },
+     {
+      "years": "10",
+      "tuition": 7140
+     },
+     {
+      "years": "11-12",
+      "tuition": 7710
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://bayview.vic.edu.au/wp-content/uploads/2024/06/Enrolment-Pack-Prospectus-2023-24.pdf",
+    "sibling": "22% off for the second child, 80% off for the third, fourth and later free."
+   }
   },
   "46162": {
    "school_name": "Presbyterian Ladies' College",
@@ -60505,7 +61066,7 @@
   "46343": {
    "school_name": "Maharishi School of the Age of Enlightenment",
    "website": "http://www.maharishischool.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://www.maharishischool.vic.edu.au/fee-structure"
@@ -60514,7 +61075,27 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (a co-curricular fee is added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 7815
+     }
+    ],
+    "other_compulsory": "Co-curricular fee $810 per student",
+    "source": "school_website",
+    "source_url": "https://www.maharishischool.vic.edu.au/fee-structure",
+    "components": [
+     {
+      "name": "Co-curricular fee",
+      "unit": "per_student",
+      "amount": 810
+     }
+    ]
+   }
   },
   "46344": {
    "school_name": "Shepparton Christian College",
@@ -61042,7 +61623,7 @@
   "46371": {
    "school_name": "Mildura Christian College",
    "website": "http://www.milduracc.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://www.milduracc.vic.edu.au/wp-content/uploads/Fee-Schedule-2025.pdf"
@@ -61051,7 +61632,65 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published amounts for the second, third and fourth child; total adds levies for the first child (child columns are the published totals)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 1510,
+      "total": 2020,
+      "child_2": 1567,
+      "child_3": 1265,
+      "child_4": 510
+     },
+     {
+      "years": "1-2",
+      "tuition": 1630,
+      "total": 2240,
+      "child_2": 1751,
+      "child_3": 1425,
+      "child_4": 610
+     },
+     {
+      "years": "3-4",
+      "tuition": 1820,
+      "total": 2610,
+      "child_2": 2064,
+      "child_3": 1700,
+      "child_4": 790
+     },
+     {
+      "years": "5-6",
+      "tuition": 1820,
+      "total": 2770,
+      "child_2": 2224,
+      "child_3": 1860,
+      "child_4": 950
+     },
+     {
+      "years": "7-8",
+      "tuition": 2365,
+      "total": 3465,
+      "child_2": 2756,
+      "child_3": 2283,
+      "child_4": 1100
+     },
+     {
+      "years": "9-10",
+      "tuition": 2365,
+      "total": 3565,
+      "child_2": 2856,
+      "child_3": 2383,
+      "child_4": 1200
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.milduracc.vic.edu.au/wp-content/uploads/Fee-Schedule-2025.pdf"
+   }
   },
   "46372": {
    "school_name": "St Paul's Anglican Grammar School - Traralgon Campus",
@@ -62004,7 +62643,7 @@
   "47661": {
    "school_name": "St Mary's School",
    "website": "https://www.smwarwick.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://smpswarwick.schoolzineplus.com/_file/media/10739/school_fees_2025.pdf"
@@ -62013,7 +62652,21 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "family tuition per term for one student (plus an IT charge per student), 4 terms a year",
+    "by_year": [
+     {
+      "years": "P-6",
+      "per_term": 534,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://smpswarwick.schoolzineplus.com/_file/media/10739/school_fees_2025.pdf"
+   }
   },
   "47663": {
    "school_name": "Southern Cross Catholic College - Kippa-Ring Campus",
@@ -78971,7 +79624,7 @@
   "48878": {
    "school_name": "St Joseph's Primary School",
    "website": "http://www.stjosephsby.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://stjosephsby.wa.edu.au/parents/school-fees/"
@@ -78980,7 +79633,20 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per primary student (amenities and other levies added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1380
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://stjosephsby.wa.edu.au/parents/school-fees/"
+   }
   },
   "48880": {
    "school_name": "St Mary Star of the Sea College",
@@ -87744,7 +88410,7 @@
   "49712": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjsr.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjsr.catholic.edu.au/enrolment/school-fees"
@@ -87753,7 +88419,23 @@
     "pages": 7,
     "errors": 9
    },
-   "note": "Fee page shows 2025 fees only; no 2026 or later figures among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no fee for the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1490,
+      "child_2": 998,
+      "child_3": 671
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sjsr.catholic.edu.au/enrolment/school-fees"
+   }
   },
   "49713": {
    "school_name": "Mary MacKillop College",
@@ -88295,7 +88977,7 @@
   "49731": {
    "school_name": "St John Bosco School",
    "website": "http://www.sjb.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.sjb.catholic.edu.au/your-enrolment/school-fees",
@@ -88305,7 +88987,23 @@
     "pages": 9,
     "errors": 7
    },
-   "note": "Fee page shows 2025 fees only; no 2026 or later figures among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (no charge for the fourth child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2300,
+      "child_2": 2150,
+      "child_3": 2000
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sjb.catholic.edu.au/your-enrolment/school-fees"
+   }
   },
   "49732": {
    "school_name": "St Francis of Assisi School",
@@ -88859,7 +89557,7 @@
   "49754": {
    "school_name": "St Patrick's School",
    "website": "http://www.stpatsmp.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpatsmp.catholic.edu.au/enrolment/school-fees"
@@ -88868,7 +89566,20 @@
     "pages": 10,
     "errors": 6
    },
-   "note": "Fee page shows 2025 fees only; no 2026 or later figures among the pages fetched."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual full fee per child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1900
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stpatsmp.catholic.edu.au/enrolment/school-fees"
+   }
   },
   "49755": {
    "school_name": "St Anthony's Catholic Primary School",
@@ -89490,7 +90201,7 @@
   "49779": {
    "school_name": "St Columba's Memorial School",
    "website": "http://www.scms.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.scms.catholic.edu.au/your-enrolment/school-fees",
@@ -89500,7 +90211,23 @@
     "pages": 6,
     "errors": 10
    },
-   "note": "Only a 2024 fee schedule was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child (third and later)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1650,
+      "child_2": 1320,
+      "child_3": 990
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.scms.catholic.edu.au/__files/f/16665/Fee_Schedule_2024.pdf"
+   }
   },
   "49780": {
    "school_name": "Caritas College",
@@ -89598,7 +90325,7 @@
   "49785": {
    "school_name": "Our Lady of Hope School",
    "website": "http://www.oloh.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.oloh.catholic.edu.au/our-fees",
@@ -89610,7 +90337,24 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Only a 2024 fee schedule was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published amounts for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2990,
+      "child_2": 2520,
+      "child_3": 1740,
+      "child_4": 635
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://oloh.schoolzineplus.com/_file/media/916/2024_fee_schedule.pdf"
+   }
   },
   "49786": {
    "school_name": "St John's Grammar School - Secondary Campus",
@@ -93771,7 +94515,7 @@
   "49986": {
    "school_name": "Canberra Christian School",
    "website": "http://ccs.act.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://ccs.act.edu.au/wp-content/uploads/2024/05/FEES-SCHEDULE-2024.pdf"
@@ -93780,7 +94524,26 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "Only a 2024 fee schedule was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds general service, sport and parent involvement charges",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 2898,
+      "total": 4389
+     },
+     {
+      "years": "3-6",
+      "tuition": 2898,
+      "total": 4947
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://ccs.act.edu.au/wp-content/uploads/2024/05/FEES-SCHEDULE-2024.pdf"
+   }
   },
   "49987": {
    "school_name": "Canberra Girls Grammar School - Junior School",
@@ -96984,14 +97747,39 @@
   "50603": {
    "school_name": "Al Hikma College",
    "website": "http://alhikma.nsw.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
    },
-   "note": "The only fee schedule found is in an enrolment policy dated April 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per child (schedule in an enrolment policy dated April 2024)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 2400
+     }
+    ],
+    "other_compulsory": "Building levy $400 and textbook fee $150 per child per year",
+    "source": "school_website",
+    "source_url": "https://www.alhikma.nsw.edu.au/wp-content/uploads/2026/03/Enrolment-Policy-April-2024.pdf",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_student",
+      "amount": 400
+     },
+     {
+      "name": "Textbook fee",
+      "unit": "per_student",
+      "amount": 150
+     }
+    ]
+   }
   },
   "50604": {
    "school_name": "Aspect Riverina School, Wagga Wagga Campus",
@@ -100274,7 +101062,7 @@
   "52373": {
    "school_name": "Tamar Valley Steiner School",
    "website": "http://www.tamarvalleysteiner.com.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.tamarvalleysteiner.tas.edu.au/assets/files/final_fees_and_levies_brochure_2024.pdf",
@@ -100284,7 +101072,36 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Only a 2024 fees brochure was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student; total adds the additional-materials levy and per-family building levy as published",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 2615,
+      "total": 3515
+     },
+     {
+      "years": "1-2",
+      "tuition": 2725,
+      "total": 3935
+     },
+     {
+      "years": "3-4",
+      "tuition": 2890,
+      "total": 4350
+     },
+     {
+      "years": "5-6",
+      "tuition": 2950,
+      "total": 4465
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.tamarvalleysteiner.tas.edu.au/assets/files/final_fees_and_levies_brochure_2024.pdf"
+   }
   },
   "52374": {
    "school_name": "The Children's House Montessori",
@@ -106346,7 +107163,7 @@
   "53050": {
    "school_name": "The Village School Gold Coast",
    "website": "http://www.thevillageschoolgoldcoast.com.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "http://www.thevillageschoolgoldcoast.com.au/feestructure.html"
@@ -106355,7 +107172,20 @@
     "pages": 3,
     "errors": 1
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student (tuition, stationery, learning materials, excursions)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 7695.75
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "http://www.thevillageschoolgoldcoast.com.au/feestructure.html"
+   }
   },
   "53056": {
    "school_name": "Indie School - Devonport (Burnie Campus)",
@@ -106620,14 +107450,20 @@
   "53092": {
    "school_name": "Plenty River College",
    "website": "https://prc.vic.edu.au/",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 3,
     "errors": 1
    },
    "fee_pages": [],
-   "note": "The only fee schedule published is for 2025."
+   "fees_description": {
+    "fee_year": 2025,
+    "pricing_model": "by_program",
+    "summary": "Full year fees by program: Victorian Pathways Certificate $1300, VCE and VCE Vocational Major $1500, in-house VET $1000 (concession fees are half).",
+    "source": "school_website",
+    "source_url": "https://prc.vic.edu.au/wp-content/uploads/2025/06/Enrolment-Agreement-2025-V2.pdf"
+   }
   },
   "53093": {
    "school_name": "Lysterfield Lake College",
@@ -109506,7 +110342,7 @@
   "53467": {
    "school_name": "Carlo Acutis Catholic Primary School",
    "website": "https://carloacutis.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-19",
    "fee_pages": [
     "https://carloacutis.catholic.edu.au/school-fees/"
@@ -109515,7 +110351,32 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); building levy per family and student levy per student are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2000
+     }
+    ],
+    "other_compulsory": "Building levy $250 per family; student levy $500 per student",
+    "source": "school_website",
+    "source_url": "https://carloacutis.catholic.edu.au/school-fees/",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_family",
+      "amount": 250
+     },
+     {
+      "name": "Student levy",
+      "unit": "per_student",
+      "amount": 500
+     }
+    ]
+   }
   },
   "53468": {
    "school_name": "Corner Inlet College",

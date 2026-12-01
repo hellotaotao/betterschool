@@ -128,6 +128,16 @@ export function getFeeRecord(acaraId: number): FeeRecord {
   return { status: 'unavailable', checked: entry.checked };
 }
 
+/**
+ * Whether the schedule is for a year before the one in which it was checked.
+ * Some schools publish late or not at all online, and an older schedule is still
+ * a useful guide (fees move a few per cent a year), so it is kept and labelled.
+ */
+export function isOlderSchedule(feeYear: number | null, checked: string): boolean {
+  const checkedYear = Number(checked.slice(0, 4));
+  return feeYear != null && Number.isInteger(checkedYear) && feeYear < checkedYear;
+}
+
 /** Whether the primary schedule figure is charged per household rather than per student. */
 export function isPerFamilyFee(fees: PublishedFees): boolean {
   return fees.billing_unit === 'per_family'
