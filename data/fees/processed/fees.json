@@ -53,24 +53,26 @@
   "40001": {
    "school_name": "Fahan School",
    "website": "http://www.fahan.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40002": {
    "school_name": "Geneva Christian College",
    "website": "http://www.geneva.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40003": {
    "school_name": "Holy Rosary Catholic School",
@@ -175,13 +177,14 @@
   "40006": {
    "school_name": "Larmenier Catholic School",
    "website": "https://www.larmenier.tas.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "40007": {
    "school_name": "Launceston Church Grammar School",
@@ -369,7 +372,7 @@
   "40012": {
    "school_name": "Sacred Heart Catholic School",
    "website": "http://www.shg.tas.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://shg.tas.edu.au/school-fees",
@@ -381,6 +384,42 @@
    "crawl": {
     "pages": 12,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fees and levies per student",
+    "by_year": [
+     {
+      "years": "P-1",
+      "tuition": 2300
+     },
+     {
+      "years": "2",
+      "tuition": 2350
+     },
+     {
+      "years": "3-6",
+      "tuition": 2450
+     }
+    ],
+    "other_compulsory": "Capital levy $320 per family per year",
+    "source": "school_website",
+    "source_url": "https://shcsgeeveston.schoolzineplus.com/_file/media/423/schedule_of_fee_s_2026.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 320
+     }
+    ],
+    "read_via": "fee table published only as an image, read by eye",
+    "ocr_unconfirmed": [
+     2300,
+     2350,
+     2450,
+     320
+    ]
    }
   },
   "40013": {
@@ -451,13 +490,14 @@
   "40016": {
    "school_name": "St Brigid's Catholic School",
    "website": "http://www.stbrigidsnn.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40017": {
    "school_name": "St Brigid's Catholic School",
@@ -497,13 +537,14 @@
   "40018": {
    "school_name": "St Cuthbert's Catholic School",
    "website": "http://www.stcuthberts.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40019": {
    "school_name": "St John's Catholic School",
@@ -782,13 +823,14 @@
   "40027": {
    "school_name": "Stella Maris Catholic School",
    "website": "http://stellamaris.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 7,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40028": {
    "school_name": "The Friends' School",
@@ -911,7 +953,7 @@
   "40030": {
    "school_name": "The Cottage School",
    "website": "http://www.cottageschool.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://cottageschool.tas.edu.au/feed"
@@ -919,7 +961,8 @@
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "40031": {
    "school_name": "Launceston Christian School",
@@ -1333,13 +1376,14 @@
   "40043": {
    "school_name": "Circular Head Christian School",
    "website": "http://www.chcs.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "40044": {
    "school_name": "Southern Christian College",
@@ -1393,7 +1437,7 @@
   "40099": {
    "school_name": "Sacred Heart Catholic School",
    "website": "http://www.sacredheartl.tas.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sacredheartl.tas.edu.au/download/2025-schedule-of-fees-combined/"
@@ -1401,7 +1445,8 @@
    "crawl": {
     "pages": 5,
     "errors": 1
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "40230": {
    "school_name": "Tarremah Steiner School",
@@ -2176,13 +2221,14 @@
   "40269": {
    "school_name": "Australian Christian College - Launceston",
    "website": "https://www.acc.edu.au/launceston/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "40270": {
    "school_name": "Emmanuel Christian School",
@@ -3144,13 +3190,14 @@
   "40353": {
    "school_name": "St Paul's Catholic Primary School",
    "website": "http://www.stpaulsnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 1
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "40354": {
    "school_name": "Canberra Grammar School - Northside Infants Campus",
@@ -4156,7 +4203,7 @@
   "40680": {
    "school_name": "NT Christian College",
    "website": "https://www.ntcc.nt.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.ntcc.nt.edu.au/wp-content/uploads/sites/4/2024/10/FACTS-Tuition-Flyer.pdf"
@@ -4164,7 +4211,8 @@
    "crawl": {
     "pages": 4,
     "errors": 0
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "40684": {
    "school_name": "St Patrick's College",
@@ -5252,13 +5300,14 @@
   "40849": {
    "school_name": "Mapuru Yirralka College",
    "website": "http://www.arnhemweavers.com.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "40850": {
    "school_name": "Farmhouse Montessori School",
@@ -87688,13 +87737,14 @@
   "49688": {
    "school_name": "Cardijn College - Marian Campus",
    "website": "http://www.cardijn.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 6,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49689": {
    "school_name": "Gleeson College",
@@ -87848,7 +87898,7 @@
   "49692": {
    "school_name": "St Barbara's Parish School",
    "website": "http://stbarbs.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stbarbs.catholic.edu.au/enrolment/fees"
@@ -87856,7 +87906,8 @@
    "crawl": {
     "pages": 6,
     "errors": 10
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49693": {
    "school_name": "Blackfriars Priory School",
@@ -88881,7 +88932,7 @@
   "49717": {
    "school_name": "St Paul's College",
    "website": "http://www.stpauls.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpauls.sa.edu.au/tours-enrolment/fees"
@@ -88889,7 +88940,8 @@
    "crawl": {
     "pages": 13,
     "errors": 3
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49718": {
    "school_name": "Star of the Sea School",
@@ -89205,7 +89257,7 @@
   "49727": {
    "school_name": "Our Lady Queen of Peace School",
    "website": "http://www.olqp.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olqp.catholic.edu.au/enrolment/school-fees"
@@ -89213,12 +89265,13 @@
    "crawl": {
     "pages": 10,
     "errors": 6
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49728": {
    "school_name": "Our Lady of the River School",
    "website": "http://www.olor.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olor.catholic.edu.au/enrolment/school-fees"
@@ -89226,7 +89279,8 @@
    "crawl": {
     "pages": 7,
     "errors": 9
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49730": {
    "school_name": "Immaculate Heart of Mary School",
@@ -89444,13 +89498,14 @@
   "49737": {
    "school_name": "St Margaret Mary's School",
    "website": "http://www.smms.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49738": {
    "school_name": "St Anthony's School",
@@ -89574,13 +89629,14 @@
   "49743": {
    "school_name": "Our Lady of La Vang School",
    "website": "http://www.lavang.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 6,
     "errors": 10
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49744": {
    "school_name": "Our Lady of Grace School",
@@ -89974,7 +90030,7 @@
   "49757": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjomb.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjomb.catholic.edu.au/enrolments/fees"
@@ -89982,7 +90038,8 @@
    "crawl": {
     "pages": 12,
     "errors": 4
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49758": {
    "school_name": "St Joseph's Memorial School",
@@ -90174,7 +90231,7 @@
   "49765": {
    "school_name": "Rosary School",
    "website": "http://www.rosary.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.rosary.catholic.edu.au/enrolment/fees"
@@ -90182,7 +90239,8 @@
    "crawl": {
     "pages": 9,
     "errors": 7
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49766": {
    "school_name": "Tenison Woods Catholic Primary School",
@@ -90534,13 +90592,14 @@
   "49780": {
    "school_name": "Caritas College",
    "website": "http://www.cc.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 6,
     "errors": 10
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49781": {
    "school_name": "Antonio Catholic School",
@@ -90685,13 +90744,14 @@
   "49787": {
    "school_name": "Prescott College",
    "website": "http://www.prescottcollege.com.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 3
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49788": {
    "school_name": "Heritage College Incorporated",
@@ -90947,13 +91007,14 @@
   "49792": {
    "school_name": "Temple Christian College",
    "website": "http://www.templecc.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "49793": {
    "school_name": "Concordia College",
@@ -91644,7 +91705,7 @@
   "49810": {
    "school_name": "Seymour College",
    "website": "http://www.seymour.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.seymour.sa.edu.au/early-years-fee-schedule-request/",
@@ -91656,7 +91717,8 @@
    "crawl": {
     "pages": 15,
     "errors": 0
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49811": {
    "school_name": "Prince Alfred College",
@@ -91983,7 +92045,7 @@
   "49817": {
    "school_name": "Westminster School",
    "website": "http://www.westminster.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.westminster.sa.edu.au/enrolments/fee-schedule"
@@ -91991,12 +92053,13 @@
    "crawl": {
     "pages": 15,
     "errors": 1
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49818": {
    "school_name": "Wilderness School",
    "website": "http://www.wilderness.com.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://wilderness.com.au/fees"
@@ -92004,7 +92067,8 @@
    "crawl": {
     "pages": 16,
     "errors": 0
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49819": {
    "school_name": "Willunga Waldorf School",
@@ -92325,7 +92389,7 @@
   "49825": {
    "school_name": "Faith Lutheran College - Faith Campus",
    "website": "http://www.faith.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.faith.sa.edu.au/enrolment/fees"
@@ -92333,7 +92397,8 @@
    "crawl": {
     "pages": 10,
     "errors": 0
-   }
+   },
+   "note": "Fee pages were reached but show no figures."
   },
   "49826": {
    "school_name": "Golden Grove Lutheran Primary School",
@@ -93445,13 +93510,14 @@
   "49851": {
    "school_name": "Pedare Christian College",
    "website": "http://www.pedarecc.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49852": {
    "school_name": "Rivergum Christian College",
@@ -93516,13 +93582,14 @@
   "49853": {
    "school_name": "Horizon Christian School",
    "website": "http://www.horizon.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "49854": {
    "school_name": "OneSchool Global SA - Aberfoyle Campus",
@@ -93540,7 +93607,7 @@
   "49855": {
    "school_name": "Tatachilla Lutheran College",
    "website": "https://www.tatachilla.sa.edu.au/",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.tatachilla.sa.edu.au/enrolment/tuition-fees"
@@ -93548,6 +93615,73 @@
    "crawl": {
     "pages": 12,
     "errors": 2
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published fees for the second, third and fourth-and-later child",
+    "by_year": [
+     {
+      "years": "R",
+      "tuition": 4950,
+      "child_2": 4750,
+      "child_3": 4450,
+      "child_4": 500
+     },
+     {
+      "years": "1-2",
+      "tuition": 6300,
+      "child_2": 5300,
+      "child_3": 4450,
+      "child_4": 500
+     },
+     {
+      "years": "3-4",
+      "tuition": 6900,
+      "child_2": 5700,
+      "child_3": 4950,
+      "child_4": 500
+     },
+     {
+      "years": "5-6",
+      "tuition": 7200,
+      "child_2": 5700,
+      "child_3": 4950,
+      "child_4": 500
+     },
+     {
+      "years": "7",
+      "tuition": 8200,
+      "child_2": 6750,
+      "child_3": 4950,
+      "child_4": 500
+     },
+     {
+      "years": "8-9",
+      "tuition": 8300,
+      "child_2": 6750,
+      "child_3": 4950,
+      "child_4": 500
+     },
+     {
+      "years": "10-11",
+      "tuition": 8950,
+      "child_2": 7150,
+      "child_3": 4950,
+      "child_4": 500
+     },
+     {
+      "years": "12",
+      "tuition": 8550,
+      "child_2": 7150,
+      "child_3": 4950,
+      "child_4": 500
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.tatachilla.sa.edu.au/__files/f/9580631/2026_Fee_Schedule.pdf"
    }
   },
   "49857": {
@@ -93916,24 +94050,26 @@
   "49866": {
    "school_name": "St Michael's Lutheran School, Hahndorf Inc",
    "website": "http://www.stmichaels.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49868": {
    "school_name": "Redeemer Lutheran School",
    "website": "http://www.redeemer.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49869": {
    "school_name": "Lobethal Lutheran School",
@@ -93968,13 +94104,14 @@
   "49870": {
    "school_name": "Loxton Lutheran School",
    "website": "http://www.loxton-lutheran.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "49871": {
    "school_name": "St Jakobi Lutheran School",
@@ -94054,13 +94191,14 @@
   "49875": {
    "school_name": "Prescott Primary School, Northern",
    "website": "http://www.prescott.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "49876": {
    "school_name": "St Paul Lutheran School",
@@ -94092,13 +94230,14 @@
   "49877": {
    "school_name": "Suneden Specialist School",
    "website": "http://www.suneden.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49881": {
    "school_name": "Investigator College",
@@ -94196,7 +94335,7 @@
   "49957": {
    "school_name": "Holy Family Primary School",
    "website": "http://www.holyfamily.act.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.holyfamily.act.edu.au/fees",
@@ -94206,6 +94345,25 @@
    "crawl": {
     "pages": 14,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual school fee for a family with one child at the school and none at a systemic Catholic secondary college",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 4493
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://hfpsgowrie.schoolzineplus.com/_file/media/1432/school_fees_for_2026_website_.pdf",
+    "sibling": "Published family totals with no children at a systemic secondary college: 6,740 for 2 children, 8,087 for 3, 8,986 for 4.",
+    "read_via": "fee table published only as an image, read by eye",
+    "ocr_unconfirmed": [
+     4493
+    ]
    }
   },
   "49958": {
@@ -94498,13 +94656,14 @@
   "49966": {
    "school_name": "St Benedict's Primary School",
    "website": "http://www.stbenedicts.act.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49967": {
    "school_name": "St Clare of Assisi Primary School",
@@ -94635,13 +94794,14 @@
   "49970": {
    "school_name": "St Francis Xavier College",
    "website": "http://www.sfx.act.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 6,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "49971": {
    "school_name": "St John the Apostle Primary School",
@@ -95365,13 +95525,14 @@
   "49991": {
    "school_name": "Canberra Montessori School",
    "website": "https://cms.act.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "49992": {
    "school_name": "Covenant Christian School",
@@ -95716,57 +95877,62 @@
   "50142": {
    "school_name": "Ltyentye Apurte Catholic School",
    "website": "http://www.lacecnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "50143": {
    "school_name": "Murrupurtiyanuwu Catholic Primary School",
    "website": "https://www.mcpsbathurst.com.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "50144": {
    "school_name": "Our Lady of the Sacred Heart Thamarrurr Catholic College",
    "website": "http://www.olshtnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50145": {
    "school_name": "St Francis Xavier Catholic School",
    "website": "http://www.sfxnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50146": {
    "school_name": "Xavier Catholic College",
    "website": "http://www.xcecnt.catholic.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50147": {
    "school_name": "The Essington School",
@@ -95923,7 +96089,7 @@
   "50151": {
    "school_name": "Living Waters Lutheran School",
    "website": "http://www.livingwaterslutheranschool.nt.edu.au",
-   "status": "fetched",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.livingwaterslutheranschool.nt.edu.au/enrolment-enquiries/school-fees/"
@@ -95931,6 +96097,23 @@
    "crawl": {
     "pages": 5,
     "errors": 0
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual integrated fee for the first child; child_2/3 are the published fees for the second and third child; fourth child free",
+    "by_year": [
+     {
+      "years": "T-6",
+      "tuition": 4610,
+      "child_2": 3960,
+      "child_3": 2760
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://s3-ap-southeast-2.amazonaws.com/os-data-2/livingwaterslutheranschool/documents/fee_schedule_2026.pdf"
    }
   },
   "50152": {
@@ -96107,13 +96290,14 @@
   "50156": {
    "school_name": "Yirara College",
    "website": "https://yirara.nt.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50157": {
    "school_name": "Alice Springs Steiner School",
@@ -96257,13 +96441,14 @@
   "50161": {
    "school_name": "Yipirinya School",
    "website": "http://www.yipirinya.com.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50162": {
    "school_name": "Milkwood Steiner School",
@@ -96310,24 +96495,26 @@
   "50163": {
    "school_name": "Gawa Christian School",
    "website": "http://www.gcs.nt.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50164": {
    "school_name": "Tiwi College",
    "website": "http://www.tiwicollege.com/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 9,
     "errors": 1
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50212": {
    "school_name": "Pacific Valley Christian School",
@@ -97108,13 +97295,14 @@
   "50409": {
    "school_name": "Lambert School",
    "website": "http://www.lambertschool.tas.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50410": {
    "school_name": "Rosary Park Catholic School",
@@ -97226,13 +97414,14 @@
   "50419": {
    "school_name": "The Hills Montessori School - Wairoa Campus",
    "website": "http://www.montessori.sa.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "50420": {
    "school_name": "Berengarra School - Chadstone Campus",
@@ -101040,13 +101229,14 @@
   "52253": {
    "school_name": "Specialised Assistance School For Youth (SASY)",
    "website": "https://sasy.sa.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52254": {
    "school_name": "Adelaide International School",
@@ -101110,13 +101300,14 @@
   "52257": {
    "school_name": "Seaview Christian College",
    "website": "https://www.seaview.sa.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 5,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52259": {
    "school_name": "St Stephen's School - Early Learning Centre",
@@ -103622,13 +103813,14 @@
   "52575": {
    "school_name": "Australian Islamic College Adelaide",
    "website": "https://aic.sa.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 4
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52583": {
    "school_name": "SMYL Community College - Davey Street Campus",
@@ -103682,13 +103874,14 @@
   "52605": {
    "school_name": "Youthinc. Enterprise Academy",
    "website": "https://www.youthinc.org.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52612": {
    "school_name": "Alesco Secondary College - Tomaree Campus",
@@ -104547,13 +104740,14 @@
   "52684": {
    "school_name": "Indie School - Glenorchy",
    "website": "https://indieschool.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "52686": {
    "school_name": "Communities@Work Galilee School - Holder Campus",
@@ -105119,13 +105313,14 @@
   "52747": {
    "school_name": "Nawarddeken Academy Kabulwarnamyo School",
    "website": "https://www.nawarddekenacademy.com",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "52749": {
    "school_name": "Alta-1 College - Albany Marine VET Campus",
@@ -105519,13 +105714,14 @@
   "52796": {
    "school_name": "Indie School - Devonport",
    "website": "https://indieschool.edu.au/campus/devonport",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52798": {
    "school_name": "Southern Montessori School - Middle School Campus",
@@ -106403,13 +106599,14 @@
   "52900": {
    "school_name": "Indie School Elizabeth Campus",
    "website": "https://indieschool.edu.au/campus/elizabeth",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52911": {
    "school_name": "Alta-1 College - Sub Campus",
@@ -106916,13 +107113,14 @@
   "52976": {
    "school_name": "Edmund Rice Flexi School",
    "website": "https://erfs.flexi.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "52977": {
    "school_name": "St Mary’s College Melbourne - Presentation Campus",
@@ -107751,13 +107949,14 @@
   "53039": {
    "school_name": "Compass Catholic Community",
    "website": "https://www.compass.catholic.edu.au",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 12
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "53040": {
    "school_name": "Newcastle Grammar Bolton Street Campus",
@@ -107931,24 +108130,26 @@
   "53057": {
    "school_name": "Nawarddeken Academy Mamadawerre School",
    "website": "https://www.nawarddekenacademy.com",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "53058": {
    "school_name": "Nawarddeken Academy Manmoyi School",
    "website": "https://www.nawarddekenacademy.com",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "53076": {
    "school_name": "Faith Christian School of Distance Education",
@@ -109920,13 +110121,14 @@
   "53331": {
    "school_name": "St Benedict School",
    "website": "https://stbenedictschool.sa.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 2,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "53333": {
    "school_name": "Marymede Catholic College - Doreen",
@@ -110436,13 +110638,14 @@
   "53380": {
    "school_name": "FAME - Flexible Accredited Meaningful Engagement",
    "website": "https://fame.flexi.edu.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
-   }
+   },
+   "note": "No fee page among the pages fetched."
   },
   "53381": {
    "school_name": "Village High School - Watt St",
@@ -111470,13 +111673,14 @@
   "53492": {
    "school_name": "Nawarddeken Academy Kunmayali School",
    "website": "https://nawarddeken.org.au/",
-   "status": "fetched",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
-   }
+   },
+   "note": "Only the home page could be fetched."
   },
   "53493": {
    "school_name": "Alta-1 College - Warwick Campus",
