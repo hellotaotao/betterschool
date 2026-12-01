@@ -1819,14 +1819,15 @@
   "40242": {
    "school_name": "OneSchool Global - Hobart Campus",
    "website": "https://www.oneschoolglobal.com/regions/australia/tasmania/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
-   }
+   },
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "40244": {
    "school_name": "Newstead Christian School",
@@ -4195,14 +4196,15 @@
   "40685": {
    "school_name": "OneSchool Global WA",
    "website": "http://www.oneschoolglobal.com",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "40686": {
    "school_name": "Kwoorabup Community School",
@@ -5827,14 +5829,53 @@
   "40921": {
    "school_name": "Reddam House",
    "website": "https://www.reddamhouse.com.au/",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-18",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 30840
+     },
+     {
+      "years": "1-2",
+      "tuition": 33165
+     },
+     {
+      "years": "3-4",
+      "tuition": 38520
+     },
+     {
+      "years": "5-6",
+      "tuition": 40460
+     },
+     {
+      "years": "7-8",
+      "tuition": 43915
+     },
+     {
+      "years": "9-10",
+      "tuition": 46550
+     },
+     {
+      "years": "11-12",
+      "tuition": 49315
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.sydney.reddamhouse.com.au/sites/school17/files/2025-12/RHS_Fee_Schedule_2026.pdf",
+    "sibling": "Sibling discounts: 2.5% for the 2nd child, 5% for the 3rd and later."
+   }
   },
   "40923": {
    "school_name": "Key College, Chapel School campus",
@@ -35853,14 +35894,15 @@
   "43704": {
    "school_name": "OneSchool Global NSW - Maitland",
    "website": "https://www.oneschoolglobal.com/campus/australia/maitland/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43705": {
    "school_name": "Mount Sinai College",
@@ -36151,14 +36193,15 @@
   "43717": {
    "school_name": "OneSchool Global NSW - Wagga Wagga",
    "website": "https://www.oneschoolglobal.com/campus/australia/wagga-wagga/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43720": {
    "school_name": "Indie School Wodonga",
@@ -36192,14 +36235,15 @@
   "43724": {
    "school_name": "OneSchool Global NSW - Sydney",
    "website": "https://www.oneschoolglobal.com/campus/australia/sydney",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43726": {
    "school_name": "Bellfield College",
@@ -37250,14 +37294,15 @@
   "43786": {
    "school_name": "OneSchool Global NSW - Cowra",
    "website": "https://www.oneschoolglobal.com/campus/australia/cowra/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
-   }
+   },
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43787": {
    "school_name": "Orange Anglican Grammar School",
@@ -37587,14 +37632,15 @@
   "43798": {
    "school_name": "OneSchool Global NSW - Leeton",
    "website": "https://www.oneschoolglobal.com/campus/australia/leeton/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43799": {
    "school_name": "Namoi Valley Christian School",
@@ -38249,14 +38295,15 @@
   "43819": {
    "school_name": "OneSchool Global NSW - Condobolin",
    "website": "https://www.oneschoolglobal.com/campus/australia/condobolin/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43820": {
    "school_name": "Macquarie Anglican Grammar School",
@@ -38319,14 +38366,15 @@
   "43822": {
    "school_name": "OneSchool Global NSW - Armidale",
    "website": "https://www.oneschoolglobal.com/campus/australia/armidale/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43823": {
    "school_name": "Aspect Western Sydney School",
@@ -40754,14 +40802,15 @@
   "43902": {
    "school_name": "OneSchool Global NSW - Goulburn",
    "website": "https://www.oneschoolglobal.com/campus/australia/goulburn/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43903": {
    "school_name": "Richmond Christian College",
@@ -40851,50 +40900,54 @@
   "43907": {
    "school_name": "OneSchool Global NSW - Albury",
    "website": "https://www.oneschoolglobal.com/campus/australia/albury/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43908": {
    "school_name": "OneSchool Global NSW - Orange",
    "website": "https://www.oneschoolglobal.com/campus/australia/orange/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43910": {
    "school_name": "OneSchool Global NSW - Mount Victoria",
    "website": "https://www.oneschoolglobal.com/campus/australia/mount-victoria/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43911": {
    "school_name": "OneSchool Global NSW - Illawarra",
    "website": "https://www.oneschoolglobal.com/campus/australia/illawarra/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "43913": {
    "school_name": "Meriden School",
@@ -44111,7 +44164,7 @@
   "44023": {
    "school_name": "Northern Beaches Christian School",
    "website": "http://www.nbcs.nsw.edu.au/",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-14",
    "crawl": {
     "pages": 0,
@@ -44119,7 +44172,67 @@
     "home_error": "HTTP 403"
    },
    "fee_pages": [],
-   "note": "The fee schedule is a PDF on the school site, which refuses automated requests (https://www.nbcs.nsw.edu.au/wp-content/uploads/Tuition-Fees-10MIP-updated-02-02-26.pdf)."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child (the second child pays the same); child_3/4 are the published fees for the third (20% off) and fourth-and-later (50% off) child",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 14140,
+      "child_2": 14140,
+      "child_3": 11312,
+      "child_4": 7070
+     },
+     {
+      "years": "1-2",
+      "tuition": 14340,
+      "child_2": 14340,
+      "child_3": 11472,
+      "child_4": 7170
+     },
+     {
+      "years": "3-4",
+      "tuition": 16720,
+      "child_2": 16720,
+      "child_3": 13376,
+      "child_4": 8360
+     },
+     {
+      "years": "5-6",
+      "tuition": 18220,
+      "child_2": 18220,
+      "child_3": 14576,
+      "child_4": 9110
+     },
+     {
+      "years": "7-8",
+      "tuition": 21560,
+      "child_2": 21560,
+      "child_3": 17248,
+      "child_4": 10780
+     },
+     {
+      "years": "9-10",
+      "tuition": 22640,
+      "child_2": 22640,
+      "child_3": 18112,
+      "child_4": 11320
+     },
+     {
+      "years": "11-12",
+      "tuition": 26320,
+      "child_2": 26320,
+      "child_3": 21056,
+      "child_4": 13160
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.nbcs.nsw.edu.au/enrolment/",
+    "read_via": "fee table in a page tab, read in a browser (the site refuses the crawler)"
+   }
   },
   "44024": {
    "school_name": "Orange Christian School",
@@ -44512,13 +44625,39 @@
   "45636": {
    "school_name": "St Alipius' Parish School",
    "website": "http://www.saballarat.catholic.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 404"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family tuition fee (charged per family, not per child); capital levy per family and a student fee per child are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1520
+     }
+    ],
+    "other_compulsory": "Capital levy $440 per family; student fee and IT levy $445 per child; camps by year level",
+    "source": "school_website",
+    "source_url": "https://saballarat.catholic.edu.au/uploads/1/9/9/1/19915553/2026_fees.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 440
+     },
+     {
+      "name": "Student fee and IT levy",
+      "unit": "per_student",
+      "amount": 445
+     }
+    ]
    }
   },
   "45637": {
@@ -47445,14 +47584,36 @@
   "45760": {
    "school_name": "Our Lady of Mercy College",
    "website": "http://www.olmcheidelberg.catholic.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "UND_ERR_CONNECT_TIMEOUT"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual composite fee per student",
+    "by_year": [
+     {
+      "years": "7-12",
+      "tuition": 13048
+     }
+    ],
+    "other_compulsory": "Technology levy $368 per student",
+    "source": "school_website",
+    "source_url": "https://olmc-vic.s3.ap-southeast-2.amazonaws.com/uploads/Enrolment/2026-Fees-and-Charges-Schedule.pdf",
+    "components": [
+     {
+      "name": "Technology levy",
+      "unit": "per_student",
+      "amount": 368
+     }
+    ],
+    "sibling": "Family discount on the composite fee: 10% with 2 students, 20% with 3, 30% with 4."
+   }
   },
   "45761": {
    "school_name": "St Joseph's School",
@@ -49737,14 +49898,49 @@
   "45868": {
    "school_name": "Our Lady of the Sacred Heart College",
    "website": "http://www.olsh.vic.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual fee per student (includes camps, retreats and a leased laptop in Years 7-9)",
+    "by_year": [
+     {
+      "years": "7-8",
+      "tuition": 11983
+     },
+     {
+      "years": "9",
+      "tuition": 13445
+     },
+     {
+      "years": "10-11",
+      "tuition": 12061
+     },
+     {
+      "years": "12",
+      "tuition": 12490
+     }
+    ],
+    "other_compulsory": "Annual building levy $900 per family",
+    "source": "school_website",
+    "source_url": "https://www.olsh.vic.edu.au/enrolment/fees",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_family",
+      "amount": 900
+     }
+    ],
+    "sibling": "Sibling discount: $620 for the second student, $1,240 for each further student.",
+    "read_via": "fee page read in a browser (the site refuses the crawler)"
+   }
   },
   "45869": {
    "school_name": "St Bede's School",
@@ -55408,13 +55604,37 @@
   "46143": {
    "school_name": "Tarrington Lutheran School",
    "website": "http://www.tarringtonls.vic.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "ECONNREFUSED"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3 are the published fees for the second (20% off) and third (60% off) child; fourth child free",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2250,
+      "child_2": 1800,
+      "child_3": 900
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Composite charge $270.00 per child per year",
+    "source": "school_website",
+    "source_url": "https://tls.vic.edu.au/wp-content/uploads/2026-Fees-1.pdf",
+    "components": [
+     {
+      "name": "Composite charge",
+      "unit": "per_student",
+      "amount": 270
+     }
+    ]
    }
   },
   "46144": {
@@ -61578,14 +61798,15 @@
   "46360": {
    "school_name": "OneSchool Global Vic",
    "website": "https://www.oneschoolglobal.com/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "46362": {
    "school_name": "OneSchool Global Vic - Bendigo Centre",
@@ -86254,15 +86475,15 @@
   "49102": {
    "school_name": "Golden Hill Steiner School",
    "website": "http://www.goldenhill.wa.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
    },
-   "note": "2027 fee schedule lists amounts without readable class labels.",
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The site did not respond to the crawler; an earlier reading found the 2027 schedule lists amounts without readable class labels."
   },
   "49103": {
    "school_name": "Australian Islamic College (Dianella)",
@@ -93306,14 +93527,15 @@
   "49854": {
    "school_name": "OneSchool Global SA - Aberfoyle Campus",
    "website": "https://www.oneschoolglobal.com/",
-   "status": "blocked",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
-   }
+   },
+   "note": "OneSchool Global does not publish its campus fees on its website."
   },
   "49855": {
    "school_name": "Tatachilla Lutheran College",
@@ -102823,15 +103045,15 @@
   "52488": {
    "school_name": "Atlantis Beach Baptist College",
    "website": "https://www.abbc.wa.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
    },
-   "note": "Fee figures are in the text, but the table could not be matched to year levels, a stated period, or a single per-student amount.",
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The 2026 fee sheet lists Kindergarten $1 025.00, Pre-Primary to Year 6 $1 295.00 and Years 7-12 $1 510.00 without stating whether these are per term or per year."
   },
   "52489": {
    "school_name": "Austin Cove Baptist College - California Crescent Campus",
