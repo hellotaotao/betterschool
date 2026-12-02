@@ -61063,7 +61063,7 @@
   "46257": {
    "school_name": "Covenant College",
    "website": "http://www.covenant.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.covenant.vic.edu.au/enrolment/fees"
@@ -61072,7 +61072,94 @@
     "pages": 6,
     "errors": 2
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3/4 are the published fees for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 5250,
+      "child_2": 4730,
+      "child_3": 1885,
+      "child_4": 1050
+     },
+     {
+      "years": "1",
+      "tuition": 5675,
+      "child_2": 5170,
+      "child_3": 2155,
+      "child_4": 1135
+     },
+     {
+      "years": "2",
+      "tuition": 6105,
+      "child_2": 5545,
+      "child_3": 2710,
+      "child_4": 1220
+     },
+     {
+      "years": "3",
+      "tuition": 6570,
+      "child_2": 5930,
+      "child_3": 3120,
+      "child_4": 1315
+     },
+     {
+      "years": "4",
+      "tuition": 6995,
+      "child_2": 6330,
+      "child_3": 3165,
+      "child_4": 1400
+     },
+     {
+      "years": "5",
+      "tuition": 7375,
+      "child_2": 6645,
+      "child_3": 3395,
+      "child_4": 1475
+     },
+     {
+      "years": "6",
+      "tuition": 7830,
+      "child_2": 7080,
+      "child_3": 3605,
+      "child_4": 1565
+     },
+     {
+      "years": "7",
+      "tuition": 8345,
+      "child_2": 7520,
+      "child_3": 4070,
+      "child_4": 1670
+     },
+     {
+      "years": "8",
+      "tuition": 8785,
+      "child_2": 7910,
+      "child_3": 4390,
+      "child_4": 1755
+     },
+     {
+      "years": "9-10",
+      "tuition": 9580,
+      "child_2": 8615,
+      "child_3": 4715,
+      "child_4": 1915
+     },
+     {
+      "years": "11-12",
+      "tuition": 8885,
+      "child_2": 8005,
+      "child_3": 4045,
+      "child_4": 1775
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://covenantcollege.csassurance.com/refdoc_atts/8dfe7b30-e703-013b-5d93-0ad3a6cfb2c6"
+   }
   },
   "46260": {
    "school_name": "Newhaven College",
@@ -66874,7 +66961,7 @@
   "47718": {
    "school_name": "St Joseph's Primary School",
    "website": "http://www.stjosephskpt.qld.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.stjosephskpt.qld.edu.au/enrolments/school-fees",
@@ -66884,7 +66971,22 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual school fee for a one-child family (the school also publishes it per term)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2404
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjosephskpt.qld.edu.au/enrolments/school-fees",
+    "sibling": "Family annual fees: $3 848.00 for 2 children, $4 808.00 for 3, $5 288.00 for 4 or more.",
+    "read_via": "fee table rendered by script, read in a browser"
+   }
   },
   "47719": {
    "school_name": "St Joseph's School",
@@ -80291,7 +80393,7 @@
   "48079": {
    "school_name": "St Paul's Lutheran Primary School",
    "website": "http://stpaulslps.qld.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://stpaulslps.qld.edu.au/fees-and-charges/"
@@ -80300,7 +80402,38 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (capital, technology and resource and activity levies added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 5188
+     }
+    ],
+    "other_compulsory": "Capital levy $350, technology levy $250, resource and activity levy $905",
+    "source": "school_website",
+    "source_url": "https://stpaulslps.qld.edu.au/fees-and-charges/",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_student",
+      "amount": 350
+     },
+     {
+      "name": "Technology levy",
+      "unit": "per_student",
+      "amount": 250
+     },
+     {
+      "name": "Resource and activity levy",
+      "unit": "per_student",
+      "amount": 905
+     }
+    ],
+    "notes": "Schedule opened from the fee page link through a document gateway (School Fees 2027)."
+   }
   },
   "48080": {
    "school_name": "St John's Lutheran School",
