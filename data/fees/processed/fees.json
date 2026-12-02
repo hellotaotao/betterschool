@@ -59717,7 +59717,7 @@
   "46199": {
    "school_name": "Camberwell Grammar School",
    "website": "http://www.cgs.vic.edu.au",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 7,
@@ -59726,7 +59726,7 @@
    "fee_pages": [
     "https://www.cgs.vic.edu.au/enrolment/enrolment-process/fees-and-charges-for-all-australian-residents"
    ],
-   "note": "Fees and charges page text holds no figures."
+   "note": "The fees page links only a 2022 schedule (older than the 2024 cutoff) and the fee terms and conditions; no current figures."
   },
   "46200": {
    "school_name": "Brighton Grammar School",
@@ -64228,7 +64228,7 @@
   "46335": {
    "school_name": "Sirius College",
    "website": "http://www.sirius.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -64237,7 +64237,70 @@
    "fee_pages": [
     "https://www.sirius.vic.edu.au/enrolment/school-fees/"
    ],
-   "note": "School fees page text holds no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child (termly or direct debit option); primary resource levy added",
+    "by_year": [
+     {
+      "years": "F",
+      "tuition": 4730
+     },
+     {
+      "years": "1-4",
+      "tuition": 4840
+     },
+     {
+      "years": "5-6",
+      "tuition": 5020
+     },
+     {
+      "years": "7-9",
+      "tuition": 5980
+     },
+     {
+      "years": "10",
+      "tuition": 6330
+     },
+     {
+      "years": "11-12",
+      "tuition": 7475
+     }
+    ],
+    "other_compulsory": "Resource levy for primary students $275-$345; enrolment fee $1,000 per new child; refundable bond $500",
+    "source": "school_website",
+    "source_url": "https://docs.google.com/document/d/1On8IstB3_V3fUd-UZyjOIjK4sqczsjaZco_7g1e_ZcQ/export?format=pdf",
+    "components": [
+     {
+      "name": "Resource Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "F",
+        "amount": 275
+       },
+       {
+        "years": "1-2",
+        "amount": 345
+       },
+       {
+        "years": "3",
+        "amount": 340
+       },
+       {
+        "years": "4",
+        "amount": 330
+       },
+       {
+        "years": "5-6",
+        "amount": 310
+       }
+      ]
+     }
+    ],
+    "sibling": "Tuition discounts: 20% for the 2nd child, 30% for the 3rd, 40% for the 4th, 5th free.",
+    "notes": "Schedule covers the Eastmeadows, Dallas, Meadow Fair and Sunshine Ibrahim Dellal campuses. 10% off for upfront payment by 4 December 2026."
+   }
   },
   "46338": {
    "school_name": "Sirius College - Keysborough Campus",
@@ -64764,7 +64827,7 @@
   "46359": {
    "school_name": "Mt Hira College",
    "website": "http://www.mthira.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 14,
@@ -64776,7 +64839,41 @@
     "https://www.mthira.vic.edu.au/wp-content/uploads/2026-New-School-Fees-Schedule1.pdf",
     "https://www.mthira.vic.edu.au/wp-content/uploads/2026-School-Fees-Schedule.pdf"
    ],
-   "note": "2027 fee schedule PDF gives labels but no amounts as text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child; capital fee per family added",
+    "by_year": [
+     {
+      "years": "F-6",
+      "tuition": 3000
+     },
+     {
+      "years": "7-9",
+      "tuition": 3900
+     },
+     {
+      "years": "10-12",
+      "tuition": 4200
+     }
+    ],
+    "other_compulsory": "Compulsory capital fee $250 per family; bus fees $65-$75 per week",
+    "source": "school_website",
+    "source_url": "https://www.mthira.vic.edu.au/wp-content/uploads/2027-New-School-Fees-Schedule-1.pdf",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 250
+     }
+    ],
+    "sibling": "Tuition discounts: 15% for the 2nd child, 30% for the 3rd, 4th and later free.",
+    "notes": "A further 15% tuition discount applies when the annual fee is paid in full by the due date.",
+    "read_via": "capital fee amount missing from the PDF text layer; read by eye from the rendered page",
+    "ocr_unconfirmed": [
+     250
+    ]
+   }
   },
   "46360": {
    "school_name": "OneSchool Global Vic",
