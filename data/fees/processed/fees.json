@@ -39346,14 +39346,20 @@
   "43818": {
    "school_name": "Tuntable Falls Community School",
    "website": "http://tuntablefallsschool.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
    },
-   "note": "Only a suggested monthly payment is given, not the fee schedule."
+   "fees_description": {
+    "fee_year": 2025,
+    "pricing_model": "per_term_unspecified",
+    "summary": "Fee schedule 2025: tuition $160 per school term for the first child ($80 for the second, free for the third or more), extracurricular $36 per term, annual books, classroom and maintenance fees $50 each, and roster-day obligations that change the total. The number of terms is not stated.",
+    "source": "school_website",
+    "source_url": "https://www.tuntablefallsschool.nsw.edu.au/_files/ugd/a96438_608b38bcf798493bb587bef3da12dd06.pdf"
+   }
   },
   "43819": {
    "school_name": "OneSchool Global NSW - Condobolin",
@@ -39522,7 +39528,7 @@
   "43826": {
    "school_name": "Vistara Primary School",
    "website": "http://www.vistara.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.vistara.nsw.edu.au/school-fees"
@@ -39531,7 +39537,13 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fees are published per term only, without the number of terms."
+   "fees_description": {
+    "fee_year": 2027,
+    "pricing_model": "per_term_unspecified",
+    "summary": "School fees $795 per term for the first child and $745 per term for the 2nd, 3rd and 4th child; building fund $155 per child per term; affiliation fee $125 and book and materials fee $330 per child per year. The number of terms is not stated.",
+    "source": "school_website",
+    "source_url": "https://www.vistara.nsw.edu.au/_files/ugd/29fb96_7bde30d8b2e24c40ac5a31eb37665f24.pdf"
+   }
   },
   "43827": {
    "school_name": "Minarah College",
@@ -104457,14 +104469,21 @@
   "50710": {
    "school_name": "Ngaruki Gulgul",
    "website": "http://www.ngc.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 3,
     "errors": 0
    },
-   "note": "No school fees, but compulsory charges are published per term only ($300 a term Years 9-10, $435 Years 11-12), without the number of terms."
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "pricing_model": "per_term_unspecified",
+    "summary": "There are no school fees. Compulsory materials charges are $300 per term for Years 9 and 10 and $435 per term for Years 11 and 12, plus a $50 enrolment fee; the number of terms is not stated.",
+    "source": "school_website",
+    "source_url": "http://www.ngc.nsw.edu.au"
+   }
   },
   "50711": {
    "school_name": "Blakes Crossing Christian College",
@@ -107278,7 +107297,7 @@
   "52367": {
    "school_name": "Hills Montessori School",
    "website": "http://www.hillsmontessori.com/",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.hillsmontessori.com/enrolment/fees/"
@@ -107287,7 +107306,14 @@
     "pages": 12,
     "errors": 0
    },
-   "note": "Fees are published per term only, without the number of terms."
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "pricing_model": "per_term_unspecified",
+    "summary": "Kindergarten (Monday to Friday, 8:30 am to 2:30 pm) is $1,800 per term, invoiced by the term; the number of terms is not stated. Annual society membership $50 and fundraising levy $520 per family per year. The page does not state the year.",
+    "source": "school_website",
+    "source_url": "https://www.hillsmontessori.com/enrolment/fees/"
+   }
   },
   "52368": {
    "school_name": "Lismore Diocese Online Education Centre",
@@ -110677,14 +110703,20 @@
   "52734": {
    "school_name": "Fernbrook School",
    "website": "https://www.fernbrook.com.au/",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 3,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "2026 fees are given per term only ($1,150 primary, $1,175 high school); the number of terms billed is not stated."
+   "fees_description": {
+    "fee_year": 2026,
+    "pricing_model": "per_term_unspecified",
+    "summary": "Fees for 2026 are $1,150 per term for primary school and $1,175 per term for high school; the number of terms billed is not stated.",
+    "source": "school_website",
+    "source_url": "https://www.fernbrook.com.au/admissions"
+   }
   },
   "52735": {
    "school_name": "St Anne's College",
