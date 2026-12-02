@@ -4325,7 +4325,7 @@
   "40697": {
    "school_name": "Barrenjoey Montessori School",
    "website": "http://www.barrenjoeymontessori.com.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.barrenjoeymontessori.com.au/policies-fees-and-forms",
@@ -4335,7 +4335,22 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "tuition fee per term per child, 4 terms a year",
+    "by_year": [
+     {
+      "years": "K-6",
+      "per_term": 4195,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Excursion/incursion contribution $210 a year; family participation $200 or 5 hours per term",
+    "source": "school_website",
+    "source_url": "https://www.barrenjoeymontessori.com.au/s/BMS-Schedule-of-Fees-2027.pdf",
+    "sibling": "Sibling discounts: 10% for the second child, 15% for the third and later."
+   }
   },
   "40700": {
    "school_name": "University Senior College at Adelaide University - Jordan Campus",
@@ -33123,7 +33138,7 @@
   "43586": {
    "school_name": "St Joseph's Parish School",
    "website": "https://condobolin.wf.catholic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://condobolin.wf.catholic.edu.au/enroling-my-child/school-fees/"
@@ -33134,7 +33149,7 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The school fee page on the current site shows no figures."
+   "note": "The fee page states the obligation to pay fees but publishes no amounts."
   },
   "43587": {
    "school_name": "St Michael's Parish School",
@@ -33257,7 +33272,7 @@
   "43591": {
    "school_name": "St Augustine's Parish School",
    "website": "https://narromine.wf.catholic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://narromine.wf.catholic.edu.au/enrolling-my-child/school-fees/"
@@ -33268,7 +33283,7 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The school fee page on the current site shows no figures."
+   "note": "The fee page asks families to contact the school office for fee information."
   },
   "43592": {
    "school_name": "St Joseph's Parish School",
@@ -33393,7 +33408,7 @@
   "43596": {
    "school_name": "St Patrick's Parish School",
    "website": "https://trundle.wf.catholic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://trundle.wf.catholic.edu.au/enroling-my-child/school-fees/"
@@ -33404,12 +33419,12 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The school fee page on the current site shows no figures."
+   "note": "The fee page asks families to contact the school directly for fee information; only the sibling discount rule is published."
   },
   "43597": {
    "school_name": "St Mary's Parish School",
    "website": "https://warren.wf.catholic.edu.au/",
-   "status": "not_extracted",
+   "status": "not_found",
    "checked": "2026-11-18",
    "fee_pages": [
     "https://warren.wf.catholic.edu.au/enroling-my-child/school-fees/"
@@ -33420,7 +33435,7 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "Fees are published per term only, without the number of terms; the page refers to 2018 discounts."
+   "note": "The fee page lists per-term amounts with no year, alongside discounts dated 2018; not treated as a current schedule."
   },
   "43598": {
    "school_name": "St Patrick's Parish School",
@@ -37094,7 +37109,7 @@
   "43755": {
    "school_name": "The Armidale Waldorf School",
    "website": "http://www.waldorf.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -37104,7 +37119,62 @@
     "https://waldorf.nsw.edu.au/fees/",
     "https://waldorf.nsw.edu.au/wp-content/uploads/2026/02/2026-Fee-Schedule.pdf"
    ],
-   "note": "2026 fee schedule PDF lists amounts but most class labels did not come through as text."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (includes camps, instrumental lessons, excursions and resources)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 5600
+     },
+     {
+      "years": "1-2",
+      "tuition": 6400
+     },
+     {
+      "years": "3-4",
+      "tuition": 8000
+     },
+     {
+      "years": "5-6",
+      "tuition": 8800
+     },
+     {
+      "years": "7-8",
+      "tuition": 9400
+     },
+     {
+      "years": "9-10",
+      "tuition": 10200
+     },
+     {
+      "years": "11-12",
+      "tuition": 12200
+     }
+    ],
+    "other_compulsory": "Maintenance levy $600 per family per year",
+    "source": "school_website",
+    "source_url": "https://waldorf.nsw.edu.au/wp-content/uploads/2026/02/2026-Fee-Schedule.pdf",
+    "components": [
+     {
+      "name": "Maintenance levy",
+      "unit": "per_family",
+      "amount": 600
+     }
+    ],
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     5600,
+     6400,
+     8000,
+     8800,
+     9400,
+     10200,
+     12200,
+     600
+    ]
+   }
   },
   "43756": {
    "school_name": "Australian Performing Arts Grammar School",
@@ -40479,7 +40549,7 @@
   "43859": {
    "school_name": "Masada College",
    "website": "http://www.masada.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 14,
@@ -40491,7 +40561,84 @@
     "https://masada.nsw.edu.au/zh-CN/school-fees/",
     "https://masada.nsw.edu.au/zh-TW/school-fees/"
    ],
-   "note": "The 2026 local fee PDF lists amounts but its year columns do not come through in order."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the compulsory charges as published (mandatory fees and IT levy)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 16000,
+      "total": 17030
+     },
+     {
+      "years": "1",
+      "tuition": 18600,
+      "total": 19630
+     },
+     {
+      "years": "2",
+      "tuition": 18600,
+      "total": 19830
+     },
+     {
+      "years": "3",
+      "tuition": 21400,
+      "total": 23080
+     },
+     {
+      "years": "4",
+      "tuition": 21400,
+      "total": 23480
+     },
+     {
+      "years": "5-6",
+      "tuition": 23400,
+      "total": 25680
+     },
+     {
+      "years": "7",
+      "tuition": 30600,
+      "total": 32880
+     },
+     {
+      "years": "8",
+      "tuition": 31100,
+      "total": 33380
+     },
+     {
+      "years": "9-10",
+      "tuition": 33000,
+      "total": 35480
+     },
+     {
+      "years": "11",
+      "tuition": 35300,
+      "total": 37830
+     },
+     {
+      "years": "12",
+      "tuition": 35600,
+      "total": 38530
+     }
+    ],
+    "other_compulsory": "Security levy $2,500 and capital levy $1,200 per family",
+    "source": "school_website",
+    "source_url": "https://masada.nsw.edu.au/wp-content/uploads/2026/12/2027-College-Fees.pdf",
+    "components": [
+     {
+      "name": "Security levy",
+      "unit": "per_family",
+      "amount": 2500
+     },
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 1200
+     }
+    ],
+    "sibling": "20% off for the 2nd child, 25% for the 3rd and later."
+   }
   },
   "43860": {
    "school_name": "Toongabbie Christian College",
@@ -40940,7 +41087,7 @@
   "43873": {
    "school_name": "Cedars Christian College",
    "website": "http://www.cedars.nsw.edu.au",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 2,
@@ -40949,7 +41096,13 @@
    "fee_pages": [
     "https://cedars.nsw.edu.au/enrolment/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees_description": {
+    "fee_year": 2027,
+    "pricing_model": "family_combination",
+    "summary": "Annual fees per family by combination of children: one Primary student $7,798, one Junior Secondary student $10,162, one Senior Secondary student $10,526; two Primary students $12,969; one Primary and one Junior Secondary student $15,333.",
+    "source": "school_website",
+    "source_url": "https://cedars.nsw.edu.au/wp-content/uploads/2026/10/2027-Schedule-Of-College-Fees.pdf"
+   }
   },
   "43874": {
    "school_name": "Georges River Grammar",
@@ -41330,7 +41483,7 @@
   "43887": {
    "school_name": "St Columba Anglican School",
    "website": "http://www.scas.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 8,
@@ -41340,7 +41493,81 @@
     "https://www.scas.nsw.edu.au/fees",
     "https://scas.nsw.edu.au/fees"
    ],
-   "note": "The fees page shows no figures, in the fetched text or in a browser."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the compulsory charges as published (camp, activity and resource fee)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 10028,
+      "total": 10358
+     },
+     {
+      "years": "1",
+      "tuition": 10028,
+      "total": 10481
+     },
+     {
+      "years": "2",
+      "tuition": 10028,
+      "total": 10513
+     },
+     {
+      "years": "3",
+      "tuition": 10028,
+      "total": 11041
+     },
+     {
+      "years": "4",
+      "tuition": 10028,
+      "total": 10919
+     },
+     {
+      "years": "5",
+      "tuition": 10028,
+      "total": 11247
+     },
+     {
+      "years": "6",
+      "tuition": 10028,
+      "total": 11602
+     },
+     {
+      "years": "7",
+      "tuition": 11692,
+      "total": 12897
+     },
+     {
+      "years": "8",
+      "tuition": 11692,
+      "total": 12943
+     },
+     {
+      "years": "9",
+      "tuition": 13632,
+      "total": 14638
+     },
+     {
+      "years": "10",
+      "tuition": 13632,
+      "total": 14424
+     },
+     {
+      "years": "11",
+      "tuition": 14224,
+      "total": 15186
+     },
+     {
+      "years": "12",
+      "tuition": 14224,
+      "total": 14997
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://scas.app/fee-schedule"
+   }
   },
   "43888": {
    "school_name": "St John Paul II Catholic Primary School",
