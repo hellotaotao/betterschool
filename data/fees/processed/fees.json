@@ -106483,7 +106483,7 @@
   "52446": {
    "school_name": "Angelorum College",
    "website": "http://www.angelorum.qld.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 2,
@@ -106492,7 +106492,27 @@
    "fee_pages": [
     "https://www.angelorum.qld.edu.au/fees"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "billing_unit": "per_student",
+    "basis": "annual day-school tuition per student",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 3200
+     },
+     {
+      "years": "7-10",
+      "tuition": 4000
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.angelorum.qld.edu.au/uploads/b/dfce7240-e7c2-11ed-a548-29bdd275247c/f53ef9b0-df0d-11f1-8aa6-33f6fec42484.pdf",
+    "sibling": "First and second children pay full tuition; third child 50%; fourth and later free.",
+    "notes": "Distance education tuition is $1,000 (Prep-6) and $1,400 (Years 7-10) a year."
+   }
   },
   "52447": {
    "school_name": "Tec-NQ - Rosslea Campus",
@@ -109697,7 +109717,7 @@
   "52857": {
    "school_name": "St Catherine of Siena Catholic Primary School",
    "website": "https://stcatherine.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stcatherine.catholic.edu.au/enrolment/school-fees"
@@ -109706,7 +109726,7 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "The 2026 fee structure page describes the components, but the figures are not in the page text."
+   "note": "Fee page describes the fee components (family fee, building levy, student levies) but publishes no amounts."
   },
   "52858": {
    "school_name": "Iona College Geelong",
@@ -110220,7 +110240,7 @@
   "52940": {
    "school_name": "Ontrack College Emerald",
    "website": "http://www.ontrack.qld.edu.au/",
-   "status": "not_found",
+   "status": "fee_free",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.ontrack.qld.edu.au/fees-funding",
@@ -110230,7 +110250,10 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "free": {
+    "statement": "There are no tuition fees for families.",
+    "source_url": "https://www.ontrack.qld.edu.au/fees-funding"
+   }
   },
   "52941": {
    "school_name": "Y Schools Queensland - Moreton Bay (Kepnock Campus)",
@@ -111322,7 +111345,7 @@
   "53009": {
    "school_name": "Dhupuma Barker",
    "website": "https://www.barker.college/about-barker/indigenous-education/dhupuma-barker/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.barker.college/enrolments/fee-schedule/"
@@ -111331,7 +111354,83 @@
     "pages": 16,
     "errors": 0
    },
-   "note": "The website listed by ACARA is a Barker College (NSW) page; the fee schedule found there is for Barker College Hornsby, not this school."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total is the published total fixed fees per annum (tuition, activity charge and technology levy)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 30600,
+      "total": 31635
+     },
+     {
+      "years": "1",
+      "tuition": 32150,
+      "total": 33180
+     },
+     {
+      "years": "2",
+      "tuition": 32150,
+      "total": 33880
+     },
+     {
+      "years": "3",
+      "tuition": 35440,
+      "total": 37870
+     },
+     {
+      "years": "4",
+      "tuition": 36420,
+      "total": 38220
+     },
+     {
+      "years": "5",
+      "tuition": 38880,
+      "total": 41235
+     },
+     {
+      "years": "6",
+      "tuition": 38880,
+      "total": 41490
+     },
+     {
+      "years": "7",
+      "tuition": 42300,
+      "total": 45860
+     },
+     {
+      "years": "8",
+      "tuition": 42300,
+      "total": 45715
+     },
+     {
+      "years": "9",
+      "tuition": 42300,
+      "total": 45305
+     },
+     {
+      "years": "10",
+      "tuition": 44720,
+      "total": 47365
+     },
+     {
+      "years": "11",
+      "tuition": 44720,
+      "total": 45320
+     },
+     {
+      "years": "12",
+      "tuition": 44720,
+      "total": 45620
+     }
+    ],
+    "other_compulsory": "Activity charge $600-$2,780 and technology levy $0-$780 by year group (Year 10 technology levy depends on device choice)",
+    "source": "school_website",
+    "source_url": "https://www.barker.college/enrolments/fee-schedule/",
+    "sibling": "A 5% reduction for each subsequent child attending at the same time.",
+    "notes": "Boarding fee (Years 9-12) $38,830 a year."
+   }
   },
   "53015": {
    "school_name": "Ignatius Learning Centre",
@@ -111553,7 +111652,7 @@
   "53043": {
    "school_name": "Pacific Gulgangali Jarjums Christian School",
    "website": "https://www.pacificgulgangalijarjums.nsw.edu.au",
-   "status": "not_found",
+   "status": "fee_free",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.pacificgulgangalijarjums.nsw.edu.au/enrol/fees",
@@ -111565,7 +111664,10 @@
     "pages": 13,
     "errors": 0
    },
-   "note": "Only an insurance fact sheet was found; no fee figures."
+   "free": {
+    "statement": "TUITION FEE Nil",
+    "source_url": "https://www.pacificgulgangalijarjums.nsw.edu.au/enrol/fees"
+   }
   },
   "53044": {
    "school_name": "St Peter's Heart",
