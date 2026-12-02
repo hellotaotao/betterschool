@@ -59407,7 +59407,7 @@
   "46202": {
    "school_name": "Kingswood College",
    "website": "http://www.kingswoodcollege.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 14,
@@ -59416,7 +59416,111 @@
    "fee_pages": [
     "https://www.kingswoodcollege.vic.edu.au/enrolment-and-tours/fees"
    ],
-   "note": "The 2027 fee handbook is published only on Issuu; the fees page itself gives only early-learning daily rates."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per domestic student; total is the published total annual fee including consolidated charges",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 17655,
+      "total": 19127
+     },
+     {
+      "years": "1",
+      "tuition": 20865,
+      "total": 22251
+     },
+     {
+      "years": "2",
+      "tuition": 20865,
+      "total": 23279
+     },
+     {
+      "years": "3",
+      "tuition": 23268,
+      "total": 26342
+     },
+     {
+      "years": "4",
+      "tuition": 23268,
+      "total": 26314
+     },
+     {
+      "years": "5",
+      "tuition": 25944,
+      "total": 29517
+     },
+     {
+      "years": "6",
+      "tuition": 25944,
+      "total": 30556
+     },
+     {
+      "years": "7",
+      "tuition": 31105,
+      "total": 34986
+     },
+     {
+      "years": "8",
+      "tuition": 31105,
+      "total": 36832
+     },
+     {
+      "years": "9",
+      "tuition": 32086,
+      "total": 38665
+     },
+     {
+      "years": "10",
+      "tuition": 32086,
+      "total": 37342
+     },
+     {
+      "years": "11",
+      "tuition": 34211,
+      "total": 37769
+     },
+     {
+      "years": "12",
+      "tuition": 34211,
+      "total": 38258
+     }
+    ],
+    "other_compulsory": "Consolidated charges $1,386-$6,579 by year level; State Government levy $417.25 per term",
+    "source": "school_website",
+    "source_url": "https://issuu.com/kingswoodcollegeboxhill/docs/fee_handbook",
+    "sibling": "10% off net tuition for the second sibling in a lower year level, 25% for subsequent siblings.",
+    "read_via": "schedule published only as an Issuu flipbook, page images read by eye",
+    "ocr_unconfirmed": [
+     17655,
+     19127,
+     20865,
+     22251,
+     20865,
+     23279,
+     23268,
+     26342,
+     23268,
+     26314,
+     25944,
+     29517,
+     25944,
+     30556,
+     31105,
+     34986,
+     31105,
+     36832,
+     32086,
+     38665,
+     32086,
+     37342,
+     34211,
+     37769,
+     34211,
+     38258
+    ]
+   }
   },
   "46203": {
    "school_name": "St Margaret’s Berwick Grammar",
@@ -89667,7 +89771,7 @@
   "49088": {
    "school_name": "John Wollaston Anglican Community School",
    "website": "http://www.jwacs.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 15,
@@ -89676,7 +89780,84 @@
    "fee_pages": [
     "https://www.jwacs.wa.edu.au/enrolments/school-fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; building levy, service levy and other charges added",
+    "by_year": [
+     {
+      "years": "PP-1",
+      "tuition": 3184
+     },
+     {
+      "years": "2-4",
+      "tuition": 3217
+     },
+     {
+      "years": "5-6",
+      "tuition": 3320
+     },
+     {
+      "years": "7",
+      "tuition": 5118
+     },
+     {
+      "years": "8-10",
+      "tuition": 5936
+     },
+     {
+      "years": "11-12",
+      "tuition": 6380
+     }
+    ],
+    "other_compulsory": "Building levy $450 and P&F contribution $50 per family; service levy $895-$1,050 per student",
+    "source": "school_website",
+    "source_url": "https://issuu.com/johnwollaston/docs/fees_and_charges_",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 450
+     },
+     {
+      "name": "Service Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "PP-1",
+        "amount": 895
+       },
+       {
+        "years": "2-4",
+        "amount": 995
+       },
+       {
+        "years": "5-6",
+        "amount": 1030
+       },
+       {
+        "years": "7-12",
+        "amount": 1050
+       }
+      ]
+     }
+    ],
+    "sibling": "Tuition discounts: 10% for the 2nd student, 20% for the 3rd, 30% for the 4th and later.",
+    "read_via": "schedule published only as an Issuu flipbook, page images read by eye",
+    "ocr_unconfirmed": [
+     3184,
+     3217,
+     3320,
+     5118,
+     5936,
+     6380,
+     450,
+     895,
+     995,
+     1030,
+     1050
+    ]
+   }
   },
   "49089": {
    "school_name": "John Calvin Christian College",
