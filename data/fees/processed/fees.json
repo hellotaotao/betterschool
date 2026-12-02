@@ -3272,7 +3272,7 @@
   "40366": {
    "school_name": "Kinma School",
    "website": "http://www.kinma.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "not_found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://kinma.nsw.edu.au/wp-content/uploads/2026/02/Preschool-Schedule-of-Fees-for-2026-Info-sheet.pdf",
@@ -3282,7 +3282,7 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Fees are published per term only, without the number of terms."
+   "note": "Only preschool fee-relief rates were found; no school fee schedule."
   },
   "40367": {
    "school_name": "Knox Grammar School",
@@ -42757,7 +42757,7 @@
   "43937": {
    "school_name": "Australian Islamic College of Sydney",
    "website": "http://www.aics.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 16,
@@ -42768,7 +42768,66 @@
     "https://cdn.prod.website-files.com/698e3fdb6b1a60689a3f4053/6af256594db94dd3a2ddbb0e_2027%20Fee%20Schedule.pdf",
     "https://cdn.prod.website-files.com/698e3fdb6b1a60689a3f4053/69b828b164c935cfc8645b41_AICS-Student-Fee-Payment-Plan-Agreement.pdf"
    ],
-   "note": "2027 fee schedule PDF lists amounts but its year-level labels did not come through as text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual term fees for the first child; total adds the annual curriculum fee (sibling discounts of $75-$150 per term apply to later children)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 2189.8,
+      "total": 2419.8
+     },
+     {
+      "years": "1-2",
+      "tuition": 2189.8,
+      "total": 2464.8
+     },
+     {
+      "years": "3-4",
+      "tuition": 2369.8,
+      "total": 2644.8
+     },
+     {
+      "years": "5-6",
+      "tuition": 2483.08,
+      "total": 2798.08
+     },
+     {
+      "years": "7",
+      "tuition": 2452.96,
+      "total": 2767.96
+     },
+     {
+      "years": "8",
+      "tuition": 2452.96,
+      "total": 2722.96
+     },
+     {
+      "years": "9-10",
+      "tuition": 2895.84,
+      "total": 3165.84
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cdn.prod.website-files.com/698e3fdb6b1a60689a3f4053/6af256594db94dd3a2ddbb0e_2027%20Fee%20Schedule.pdf",
+    "read_via": "fee table published only as an image or with unlabelled columns in the PDF text, read by eye from the rendered page",
+    "ocr_unconfirmed": [
+     2189.8,
+     2419.8,
+     2464.8,
+     2369.8,
+     2644.8,
+     2483.08,
+     2798.08,
+     2452.96,
+     2767.96,
+     2722.96,
+     2895.84,
+     3165.84
+    ]
+   }
   },
   "43938": {
    "school_name": "Penrith Anglican College",
@@ -55206,7 +55265,7 @@
   "46065": {
    "school_name": "St Bernadette's Catholic Primary School",
    "website": "http://www.sbthebasin.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://sbthebasin.catholic.edu.au/wp-content/uploads/2025/04/School-Fees-and-Levies-2025.pdf"
@@ -55215,7 +55274,26 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); total is the published family school fee including the $300 capital fee",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1890,
+      "total": 2190
+     }
+    ],
+    "other_compulsory": "Student levies $446 (Prep-Year 2), $404 (Years 3-4), $925 (Years 5-6) per child",
+    "source": "school_website",
+    "source_url": "https://sbthebasin.catholic.edu.au/wp-content/uploads/2025/04/School-Fees-and-Levies-2025.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1890,
+     2190
+    ]
+   }
   },
   "46066": {
    "school_name": "St Catherine's School",
@@ -56006,7 +56084,7 @@
   "46107": {
    "school_name": "Trinity Catholic Primary School",
    "website": "http://www.trinitynarre.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://trinitynarre.schoolzineplus.com/_file/media/1722/2026_school_fee_information.pdf",
@@ -56016,7 +56094,26 @@
     "pages": 13,
     "errors": 0
    },
-   "note": "The 2026 fee information pack lists its contents, but the fee figures are not in the text."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual school fee (charged per family, not per child); total is the published family fee including capital and ICT levies, before per-student levies and camps",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1950,
+      "total": 2540
+     }
+    ],
+    "other_compulsory": "Student curriculum and activity levies $310-$340 per child; camps for Levels 4-6",
+    "source": "school_website",
+    "source_url": "https://trinitynarre.schoolzineplus.com/_file/media/1722/2026_school_fee_information.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1950,
+     2540
+    ]
+   }
   },
   "46109": {
    "school_name": "Columba Catholic School",
@@ -59717,7 +59814,7 @@
   "46229": {
    "school_name": "Mount Evelyn Christian School",
    "website": "http://www.mecs.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 7,
@@ -59727,7 +59824,53 @@
     "https://www.mecs.vic.edu.au/school-fees",
     "https://static1.squarespace.com/static/68a53b36181a3d79186ae10d/t/6adfd3b38e417864b2332638/1793053619243/2026+Fee+Schedule+%288%29.pdf"
    ],
-   "note": "2026 fee schedule PDF lists amounts but their labels did not come through in order."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3 are the published fees for the second and third-and-later child; fourth child free",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 4919
+     },
+     {
+      "years": "1-6",
+      "tuition": 7995,
+      "child_2": 6076,
+      "child_3": 4637
+     },
+     {
+      "years": "7-9",
+      "tuition": 10629,
+      "child_2": 8078,
+      "child_3": 6165
+     },
+     {
+      "years": "10-12",
+      "tuition": 11995,
+      "child_2": 9116,
+      "child_3": 6957
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Resource levy $495 (Years 7-12); maximum tuition per family $22,985",
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/68a53b36181a3d79186ae10d/t/6adfd3b38e417864b2332638/1793053619243/2026+Fee+Schedule+%288%29.pdf",
+    "notes": "The file name says 2026 but the document is titled MECS School Fees 2027.",
+    "read_via": "fee table published only as an image or with unlabelled columns in the PDF text, read by eye from the rendered page",
+    "ocr_unconfirmed": [
+     4919,
+     7995,
+     6076,
+     4637,
+     10629,
+     8078,
+     6165,
+     11995,
+     9116,
+     6957
+    ]
+   }
   },
   "46230": {
    "school_name": "Melbourne Rudolf Steiner School",
@@ -59853,7 +59996,7 @@
   "46232": {
    "school_name": "Eltham College",
    "website": "http://www.elthamcollege.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 16,
@@ -59862,7 +60005,70 @@
    "fee_pages": [
     "https://media.digistormhosting.com.au/ec-au-vic-225-website-2023/content/FINAL-ELTHAM_College_Local_Fees2027.pdf?v=1789010503"
    ],
-   "note": "2027 local fees PDF lists amounts but its year labels did not come through in order."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (a composite fee by year level and a $1,000 notebook fee for Years 4-12 are added)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 19592
+     },
+     {
+      "years": "1-2",
+      "tuition": 23677
+     },
+     {
+      "years": "3-4",
+      "tuition": 24288
+     },
+     {
+      "years": "5",
+      "tuition": 27602
+     },
+     {
+      "years": "6",
+      "tuition": 28171
+     },
+     {
+      "years": "7",
+      "tuition": 32214
+     },
+     {
+      "years": "8",
+      "tuition": 33589
+     },
+     {
+      "years": "9",
+      "tuition": 39807
+     },
+     {
+      "years": "10",
+      "tuition": 36671
+     },
+     {
+      "years": "11-12",
+      "tuition": 37780
+     }
+    ],
+    "other_compulsory": "Composite fee $713 (Prep) to $2,146 (Year 12); notebook fee $1,000 (Years 4-12)",
+    "source": "school_website",
+    "source_url": "https://media.digistormhosting.com.au/ec-au-vic-225-website-2023/content/FINAL-ELTHAM_College_Local_Fees2027.pdf?v=1789010503",
+    "sibling": "Tuition discounts: 5% for the 2nd child, 20% for the 3rd, 50% for the 4th and later.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     19592,
+     23677,
+     24288,
+     27602,
+     28171,
+     32214,
+     33589,
+     39807,
+     36671,
+     37780
+    ]
+   }
   },
   "46233": {
    "school_name": "Eltham College - Lonsdale Street Campus",
@@ -60105,7 +60311,7 @@
   "46245": {
    "school_name": "North-Eastern Montessori School",
    "website": "https://northeastern.vic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://northeastern.vic.edu.au/wp-content/uploads/2026/11/2027-Fees.pdf"
@@ -60114,7 +60320,40 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Only the application fee was found; no fee schedule."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (paid in four instalments; includes incursions, excursions and camps)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 14772
+     },
+     {
+      "years": "1-3",
+      "tuition": 15036
+     },
+     {
+      "years": "4-6",
+      "tuition": 15152
+     },
+     {
+      "years": "7-8",
+      "tuition": 15604
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://northeastern.vic.edu.au/wp-content/uploads/2026/11/2027-Fees.pdf",
+    "sibling": "10% off the second sibling, 20% off the third and later.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     14772,
+     15036,
+     15152,
+     15604
+    ]
+   }
   },
   "46246": {
    "school_name": "Waverley Christian College",
@@ -60868,7 +61107,7 @@
   "46270": {
    "school_name": "Village School",
    "website": "http://www.villageschool.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://static1.squarespace.com/static/63ae4ee54abf6a588abd9f24/t/6b04c982080ee66d9cd8dc88/1795475842393/Village+School+Fees+2027.pdf"
@@ -60877,7 +61116,25 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "total annual tuition fee per student",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 11162
+     }
+    ],
+    "other_compulsory": "Working bee levy $100 per family (refunded after two working bees)",
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/63ae4ee54abf6a588abd9f24/t/6b04c982080ee66d9cd8dc88/1795475842393/Village+School+Fees+2027.pdf",
+    "sibling": "25% off the second child, 50% off the third and later.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     11162
+    ]
+   }
   },
   "46271": {
    "school_name": "Bayside Christian College",
@@ -63767,7 +64024,7 @@
   "46382": {
    "school_name": "Beechworth Montessori School",
    "website": "http://www.bms.vic.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.beechworthmontessori.vic.edu.au/wp-content/uploads/2025/11/2026-Fee-Schedule.pdf"
@@ -63776,7 +64033,26 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "School fees are published per term only ($1,600 a term), without the number of terms."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "term fee per student, 4 terms a year (a $44 stationery surcharge is added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "per_term": 1600,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Building fund levy $120 per family per year",
+    "source": "school_website",
+    "source_url": "https://www.beechworthmontessori.vic.edu.au/wp-content/uploads/2025/11/2026-Fee-Schedule.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1600,
+     120
+    ]
+   }
   },
   "46383": {
    "school_name": "Balcombe Grammar School",
@@ -64046,7 +64322,7 @@
   "46391": {
    "school_name": "Woodleigh School",
    "website": "http://www.woodleigh.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 15,
@@ -64056,7 +64332,110 @@
     "https://www.woodleigh.vic.edu.au/enrol/fees",
     "https://woodleigh-school.spicyweb.net.au/main/HOST/MARKETING/Fees-and-Charges/261028_Woodleigh-School-Fees-and-Charges-2027.pdf"
    ],
-   "note": "2027 fees and charges PDF text shows discounts but not the fee table."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the consolidated levy (Minimbah campus for Foundation-Year 6, Senior campus for Years 7-12)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 17580,
+      "total": 19552
+     },
+     {
+      "years": "1",
+      "tuition": 19292,
+      "total": 21264
+     },
+     {
+      "years": "2",
+      "tuition": 21244,
+      "total": 23216
+     },
+     {
+      "years": "3",
+      "tuition": 25256,
+      "total": 27832
+     },
+     {
+      "years": "4",
+      "tuition": 27120,
+      "total": 30004
+     },
+     {
+      "years": "5",
+      "tuition": 27816,
+      "total": 31564
+     },
+     {
+      "years": "6",
+      "tuition": 27816,
+      "total": 32844
+     },
+     {
+      "years": "7-8",
+      "tuition": 31800,
+      "total": 36560
+     },
+     {
+      "years": "9",
+      "tuition": 33200,
+      "total": 38768
+     },
+     {
+      "years": "10",
+      "tuition": 34252,
+      "total": 39172
+     },
+     {
+      "years": "11",
+      "tuition": 35412,
+      "total": 38784
+     },
+     {
+      "years": "12",
+      "tuition": 35412,
+      "total": 38271
+     }
+    ],
+    "other_compulsory": "Building levy $800 per family",
+    "source": "school_website",
+    "source_url": "https://woodleigh-school.spicyweb.net.au/main/HOST/MARKETING/Fees-and-Charges/261028_Woodleigh-School-Fees-and-Charges-2027.pdf",
+    "components": [
+     {
+      "name": "Building levy",
+      "unit": "per_family",
+      "amount": 800
+     }
+    ],
+    "sibling": "Tuition reductions: 5% for the 2nd child, 25% for the 3rd, 50% for the 4th and later.",
+    "read_via": "fee table published only as an image or with unlabelled columns in the PDF text, read by eye from the rendered page",
+    "ocr_unconfirmed": [
+     17580,
+     19552,
+     19292,
+     21264,
+     21244,
+     23216,
+     25256,
+     27832,
+     27120,
+     30004,
+     27816,
+     31564,
+     32844,
+     31800,
+     36560,
+     33200,
+     38768,
+     34252,
+     39172,
+     35412,
+     38784,
+     38271,
+     800
+    ]
+   }
   },
   "46392": {
    "school_name": "Woodleigh School - Minimbah Campus",
@@ -76887,7 +77266,7 @@
   "48020": {
    "school_name": "Hope Adventist School",
    "website": "http://www.hope.qld.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.hope.qld.edu.au/wp-content/uploads/2025/09/Fee-schedule-2025.pdf",
@@ -76898,7 +77277,26 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "tuition per term for the first student, 4 terms a year (activity fee $60 and composite fee $45 per term added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "per_term": 760,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.hope.qld.edu.au/wp-content/uploads/2025/09/Fee-schedule-2025.pdf",
+    "sibling": "Per term: $646 for the second student, $532 for the third, fourth and later free.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     760
+    ]
+   }
   },
   "48021": {
    "school_name": "Cairns Adventist College",
@@ -84365,7 +84763,7 @@
   "48970": {
    "school_name": "St Francis Xavier Primary School",
    "website": "http://www.sfx.wa.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sfx.wa.edu.au/wp-content/uploads/2026/04/K-6_Standard_Schedule_of_Fees_and_Charges_2026.pdf"
@@ -84374,7 +84772,47 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds amenities and levies including camps (family levies of $309 are separate)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 1268,
+      "total": 1780
+     },
+     {
+      "years": "1-5",
+      "tuition": 1268,
+      "total": 1845
+     },
+     {
+      "years": "6",
+      "tuition": 1268,
+      "total": 2195
+     }
+    ],
+    "other_compulsory": "Family levies $309 (building and P&F)",
+    "source": "school_website",
+    "source_url": "https://sfx.wa.edu.au/wp-content/uploads/2026/04/K-6_Standard_Schedule_of_Fees_and_Charges_2026.pdf",
+    "components": [
+     {
+      "name": "Family levies",
+      "unit": "per_family",
+      "amount": 309
+     }
+    ],
+    "sibling": "Tuition discounts: 20% for the 2nd child, 40% for the 3rd, 100% for the 4th.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1268,
+     1780,
+     1845,
+     2195,
+     309
+    ]
+   }
   },
   "48971": {
    "school_name": "Newman College",
@@ -103684,7 +104122,7 @@
   "52374": {
    "school_name": "The Children's House Montessori",
    "website": "https://sydneymontessorisociety.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "not_found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://sydneymontessorisociety.nsw.edu.au/wp-content/uploads/2026/08/currentfees-2026.pdf"
@@ -103693,7 +104131,7 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fees are published per term only, without the number of terms."
+   "note": "The school is a Montessori preschool; its fee document lists preschool term fees only, no school fees."
   },
   "52378": {
    "school_name": "Advance College of Education Incorporated",
