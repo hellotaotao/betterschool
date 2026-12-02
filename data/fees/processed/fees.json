@@ -54498,7 +54498,7 @@
   "46004": {
    "school_name": "St Thomas' School",
    "website": "http://www.sttsale.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://sttsale.catholic.edu.au/fees",
@@ -54511,7 +54511,63 @@
     "pages": 14,
     "errors": 0
    },
-   "note": "The fees page links a 2026 schedule PDF that was not in the pages fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual family fee for a one-child family (charged per family); total is the published one-child total ($2,228 + $260); per-student year level levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2228,
+      "total": 2488
+     }
+    ],
+    "other_compulsory": "Total year level levy per student: $479 (Prep-Year 2), $704 (Year 3), $699 (Year 4), $884 (Year 5), $905 (Year 6), including camp",
+    "source": "school_website",
+    "source_url": "https://sttsale.catholic.edu.au/_file/media/3922/school_fees_schedule_2026.pdf",
+    "components": [
+     {
+      "name": "Total Year Level Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 479
+       },
+       {
+        "years": "3",
+        "amount": 704
+       },
+       {
+        "years": "4",
+        "amount": 699
+       },
+       {
+        "years": "5",
+        "amount": 884
+       },
+       {
+        "years": "6",
+        "amount": 905
+       }
+      ]
+     }
+    ],
+    "sibling": "Family fee: 2 children $2,704, 3 or more children $2,920 (including the $260).",
+    "read_via": "schedule published as a scanned image PDF, read by eye",
+    "ocr_unconfirmed": [
+     2228,
+     2488,
+     260,
+     479,
+     704,
+     699,
+     884,
+     905,
+     2704,
+     2920
+    ]
+   }
   },
   "46005": {
    "school_name": "St Leo the Great Primary School",
@@ -55343,7 +55399,7 @@
   "46046": {
    "school_name": "St Thomas More School",
    "website": "http://www.stmalfredton.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stmalfredton.catholic.edu.au/our-school/student-fees/"
@@ -55352,7 +55408,42 @@
     "pages": 6,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual tuition fee per family; class fee and ICT levy per student and capital and fundraising levies per family are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1915
+     }
+    ],
+    "other_compulsory": "Class fee $490 and ICT device levy $205 per student; capital levy $520 and fundraising levy $175 per family",
+    "source": "school_website",
+    "source_url": "https://www.stmalfredton.catholic.edu.au/wp-content/uploads/2026/03/2026-Information-Booklet.pdf",
+    "components": [
+     {
+      "name": "Class Fee",
+      "unit": "per_student",
+      "amount": 490
+     },
+     {
+      "name": "ICT Device Levy",
+      "unit": "per_student",
+      "amount": 205
+     },
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 520
+     },
+     {
+      "name": "Fundraising Levy",
+      "unit": "per_family",
+      "amount": 175
+     }
+    ]
+   }
   },
   "46047": {
    "school_name": "St Mary's School",
@@ -56173,7 +56264,7 @@
   "46084": {
    "school_name": "St Carlo Borromeo School",
    "website": "http://www.scgreenvale.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.scgreenvale.catholic.edu.au/enrolment-information/school-fees"
@@ -56182,7 +56273,39 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "The fee page names a 2027 schedule, but no figures are in the page text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_family",
+    "basis": "annual family tuition fee for a one-child family (charged per family); total is the published one-child total annual compulsory fees",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2610,
+      "total": 3710
+     }
+    ],
+    "other_compulsory": "Capital/maintenance fee $300 per family; student levy $600 and excursion levy $200 per child; camps about $600 (Year 5) and $650 (Year 6)",
+    "source": "school_website",
+    "source_url": "https://drive.google.com/uc?export=download&id=1P2E_MQExaTGAbQd9Qu36uIrv-5CurU3K",
+    "components": [
+     {
+      "name": "Capital/Maintenance Fee",
+      "unit": "per_family",
+      "amount": 300
+     },
+     {
+      "name": "Student Levy",
+      "unit": "per_student",
+      "amount": 600
+     },
+     {
+      "name": "Excursion Levy",
+      "unit": "per_student",
+      "amount": 200
+     }
+    ],
+    "sibling": "Family tuition fee: 2 children $2,910, 3 or more $3,120; published totals $4,810 (2 children), $5,820 (3), $6,620 (4)."
+   }
   },
   "46085": {
    "school_name": "St Mary MacKillop College",
@@ -56429,7 +56552,7 @@
   "46098": {
    "school_name": "Good Samaritan Catholic Primary School",
    "website": "http://www.gsroxburghpark.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.gsroxburghpark.catholic.edu.au/our-school/our-fees-charges/"
@@ -56438,7 +56561,27 @@
     "pages": 12,
     "errors": 0
    },
-   "note": "The 2026 fees page has no figures in the page text."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual family fee (charged per family); program levy per child is added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1735
+     }
+    ],
+    "other_compulsory": "Program levy $405 per child (books, materials, aquatics and excursions); Year 5 and 6 camp $350 per child",
+    "source": "school_website",
+    "source_url": "https://www.gsroxburghpark.catholic.edu.au/our-school/our-fees-charges/",
+    "components": [
+     {
+      "name": "Program Levy",
+      "unit": "per_student",
+      "amount": 405
+     }
+    ]
+   }
   },
   "46099": {
    "school_name": "Holy Cross Primary School",
@@ -56484,14 +56627,14 @@
   "46101": {
    "school_name": "Emmaus Catholic Primary School",
    "website": "http://www.emsydenham.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 6,
     "errors": 0
    },
-   "note": "The fee breakdown link was not among the pages fetched."
+   "note": "The prospective parents page has a fee structure heading with no link or figures."
   },
   "46102": {
    "school_name": "Thomas Carr College",
@@ -56524,7 +56667,7 @@
   "46104": {
    "school_name": "Clairvaux Catholic School",
    "website": "http://www.ccsbelmont.com.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.ccsbelmont.com.au/page/25/Fees-&-Levies"
@@ -56533,7 +56676,7 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fees and levies page says 2027 fee arrangements are still to be updated; no figures published."
   },
   "46105": {
    "school_name": "Christ the Priest Catholic Primary School",
