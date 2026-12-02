@@ -97361,7 +97361,7 @@
   "49871": {
    "school_name": "St Jakobi Lutheran School",
    "website": "http://www.stjakobi.sa.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjakobi.sa.edu.au/enrolment/fees"
@@ -97370,7 +97370,7 @@
     "pages": 3,
     "errors": 12
    },
-   "note": "The fee page lists only childcare session rates; no school tuition fees found."
+   "note": "Fee page lists only childcare session rates; for Foundation to Year 6 it says to contact school administration."
   },
   "49872": {
    "school_name": "Maitland Lutheran School",
@@ -104753,7 +104753,7 @@
   "52273": {
    "school_name": "Hensman Street Elementary",
    "website": "http://www.hensmanstreet.wa.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.hensmanstreet.wa.edu.au/feesandcharges"
@@ -104762,7 +104762,40 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Pre-primary to Year 6 fees are given per term only, without stating how many terms are billed."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "published annual fee per student including levies (term fee $3,000 x 4 terms plus building, ICT and booklist charges)",
+    "by_year": [
+     {
+      "years": "PP-6",
+      "total": 12700,
+      "per_term": 3000,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Building levy $350, ICT levy $130, booklist items $220",
+    "source": "school_website",
+    "source_url": "https://www.hensmanstreet.wa.edu.au/_files/ugd/685669_7c0053a084b24d77884e85497e7c1c18.pdf",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_student",
+      "amount": 350
+     },
+     {
+      "name": "ICT Levy",
+      "unit": "per_student",
+      "amount": 130
+     },
+     {
+      "name": "Booklist Items",
+      "unit": "per_student",
+      "amount": 220
+     }
+    ],
+    "sibling": "Second and third child receive 20% off term fees (not levies) when enrolled at the same time."
+   }
   },
   "52275": {
    "school_name": "St Patrick's Primary School - Maristella Campus",
@@ -106037,7 +106070,7 @@
   "52404": {
    "school_name": "Aspect Treetop School",
    "website": "https://www.autismspectrum.org.au/treetop",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.aspect.org.au/our-services/going-to-school/aspect-schools/enrolment-fees",
@@ -106050,7 +106083,13 @@
     "pages": 13,
     "errors": 0
    },
-   "note": "The website listed by ACARA is the operator Aspect; the only fee document found is for Aspect assessment services, not school fees."
+   "fees_description": {
+    "fee_year": 2027,
+    "pricing_model": "by_program",
+    "summary": "One fee schedule across all Aspect autism schools, by school level rather than year. Annual school fee $7,467 for primary school students and $8,148 for secondary school students (yearly one-off payment); $1500 enrolment fee deducted from the first year. Second and later siblings 10% off.",
+    "source": "school_website",
+    "source_url": "https://www.aspect.org.au/uploads/documents/Education/Enrolment/Aspect-Schedule-of-Fees-2027.pdf?v=1791248519"
+   }
   },
   "52405": {
    "school_name": "Ballarat Grammar - Mount Rowan Campus",
@@ -106209,7 +106248,7 @@
   "52434": {
    "school_name": "The Central Coast Montessori Primary School",
    "website": "https://ccsc.nsw.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://ccsc.nsw.edu.au/fees-and-inclusions/",
@@ -106219,7 +106258,21 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (covers lunch, transport, most excursions and an annual camp from Year 5)",
+    "by_year": [
+     {
+      "years": "K-12",
+      "tuition": 9800
+     }
+    ],
+    "other_compulsory": "Entrance fee $900 per child, once",
+    "source": "school_website",
+    "source_url": "https://ccsc.nsw.edu.au/enrolment/fee-schedule/",
+    "sibling": "Sibling discounts: 10% for the 2nd child, 25% for the 3rd, 50% for the 4th and later."
+   }
   },
   "52435": {
    "school_name": "The Lakes College",
