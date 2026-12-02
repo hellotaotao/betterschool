@@ -19205,7 +19205,7 @@
   "43262": {
    "school_name": "St Thomas' Catholic Primary School",
    "website": "http://www.stwdbb.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stwdbb.catholic.edu.au/enrolment/school-fees/",
@@ -19216,7 +19216,22 @@
     "pages": 9,
     "errors": 2
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual education fee for the first child (CSBB systemic school)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 5750
+     }
+    ],
+    "other_compulsory": "Year 6 camp $610",
+    "source": "school_website",
+    "source_url": "https://www.stwdbb.catholic.edu.au/wp-content/uploads/2026/05/STW_School-Fee-Schedule-Letter-2025.pdf",
+    "sibling": "Education fee discount: 25% for the second fee billed, 55% for the third, 100% for the fourth and later (CSBB systemic schools).",
+    "notes": "The school also links a 2027 schedule that could not be fetched."
+   }
   },
   "43263": {
    "school_name": "St John the Baptist Catholic Primary School",
@@ -43631,7 +43646,7 @@
   "43950": {
    "school_name": "Rissalah College",
    "website": "http://www.rissalah.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 4,
@@ -43640,7 +43655,52 @@
    "fee_pages": [
     "https://rissalah.nsw.edu.au/school-fees/"
    ],
-   "note": "The only fee package published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_student",
+    "basis": "published annual school fees per student, including the $500 building levy and listed textbook, workbook and NAPLAN fees (Year 12 billed over 3 terms)",
+    "by_year": [
+     {
+      "years": "K-2",
+      "total": 3700
+     },
+     {
+      "years": "3-6",
+      "total": 3950
+     },
+     {
+      "years": "7-8",
+      "total": 4500
+     },
+     {
+      "years": "9-10",
+      "total": 4700
+     },
+     {
+      "years": "11",
+      "total": 5250
+     },
+     {
+      "years": "12",
+      "total": 4150,
+      "terms": 3
+     }
+    ],
+    "other_compulsory": "Building levy $500 per student, included in the annual fees",
+    "source": "school_website",
+    "source_url": "https://rissalah.nsw.edu.au/school-fees/",
+    "sibling": "5% discount per additional child when fees are paid by Week 2 of each term.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     3700,
+     3950,
+     4500,
+     4700,
+     5250,
+     4150,
+     500
+    ]
+   }
   },
   "43951": {
    "school_name": "Heritage College Lake Macquarie",
@@ -49718,7 +49778,7 @@
   "45780": {
    "school_name": "St Aloysius' School",
    "website": "http://www.saqueenscliff.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://c1909ba0-12c5-4bff-9c3b-ed0627489fdd.filesusr.com/ugd/b9512a_e053c1d00eae4fee97af62957893bb4a.pdf"
@@ -49727,7 +49787,21 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_family",
+    "basis": "published 2024 school fees for a one-child family (charged per family); camps are additional",
+    "by_year": [
+     {
+      "years": "P-6",
+      "total": 3175
+     }
+    ],
+    "other_compulsory": "Camps: Year 3/4 $185, Year 5 $385, Year 6 $460",
+    "source": "school_website",
+    "source_url": "https://www.saqueenscliff.catholic.edu.au/_files/ugd/e4991c_b803021c97bc4851931b2db2b3855515.pdf",
+    "sibling": "Family totals: 2 children $3,970, 3 children $4,765, 4 children $5,560."
+   }
   },
   "45781": {
    "school_name": "St Anthony's School",
@@ -50384,14 +50458,69 @@
   "45811": {
    "school_name": "St Dominic's School",
    "website": "http://www.sdcamberwelleast.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 7,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "annual school fee for a one-child family (charged per family); capital fee per family and per-student levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 3045
+     }
+    ],
+    "other_compulsory": "Capital fee $520 per family; curriculum levy $615, swimming $125 and excursion levy $110 (P-4) or $160 (Years 5-6) per student; camps estimated $300 (Years 3/4) and $1,000 (Years 5-6)",
+    "source": "school_website",
+    "source_url": "https://www.sdcamberwelleast.catholic.edu.au/forfamilies",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 520
+     },
+     {
+      "name": "Curriculum Levy",
+      "unit": "per_student",
+      "amount": 615
+     },
+     {
+      "name": "Swimming",
+      "unit": "per_student",
+      "amount": 125
+     },
+     {
+      "name": "Excursion/Incursion Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-4",
+        "amount": 110
+       },
+       {
+        "years": "5-6",
+        "amount": 160
+       }
+      ]
+     }
+    ],
+    "sibling": "School fees for 2 or more children: $4,210 per family.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     3045,
+     4210,
+     520,
+     615,
+     110,
+     160,
+     125
+    ]
+   }
   },
   "45812": {
    "school_name": "St Mary's School",
@@ -54432,7 +54561,7 @@
   "45999": {
    "school_name": "St Kevin's School",
    "website": "http://www.sktemplestowelr.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.sktemplestowelr.catholic.edu.au/first-official-day-of-school-for-2026-have-a-coffee-with-us-on-monday-02-02/"
@@ -54441,7 +54570,7 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The website has no fee page and publishes no fee figures."
   },
   "46000": {
    "school_name": "St James' School",
@@ -55099,7 +55228,7 @@
   "46031": {
    "school_name": "St Paul's Kealba Catholic School",
    "website": "http://www.spkealba.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.spkealba.catholic.edu.au/wp-content/uploads/2025/12/Concessional-Fee-Program-Procedures-School-website-version-1.pdf",
@@ -55109,7 +55238,7 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The website publishes only the MACS concessional fee procedures; no fee schedule."
   },
   "46032": {
    "school_name": "St Elizabeth's School",
@@ -56250,7 +56379,7 @@
   "46083": {
    "school_name": "Holy Trinity Primary School",
    "website": "http://www.htelthamnth.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://htelthamnth.catholic.edu.au/wp-content/uploads/2026/10/Concessional-Fee-Program-Procedures-School-website-version-2026.pdf"
@@ -56259,7 +56388,7 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The website publishes only the MACS concessional fee procedures; no fee schedule."
   },
   "46084": {
    "school_name": "St Carlo Borromeo School",
@@ -57059,7 +57188,7 @@
   "46122": {
    "school_name": "Emmaus Catholic Primary School",
    "website": "http://www.emtclear.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "http://www.emtclear.catholic.edu.au/fees",
@@ -57070,7 +57199,7 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fees page links only payment-date schedules and assistance forms; no fee amounts are published."
   },
   "46123": {
    "school_name": "Kolbe Catholic College",
@@ -57118,7 +57247,7 @@
   "46124": {
    "school_name": "Mother Teresa School",
    "website": "http://www.motherteresa.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.motherteresa.catholic.edu.au/enrolment-information/fees-levies/"
@@ -57127,7 +57256,7 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fees and levies page has a heading only and publishes no fee information."
   },
   "46125": {
    "school_name": "Our Lady of the Southern Cross",
@@ -57144,7 +57273,7 @@
   "46126": {
    "school_name": "St George Preca School",
    "website": "http://www.stgeorgepreca.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stgeorgepreca.catholic.edu.au/enrolment-information/how-to-calculate-your-2024-school-fees/"
@@ -57153,7 +57282,7 @@
     "pages": 10,
     "errors": 4
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee calculation page says to contact the office for 2026 school fees; no figures published."
   },
   "46127": {
    "school_name": "St Joseph's School",
