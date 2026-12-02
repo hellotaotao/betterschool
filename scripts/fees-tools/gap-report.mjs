@@ -26,7 +26,7 @@ export const REASONS = [
 ];
 
 const NOT_PUBLISHED_NOTE = /concession|fee assistance|fees policy|fees and charges policy|CAPS scheme|contact|obtainable by|set by Catholic Schools/i;
-const NOTHING_NOTE = /overseas|international|preschool|pre-kindergarten|higher-education/i;
+const NOTHING_NOTE = /overseas|international|preschool|pre-kindergarten|higher-education|adult education course fees/i;
 const WRONG_SITE_NOTE = /belongs to|redirects to an unrelated|Barker College's|current domain/i;
 const OLD_NOTE = /\b20(1\d|2[0-3])\b/;
 const HOME_NOTE = /Only the home page|Only two pages reachable/i;

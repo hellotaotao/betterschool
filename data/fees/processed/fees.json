@@ -1404,7 +1404,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 6 linked pages fetched (checked 2026-12-03)."
   },
   "40044": {
    "school_name": "Southern Christian College",
@@ -2513,14 +2513,14 @@
   "40277": {
    "school_name": "Saint Mary MacKillop Colleges Limited",
    "website": "https://www.stmarymackillop.nsw.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 2,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only two pages reachable; no fee page."
+   "note": "The fee link opens a Google Doc that requires signing in; no fee figures are publicly published."
   },
   "40281": {
    "school_name": "St Philomena School",
@@ -4273,7 +4273,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 6 linked pages fetched (checked 2026-12-03)."
   },
   "40680": {
    "school_name": "NT Christian College",
@@ -4684,7 +4684,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 12 linked pages fetched (checked 2026-12-03)."
   },
   "40779": {
    "school_name": "Warakirri College",
@@ -4920,7 +4920,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 27 linked pages fetched (checked 2026-12-03)."
   },
   "40819": {
    "school_name": "Sydney Adventist School - Auburn",
@@ -5355,7 +5355,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 25 linked pages fetched (checked 2026-12-03)."
   },
   "40848": {
    "school_name": "Shepparton ACE Secondary College",
@@ -5402,7 +5402,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 6 linked pages fetched (checked 2026-12-03)."
   },
   "40850": {
    "school_name": "Farmhouse Montessori School",
@@ -18470,7 +18470,7 @@
     "errors": 3,
     "home_error": "ENOTFOUND"
    },
-   "note": "Only the home page could be fetched."
+   "note": "The listed address does not resolve and no current domain was found."
   },
   "43233": {
    "school_name": "St Bernard's Catholic Primary School",
@@ -18999,7 +18999,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "43252": {
    "school_name": "St Agatha's Catholic Primary School",
@@ -36260,7 +36260,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 4 linked pages fetched (checked 2026-12-03)."
   },
   "43697": {
    "school_name": "Broughton Anglican College",
@@ -36587,14 +36587,21 @@
   "43708": {
    "school_name": "Southern Cross Baptist Church Christian School",
    "website": "http://www.scbc.org.au/christian-school.aspx",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "pricing_model": "custom",
+    "summary": "The prospectus gives two figures that do not agree: \"the full fee for each student is $4,179\", and a discount table listing the first child at $4,387.95, the second $2,983.81 (32% off) and the third $1,579.66 (64% off), fourth and later free. Fees are invoiced monthly over eleven months. Technology fee $110 per year.",
+    "source": "school_website",
+    "source_url": "https://s3-ap-southeast-2.amazonaws.com/resources.farm1.mycms.me/scbc-org-au/Resources/Documents/Prospectus.pdf"
+   }
   },
   "43710": {
    "school_name": "Trinity Grammar School",
@@ -36756,7 +36763,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 11 linked pages fetched (checked 2026-12-03)."
   },
   "43716": {
    "school_name": "Newcastle Waldorf School",
@@ -36827,7 +36834,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 25 linked pages fetched (checked 2026-12-03)."
   },
   "43722": {
    "school_name": "WAYS Secondary",
@@ -36869,7 +36876,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "43731": {
    "school_name": "Ebenezer Christian College",
@@ -37086,14 +37093,14 @@
   "43750": {
    "school_name": "The Joseph Varga School",
    "website": "http://www.josephvargaschool.nsw.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The site publishes no fees and asks families to contact the principal about enrolment."
   },
   "43751": {
    "school_name": "Liberty College",
@@ -39668,14 +39675,14 @@
   "43827": {
    "school_name": "Minarah College",
    "website": "http://www.gvic.com.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 1
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "The ACARA-listed domain (gvic.com.au) is parked; the current site (minarah.nsw.edu.au) publishes only a fees policy with no figures."
   },
   "43828": {
    "school_name": "St John's Lutheran Primary School",
@@ -42408,7 +42415,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the site shows no content beyond a blank page."
   },
   "43900": {
    "school_name": "Korowal School",
@@ -42889,7 +42896,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 7 linked pages fetched (checked 2026-12-03)."
   },
   "43918": {
    "school_name": "Yanginanook School",
@@ -44698,7 +44705,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only two pages reachable; no fee page."
+   "note": "No fee page among the home page and 4 linked pages fetched (checked 2026-12-03)."
   },
   "43963": {
    "school_name": "Bishop Druitt College",
@@ -44834,7 +44841,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 3 linked pages fetched (checked 2026-12-03)."
   },
   "43968": {
    "school_name": "Burrabadine Christian Community School",
@@ -47885,7 +47892,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 7 linked pages fetched (checked 2026-12-03)."
   },
   "45657": {
    "school_name": "Sacred Heart School",
@@ -50790,7 +50797,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 30 linked pages fetched (checked 2026-12-03)."
   },
   "45773": {
    "school_name": "St Francis Xavier School",
@@ -51603,7 +51610,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the site shows no content beyond a blank page."
   },
   "45805": {
    "school_name": "Sacred Heart School",
@@ -53468,7 +53475,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 25 linked pages fetched (checked 2026-12-03)."
   },
   "45891": {
    "school_name": "St Pius X School",
@@ -53480,7 +53487,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 7 linked pages fetched (checked 2026-12-03)."
   },
   "45892": {
    "school_name": "St Margaret Mary's School",
@@ -54192,14 +54199,14 @@
   "45924": {
    "school_name": "St Mary's School",
    "website": "http://www.smsealake.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The site publishes only the family fee assistance scheme; no fee schedule."
   },
   "45925": {
    "school_name": "St Joseph's School",
@@ -55499,7 +55506,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 17 linked pages fetched (checked 2026-12-03)."
   },
   "45982": {
    "school_name": "St Damian's School",
@@ -55854,14 +55861,62 @@
   "46002": {
    "school_name": "MacKillop Catholic Regional College",
    "website": "http://www.mackillopwerribee.com.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 1
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; faculty resource levy per student and capital development fee per family added",
+    "by_year": [
+     {
+      "years": "7-8",
+      "tuition": 7110
+     },
+     {
+      "years": "9-10",
+      "tuition": 7590
+     },
+     {
+      "years": "11-12",
+      "tuition": 8120
+     }
+    ],
+    "other_compulsory": "Faculty resource levy $815-$860 per student; capital development fee $685 per family",
+    "source": "school_website",
+    "source_url": "https://www.mackillop.vic.edu.au/study/fees",
+    "components": [
+     {
+      "name": "Faculty Resource Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "7-8",
+        "amount": 815
+       },
+       {
+        "years": "9-10",
+        "amount": 835
+       },
+       {
+        "years": "11-12",
+        "amount": 860
+       }
+      ]
+     },
+     {
+      "name": "Capital Development Fee",
+      "unit": "per_family",
+      "amount": 685
+     }
+    ],
+    "sibling": "Tuition discount on the youngest: 20% for the second sibling, 30% third, 100% fourth and later.",
+    "notes": "The ACARA-listed site (mackillopwerribee.com.au) shows only a default hosting page; the current domain is mackillop.vic.edu.au (MacKillop College Werribee)."
+   }
   },
   "46004": {
    "school_name": "St Thomas' School",
@@ -57250,7 +57305,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "The listed address (crcnk.com.au) now belongs to an unrelated Keilor community site; no current domain was found."
   },
   "46065": {
    "school_name": "St Bernadette's Catholic Primary School",
@@ -58561,14 +58616,40 @@
   "46127": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjosephsschoolmernda.org",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); tiered: 2 children $1,910, 3 children $1,980, 4 children $2,050",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1840
+     }
+    ],
+    "other_compulsory": "Student levy $830 per student; capital levy $100 per family; camps $275-$360 in Years 4-6",
+    "source": "school_website",
+    "source_url": "https://www.stjmern.catholic.edu.au/wp-content/uploads/2026/02/2026-School-Fees-Levies.pdf",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 100
+     },
+     {
+      "name": "Student Levy",
+      "unit": "per_student",
+      "amount": 830
+     }
+    ],
+    "notes": "The ACARA-listed site (stjosephsschoolmernda.org) is a parked domain; the current domain is stjmern.catholic.edu.au."
+   }
   },
   "46128": {
    "school_name": "Borinya, Wangaratta Community Partnership",
@@ -61680,7 +61761,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "The listed address is the VRQA register entry, not a school site; no current domain was found."
   },
   "46214": {
    "school_name": "Adass Israel School - Orrong Road Campus",
@@ -65193,14 +65274,49 @@
   "46320": {
    "school_name": "St Mary's Coptic Orthodox College",
    "website": "http://www.copticvic.org",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 1
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds camp levy and IT levy (bus $2,460 extra, $1,845 in Year 12)",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 2070,
+      "total": 2220
+     },
+     {
+      "years": "3",
+      "tuition": 2070,
+      "total": 2270
+     },
+     {
+      "years": "4-6",
+      "tuition": 2070,
+      "total": 2370
+     },
+     {
+      "years": "7-10",
+      "tuition": 2700,
+      "total": 3000
+     },
+     {
+      "years": "11-12",
+      "tuition": 3220,
+      "total": 3520
+     }
+    ],
+    "other_compulsory": "Camp levy $100-$250 and IT levy $50 per student; iPad or laptop lease extra",
+    "source": "school_website",
+    "source_url": "https://drive.usercontent.google.com/download?id=1qnd3hBvdqJMwDRGjAsvXniGsoIJrPuLl&export=download",
+    "notes": "The ACARA-listed site (copticvic.org) returns a server error; the current domain is stmarys.vic.edu.au."
+   }
   },
   "46321": {
    "school_name": "Minaret College",
@@ -66360,7 +66476,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page could be found on the site: the current site (gbc.vic.edu.au) links a fee structure page that returns 404."
   },
   "46371": {
    "school_name": "Mildura Christian College",
@@ -66806,7 +66922,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 2 linked pages fetched (checked 2026-12-03)."
   },
   "46388": {
    "school_name": "Geelong Lutheran College - Armstrong Creek Campus",
@@ -68353,7 +68469,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 20 linked pages fetched (checked 2026-12-03)."
   },
   "47693": {
    "school_name": "Queen of Apostles Primary School",
@@ -79834,14 +79950,68 @@
   "48017": {
    "school_name": "Gold Coast Christian College",
    "website": "http://www.goldcoastchristiancollege.qld.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual total per student: tuition plus non-tuition fees and levies plus technology levy (tuition $1,237.50-$1,770 per term)",
+    "by_year": [
+     {
+      "years": "P-2",
+      "total": 6170
+     },
+     {
+      "years": "3",
+      "total": 6310
+     },
+     {
+      "years": "4",
+      "total": 6550
+     },
+     {
+      "years": "5",
+      "total": 6670
+     },
+     {
+      "years": "6",
+      "total": 6570
+     },
+     {
+      "years": "7-8",
+      "total": 8740
+     },
+     {
+      "years": "9-10",
+      "total": 8480
+     },
+     {
+      "years": "11",
+      "total": 9500
+     },
+     {
+      "years": "12",
+      "total": 9700
+     }
+    ],
+    "other_compulsory": "Capital levy $200 per family",
+    "source": "school_website",
+    "source_url": "https://media.digistormhosting.com.au/gccc-au-qld-138-website-2021/documents/2026-Documents/2026-Fees.pdf?v=1788245874",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 200
+     }
+    ],
+    "sibling": "Tuition discount: 15% second child, 30% third, 100% fourth and later.",
+    "notes": "The college now trades as Graceview (graceview.qld.edu.au); the listed Gold Coast Christian College site links there."
+   }
   },
   "48018": {
    "school_name": "Ipswich Adventist School",
@@ -80915,7 +81085,7 @@
     "errors": 1
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "The listed address returns 404 and no current domain was found."
   },
   "48041": {
    "school_name": "Maridahdi Kindergarten and Primary School",
@@ -84443,7 +84613,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 13 linked pages fetched (checked 2026-12-03)."
   },
   "48870": {
    "school_name": "Santa Clara School",
@@ -84773,7 +84943,7 @@
     "pages": 1,
     "errors": 1
    },
-   "note": "Only the home page could be fetched."
+   "note": "The listed address shows only a default hosting page and no current domain was found."
   },
   "48885": {
    "school_name": "St Brigid's School",
@@ -84836,14 +85006,14 @@
   "48887": {
    "school_name": "Our Lady of Lourdes School",
    "website": "http://www.ololdard.wa.edu.au",
-   "status": "not_found",
+   "status": "not_extracted",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The fee page is a \"Fees & Billing\" button on a Canva-built site that opens one of many unlabelled SharePoint documents; not read."
   },
   "48888": {
    "school_name": "Holy Rosary School",
@@ -85552,7 +85722,7 @@
     "pages": 1,
     "errors": 1
    },
-   "note": "Only the home page could be fetched."
+   "note": "The listed address shows only a default hosting page and no current domain was found."
   },
   "48909": {
    "school_name": "St Joseph's School",
@@ -87826,7 +87996,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 8 linked pages fetched (checked 2026-12-03)."
   },
   "48974": {
    "school_name": "Kururrungku Catholic Education Centre",
@@ -87838,7 +88008,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 16 linked pages fetched (checked 2026-12-03)."
   },
   "48975": {
    "school_name": "Ngalangangpum School",
@@ -87850,7 +88020,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 3 linked pages fetched (checked 2026-12-03)."
   },
   "48976": {
    "school_name": "Orana Catholic Primary School",
@@ -88077,7 +88247,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 10 linked pages fetched (checked 2026-12-03)."
   },
   "48981": {
    "school_name": "Lumen Christi College",
@@ -88270,7 +88440,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 15 linked pages fetched (checked 2026-12-03)."
   },
   "48988": {
    "school_name": "St Luke's College",
@@ -90067,7 +90237,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 15 linked pages fetched (checked 2026-12-03)."
   },
   "49038": {
    "school_name": "Quintilian School",
@@ -90240,7 +90410,7 @@
     "errors": 2
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "The listed address does not resolve and no current domain was found."
   },
   "49044": {
    "school_name": "The Japanese School in Perth",
@@ -90724,7 +90894,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 19 linked pages fetched (checked 2026-12-03)."
   },
   "49060": {
    "school_name": "Australian Christian College - Darling Downs",
@@ -91108,7 +91278,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 10 linked pages fetched (checked 2026-12-03)."
   },
   "49071": {
    "school_name": "Perth Montessori School",
@@ -91947,7 +92117,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 13 linked pages fetched (checked 2026-12-03)."
   },
   "49091": {
    "school_name": "Lake Joondalup Baptist College",
@@ -92196,7 +92366,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 4 linked pages fetched (checked 2026-12-03)."
   },
   "49100": {
    "school_name": "Port School",
@@ -92343,14 +92513,14 @@
   "49104": {
    "school_name": "Yallingup Steiner School",
    "website": "http://yss.wa.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The site publishes only a fees policy; the fees and charges schedule it refers to is not on the site."
   },
   "49106": {
    "school_name": "Al-Hidayah Islamic School",
@@ -92667,7 +92837,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 24 linked pages fetched (checked 2026-12-03)."
   },
   "49117": {
    "school_name": "Ellenbrook Christian College",
@@ -93061,7 +93231,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "49134": {
    "school_name": "South-West John Calvin Christian College",
@@ -99678,7 +99848,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 1 linked page fetched (checked 2026-12-03)."
   },
   "49854": {
    "school_name": "OneSchool Global SA - Aberfoyle Campus",
@@ -100200,7 +100370,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 1 linked page fetched (checked 2026-12-03)."
   },
   "49871": {
    "school_name": "St Jakobi Lutheran School",
@@ -100287,7 +100457,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 2 linked pages fetched (checked 2026-12-03)."
   },
   "49876": {
    "school_name": "St Paul Lutheran School",
@@ -101614,14 +101784,44 @@
   "49991": {
    "school_name": "Canberra Montessori School",
    "website": "https://cms.act.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; annual activity levy added",
+    "by_year": [
+     {
+      "years": "K (Cycle 1, Kinder)",
+      "tuition": 15083
+     },
+     {
+      "years": "1-6 (Cycles 2-3)",
+      "tuition": 12739
+     }
+    ],
+    "other_compulsory": "Activity levy $433 per student; CMS membership $125 per family",
+    "source": "school_website",
+    "source_url": "https://scsclbtlxadgsdqzyumi.supabase.co/storage/v1/object/public/documents/fee-documents/1789706356226-2027_Fee_Schedule.pdf",
+    "components": [
+     {
+      "name": "Annual Activity Levy",
+      "unit": "per_student",
+      "amount": 433
+     },
+     {
+      "name": "CMS Membership",
+      "unit": "per_family",
+      "amount": 125
+     }
+    ],
+    "notes": "Capital entry fee of $1,750 per family on acceptance. Pre-Kinder (3-year-olds) is $15,083 a year."
+   }
   },
   "49992": {
    "school_name": "Covenant Christian School",
@@ -101973,7 +102173,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 23 linked pages fetched (checked 2026-12-03)."
   },
   "50143": {
    "school_name": "Murrupurtiyanuwu Catholic Primary School",
@@ -101985,7 +102185,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 3 linked pages fetched (checked 2026-12-03)."
   },
   "50144": {
    "school_name": "Our Lady of the Sacred Heart Thamarrurr Catholic College",
@@ -103399,7 +103599,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 13 linked pages fetched (checked 2026-12-03)."
   },
   "50402": {
    "school_name": "Geelong Grammar School - Corio Campus",
@@ -105001,14 +105201,50 @@
   "50688": {
    "school_name": "St Elizabeth's Catholic Primary School",
    "website": "http://www.stecps.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total annual fee adds amenities, excursion, swimming, ICT, insurance, booklist, building and CSPWA levies",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 700,
+      "total": 1595
+     },
+     {
+      "years": "PP",
+      "tuition": 1145,
+      "total": 1979
+     },
+     {
+      "years": "1-4",
+      "tuition": 1145,
+      "total": 2139
+     },
+     {
+      "years": "5",
+      "tuition": 1145,
+      "total": 2439
+     },
+     {
+      "years": "6",
+      "tuition": 1145,
+      "total": 2589
+     }
+    ],
+    "other_compulsory": "Levies included in the total annual fee",
+    "source": "school_website",
+    "source_url": "https://stelizabethhocking.wa.edu.au/media/pages/enrol/a0d9801915-1776931589/fee-schedule-2026-1.pdf",
+    "sibling": "Catholic Education WA sibling discount: 20% of tuition for the second child, 40% third, 100% fourth.",
+    "notes": "The ACARA-listed site (stecps.wa.edu.au) shows only a default hosting page; the current domain is stelizabethhocking.wa.edu.au."
+   }
   },
   "50689": {
    "school_name": "St Mary of the Cross Catholic Primary School",
@@ -109333,7 +109569,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The listed address is a Montessori Australia directory page that returns a server error; no current domain was found."
   },
   "52445": {
    "school_name": "Arethusa College - Windsor Campus",
@@ -109441,7 +109677,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 18 linked pages fetched (checked 2026-12-03)."
   },
   "52456": {
    "school_name": "Southport Flexible School",
@@ -109589,7 +109825,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No school fee schedule: the site publishes only adult education course fees."
   },
   "52483": {
    "school_name": "SMYL Community College - Beale Way Campus",
@@ -110499,7 +110735,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "52622": {
    "school_name": "Western Riverina Community School",
@@ -110511,7 +110747,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 9 linked pages fetched (checked 2026-12-03)."
   },
   "52624": {
    "school_name": "Bacchus Marsh Grammar - Staughton Vale Farm Campus",
@@ -111178,7 +111414,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 9 linked pages fetched (checked 2026-12-03)."
   },
   "52686": {
    "school_name": "Communities@Work Galilee School - Holder Campus",
@@ -111739,7 +111975,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the site shows only a closure notice."
   },
   "52744": {
    "school_name": "Sophia College",
@@ -111771,14 +112007,17 @@
   "52745": {
    "school_name": "Carbrook Animal Assisted Learning Centre",
    "website": "https://www.carbrookcentre.qld.edu.au/",
-   "status": "not_found",
+   "status": "fee_free",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "free": {
+    "statement": "Special Assistance Schools in Queensland are independent, receiving Federal and State government funding, and do not charge tuition fees.",
+    "source_url": "https://www.carbrookcentre.qld.edu.au/about"
+   }
   },
   "52747": {
    "school_name": "Nawarddeken Academy Kabulwarnamyo School",
@@ -111790,7 +112029,7 @@
     "pages": 1,
     "errors": 1
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the pages fetched from nawarddeken.org.au (the listed nawarddekenacademy.com does not resolve)."
   },
   "52749": {
    "school_name": "Alta-1 College - Albany Marine VET Campus",
@@ -113064,7 +113303,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "52900": {
    "school_name": "Indie School Elizabeth Campus",
@@ -113779,7 +114018,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 8 linked pages fetched (checked 2026-12-03)."
   },
   "52992": {
    "school_name": "Youth2Industry College",
@@ -113803,7 +114042,7 @@
     "errors": 1
    },
    "fee_pages": [],
-   "note": "Only two pages reachable; no fee page."
+   "note": "No fee page among the home page and 12 linked pages fetched (checked 2026-12-03)."
   },
   "52994": {
    "school_name": "Woodline Primary",
@@ -114710,7 +114949,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 23 linked pages fetched (checked 2026-12-03)."
   },
   "53058": {
    "school_name": "Nawarddeken Academy Manmoyi School",
@@ -114722,7 +114961,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 23 linked pages fetched (checked 2026-12-03)."
   },
   "53076": {
    "school_name": "Faith Christian School of Distance Education",
@@ -116549,7 +116788,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "53281": {
    "school_name": "Edu Space Redcliffe",
@@ -118263,7 +118502,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "note": "No fee page: the home page links to no fee information when rendered in a browser (checked 2026-12-03)."
   },
   "53474": {
    "school_name": "Mastery Schools Australia - Gaythorne Primary Temporary Facility",
@@ -118462,7 +118701,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page among the home page and 23 linked pages fetched (checked 2026-12-03)."
   },
   "53493": {
    "school_name": "Alta-1 College - Warwick Campus",
