@@ -1437,7 +1437,7 @@
   "40099": {
    "school_name": "Sacred Heart Catholic School",
    "website": "http://www.sacredheartl.tas.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://sacredheartl.tas.edu.au/download/2025-schedule-of-fees-combined/"
@@ -1446,7 +1446,28 @@
     "pages": 5,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fees and levies per student; capital levy per family added",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 2372
+     }
+    ],
+    "other_compulsory": "Capital levy $310 per family; optional P&F levy $63 per family",
+    "source": "school_website",
+    "source_url": "https://sacredheartl.tas.edu.au/download/2025-schedule-of-fees-combined/?wpdmdl=297",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 310
+     }
+    ],
+    "sibling": "Tasmanian Catholic family discount on tuition: 3 children 10%, 4 children 20%, 5 or more 30%."
+   }
   },
   "40230": {
    "school_name": "Tarremah Steiner School",
@@ -92966,7 +92987,7 @@
   "49692": {
    "school_name": "St Barbara's Parish School",
    "website": "http://stbarbs.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stbarbs.catholic.edu.au/enrolment/fees"
@@ -92975,7 +92996,7 @@
     "pages": 6,
     "errors": 10
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee page publishes no amounts."
   },
   "49693": {
    "school_name": "Blackfriars Priory School",
@@ -97578,7 +97599,7 @@
   "49825": {
    "school_name": "Faith Lutheran College - Faith Campus",
    "website": "http://www.faith.sa.edu.au",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.faith.sa.edu.au/enrolment/fees"
@@ -97587,7 +97608,14 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "pricing_model": "estimator_only",
+    "summary": "The fee page offers only an embedded Feesable fee estimator; no schedule is published as text.",
+    "source": "school_website",
+    "source_url": "https://www.faith.sa.edu.au/enrolment/fees"
+   }
   },
   "49826": {
    "school_name": "Golden Grove Lutheran Primary School",
@@ -110461,7 +110489,7 @@
   "52730": {
    "school_name": "International Maarif Schools of Australia - Gallipoli Campus",
    "website": "https://www.maarif.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 6,
@@ -110470,7 +110498,40 @@
    "fee_pages": [
     "https://maarif.nsw.edu.au/application-form/fees/"
    ],
-   "note": "Fee page has 2026 and 2027 tabs; the figures in the text cannot be tied to one year."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (Year 12 billed over 3 terms); technology levy added",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 6600
+     },
+     {
+      "years": "K-6",
+      "tuition": 4400
+     },
+     {
+      "years": "7-10",
+      "tuition": 4950
+     },
+     {
+      "years": "11-12",
+      "tuition": 5445
+     }
+    ],
+    "other_compulsory": "Technology levy $100 per student",
+    "source": "school_website",
+    "source_url": "https://maarif.nsw.edu.au/application-form/fees/",
+    "components": [
+     {
+      "name": "Technology Levy",
+      "unit": "per_student",
+      "amount": 100
+     }
+    ],
+    "notes": "PREP is listed separately from K-6 on the school page."
+   }
   },
   "52731": {
    "school_name": "Santa Sophia Catholic College (Primary)",
@@ -116430,7 +116491,7 @@
   "53386": {
    "school_name": "Dunsborough Christian College",
    "website": "https://www.dcc.wa.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 6,
@@ -116439,7 +116500,42 @@
    "fee_pages": [
     "https://www.dcc.wa.edu.au/tuition-fees"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child; camps, excursions and resources included",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 1540
+     },
+     {
+      "years": "PP",
+      "tuition": 3510
+     },
+     {
+      "years": "1-2",
+      "tuition": 3670
+     },
+     {
+      "years": "3-5",
+      "tuition": 4270
+     },
+     {
+      "years": "6",
+      "tuition": 4630
+     },
+     {
+      "years": "7-10",
+      "tuition": 5430
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://fees.ccmschools.app/dunsborough/2027/",
+    "sibling": "Second child 10% off (Kindergarten $1,540 for every child); third and later children pay no tuition.",
+    "notes": "Kindergarten fee is for three days a week. 5% off for full payment upfront."
+   }
   },
   "53387": {
    "school_name": "St Marcellin Catholic College",
