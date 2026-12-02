@@ -37340,7 +37340,7 @@
   "43759": {
    "school_name": "MidCoast Christian College",
    "website": "https://mccc.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 10,
@@ -37350,7 +37350,70 @@
     "https://mccc.nsw.edu.au/enrol/fees/",
     "https://mccc.nsw.edu.au/wp-content/uploads/2026-Fees-for-Website-1.pdf"
    ],
-   "note": "2026 fees PDF lists amounts but its year labels did not come through in order."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual all-inclusive school fee per student (Year 7 includes a school-managed device)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 3950
+     },
+     {
+      "years": "1",
+      "tuition": 4200
+     },
+     {
+      "years": "2",
+      "tuition": 4400
+     },
+     {
+      "years": "3-4",
+      "tuition": 4950
+     },
+     {
+      "years": "5",
+      "tuition": 5200
+     },
+     {
+      "years": "6",
+      "tuition": 5900
+     },
+     {
+      "years": "7",
+      "tuition": 7000
+     },
+     {
+      "years": "8",
+      "tuition": 5700
+     },
+     {
+      "years": "9-10",
+      "tuition": 6400
+     },
+     {
+      "years": "11-12",
+      "tuition": 6950
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://mccc.nsw.edu.au/wp-content/uploads/2026-Fees-for-Website-1.pdf",
+    "sibling": "Tuition reductions: 20% for the 2nd child, 50% for the 3rd, no tuition for the 4th and later.",
+    "read_via": "PDF text layer lost the year labels; table read by eye from the rendered pages",
+    "ocr_unconfirmed": [
+     3950,
+     4200,
+     4400,
+     4950,
+     5200,
+     5900,
+     7000,
+     5700,
+     6400,
+     6950
+    ]
+   }
   },
   "43760": {
    "school_name": "Shearwater, the Mullumbimby Steiner School",
@@ -43996,7 +44059,7 @@
   "43956": {
    "school_name": "Elonera Montessori School",
    "website": "http://www.eloneramontessori.com.au",
-   "status": "not_extracted",
+   "status": "described",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -44007,7 +44070,13 @@
     "https://downloads.elonera.nsw.edu.au/policies/2026%20Tuition%20Fees.pdf",
     "https://downloads.elonera.nsw.edu.au/policies/2027%20Tuition%20Fees.pdf"
    ],
-   "note": "The 2027 schedule PDF lists amounts but its year labels do not come through in the text."
+   "fees_description": {
+    "fee_year": 2027,
+    "pricing_model": "per_term_unspecified",
+    "summary": "Fees per student per term: Kindergarten $3,315; Years 1-6 $2,900; Years 7-8 $3,000; Years 9-10 $3,000; Year 11 $3,875; Year 12 $5,166 paid over 3 terms. The number of terms for other years is not stated. Enrolment placement fee $1,000; sibling discounts 5%, 25% and 45%.",
+    "source": "school_website",
+    "source_url": "https://downloads.elonera.nsw.edu.au/policies/2027%20Tuition%20Fees.pdf"
+   }
   },
   "43957": {
    "school_name": "Emanuel School",
@@ -44841,7 +44910,7 @@
   "43983": {
    "school_name": "St Mary and St Mina's Coptic Orthodox College",
    "website": "http://www.stmary.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 4,
@@ -44850,7 +44919,111 @@
    "fee_pages": [
     "https://www.stmary.nsw.edu.au/the-school/fees"
    ],
-   "note": "Fee figures are in the text, but the table could not be matched to year levels, a stated period, or a single per-student amount."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; total is the published total fee including activities and sports levy",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 3254,
+      "total": 4544
+     },
+     {
+      "years": "1",
+      "tuition": 3537,
+      "total": 4827
+     },
+     {
+      "years": "2",
+      "tuition": 3608,
+      "total": 4967
+     },
+     {
+      "years": "3",
+      "tuition": 4103,
+      "total": 5832
+     },
+     {
+      "years": "4",
+      "tuition": 4244,
+      "total": 6043
+     },
+     {
+      "years": "5",
+      "tuition": 4244,
+      "total": 6641
+     },
+     {
+      "years": "6",
+      "tuition": 4386,
+      "total": 6783
+     },
+     {
+      "years": "7",
+      "tuition": 5139,
+      "total": 8887
+     },
+     {
+      "years": "8",
+      "tuition": 5285,
+      "total": 9044
+     },
+     {
+      "years": "9",
+      "tuition": 5432,
+      "total": 8971
+     },
+     {
+      "years": "10",
+      "tuition": 5579,
+      "total": 9067
+     },
+     {
+      "years": "11",
+      "tuition": 6166,
+      "total": 8616
+     },
+     {
+      "years": "12",
+      "tuition": 6299,
+      "total": 8748
+     }
+    ],
+    "other_compulsory": "Activities $1,090-$3,559 and sports levy $200 (K-10) per student, included in the total; voluntary building fund levy $225 per child or $300 per family",
+    "source": "school_website",
+    "source_url": "https://www.stmary.nsw.edu.au/the-school/fees",
+    "sibling": "Tuition discounts: 20% for the 2nd child, 35% for the 3rd, 100% for the 4th onwards.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     3254,
+     4544,
+     3537,
+     4827,
+     3608,
+     4967,
+     4103,
+     5832,
+     4244,
+     6043,
+     4244,
+     6641,
+     4386,
+     6783,
+     5139,
+     8887,
+     5285,
+     9044,
+     5432,
+     8971,
+     5579,
+     9067,
+     6166,
+     8616,
+     6299,
+     8748
+    ]
+   }
   },
   "43984": {
    "school_name": "Newington College - Wyvern House Preparatory School",
