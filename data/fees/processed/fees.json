@@ -49422,7 +49422,7 @@
   "45769": {
    "school_name": "St Mary's School",
    "website": "http://www.smascotvale.catholic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.smascotvale.catholic.edu.au/our-families/concessional-fees"
@@ -49431,7 +49431,7 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee page publishes only the MACS concessional fee procedures; no fee schedule."
   },
   "45770": {
    "school_name": "St Joseph's School",
@@ -51309,14 +51309,14 @@
   "45854": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjspringvale.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
    },
-   "note": "The enrolment page describes the fee components but gives no figures."
+   "note": "The enrolment page describes the fee components (family tuition fee plus per-child levy) but publishes no amounts."
   },
   "45855": {
    "school_name": "St Bede's College",
@@ -52291,7 +52291,7 @@
   "45901": {
    "school_name": "St Mary's School",
    "website": "http://www.smgreensborough.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.smgreensborough.catholic.edu.au/enrolment-information/school-fees-2025/"
@@ -53633,7 +53633,7 @@
   "45958": {
    "school_name": "Ave Maria College",
    "website": "http://www.avemaria.vic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 14,
@@ -53642,7 +53642,7 @@
    "fee_pages": [
     "https://www.avemaria.vic.edu.au/enrolments-and-tours/fees-levies"
    ],
-   "note": "The 2026 fee schedule embed on the finance page is empty, and the payment agreement holds no figures."
+   "note": "The finance information page publishes only a payment agreement and fee policy; its fee schedule embed is empty."
   },
   "45959": {
    "school_name": "Our Lady of the Way School",
