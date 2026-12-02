@@ -39988,7 +39988,7 @@
   "43843": {
    "school_name": "Thomas Hassall Anglican College",
    "website": "http://www.thac.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 15,
@@ -39998,7 +39998,68 @@
     "https://www.thac.nsw.edu.au/learning-journey/performing-arts/instrument-tuition/",
     "https://www.thac.nsw.edu.au/enrolments/fee-schedule/"
    ],
-   "note": "The fee schedule page shows no figures, in the fetched text or in a browser."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual school fees per student (service charges by year group are added); the fee page labels the schedule as its 2026 fees and charges",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 8720
+     },
+     {
+      "years": "7-10",
+      "tuition": 10180
+     },
+     {
+      "years": "11",
+      "tuition": 10720
+     },
+     {
+      "years": "12",
+      "tuition": 10710
+     }
+    ],
+    "other_compulsory": "Service charges $1,020 (K-2) to $2,180 (Year 11) a year",
+    "source": "school_website",
+    "source_url": "https://cdnm.heyzine.com/files/uploaded/d1f000a7414ba4b173051a230d6d5ffba2899285-2.pdf",
+    "components": [
+     {
+      "name": "Service charges",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K-2",
+        "amount": 1020
+       },
+       {
+        "years": "3-4",
+        "amount": 1160
+       },
+       {
+        "years": "5-6",
+        "amount": 1260
+       },
+       {
+        "years": "7-8",
+        "amount": 1600
+       },
+       {
+        "years": "9-10",
+        "amount": 1840
+       },
+       {
+        "years": "11",
+        "amount": 2180
+       },
+       {
+        "years": "12",
+        "amount": 1995
+       }
+      ]
+     }
+    ]
+   }
   },
   "43844": {
    "school_name": "Kinross Wolaroi School",
@@ -41654,7 +41715,7 @@
   "43891": {
    "school_name": "William Clarke College",
    "website": "http://www.wcc.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "admissions": {
     "entry_points": null,
@@ -41674,7 +41735,32 @@
     "pages": 13,
     "errors": 1
    },
-   "note": "The 2026 tuition table is rendered by script and was not in the fetched page."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (Year 12 billed over 3 terms; year and technology levies added)",
+    "by_year": [
+     {
+      "years": "K-4",
+      "tuition": 17750
+     },
+     {
+      "years": "5-8",
+      "tuition": 18615
+     },
+     {
+      "years": "9-10",
+      "tuition": 19019
+     },
+     {
+      "years": "11-12",
+      "tuition": 19923
+     }
+    ],
+    "other_compulsory": "Year levy $170-$1,760 by year group; technology levy $280-$694 in Years 6, 7 and 10",
+    "source": "school_website",
+    "source_url": "https://cdnm.heyzine.com/files/uploaded/v3/7748137e50e62a790ae18b13fe915ffd6c3d89fd.pdf"
+   }
   },
   "43892": {
    "school_name": "Wollondilly Anglican College",
@@ -53022,7 +53108,7 @@
   "45940": {
    "school_name": "St Leonard's School",
    "website": "http://www.leonardsgwav.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.leonardsgwav.catholic.edu.au/enrolment-information/school-fees/"
@@ -53031,7 +53117,53 @@
     "pages": 12,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "billing_unit": "per_family",
+    "basis": "annual family fee for a one-child family (capital fee plus school fee, charged per family); total is the published one-child family total; student fees and levies per child are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2900,
+      "total": 3310
+     }
+    ],
+    "other_compulsory": "Student fees and levies $705 (Prep-Year 2), $765 (Years 3-4), $1,470 (Year 5), $1,510 (Year 6) per child",
+    "source": "school_website",
+    "source_url": "https://www.leonardsgwav.catholic.edu.au/enrolment-information/school-fees/",
+    "components": [
+     {
+      "name": "Capital fee",
+      "unit": "per_family",
+      "amount": 410
+     },
+     {
+      "name": "Student fees and levies",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 705
+       },
+       {
+        "years": "3-4",
+        "amount": 765
+       },
+       {
+        "years": "5",
+        "amount": 1470
+       },
+       {
+        "years": "6",
+        "amount": 1510
+       }
+      ]
+     }
+    ],
+    "sibling": "Family totals: $3,510 for 2 children, $3,665 for 3, $3,830 for 4.",
+    "read_via": "fee table rendered by script, read in a browser"
+   }
   },
   "45941": {
    "school_name": "St Scholastica's School",
@@ -86480,7 +86612,7 @@
   "49019": {
    "school_name": "Methodist Ladies' College",
    "website": "http://www.mlc.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 16,
@@ -86489,7 +86621,48 @@
    "fee_pages": [
     "https://www.mlc.wa.edu.au/enrolment/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per local student",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 20820
+     },
+     {
+      "years": "1",
+      "tuition": 23886
+     },
+     {
+      "years": "2-3",
+      "tuition": 24582
+     },
+     {
+      "years": "4",
+      "tuition": 25041
+     },
+     {
+      "years": "5",
+      "tuition": 28731
+     },
+     {
+      "years": "6",
+      "tuition": 30765
+     },
+     {
+      "years": "7-9",
+      "tuition": 37713
+     },
+     {
+      "years": "10-12",
+      "tuition": 38037
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://cms.mlc.wa.edu.au/wp-content/uploads/2026/09/2026-Fees-Charges-Local-ELC.pdf"
+   }
   },
   "49020": {
    "school_name": "Helena College - Darlington Campus",
