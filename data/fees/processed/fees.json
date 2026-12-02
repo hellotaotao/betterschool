@@ -38148,7 +38148,7 @@
   "43783": {
    "school_name": "Tyndale Christian School",
    "website": "http://www.tyndale.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 9,
@@ -38157,7 +38157,81 @@
    "fee_pages": [
     "https://www.tyndale.edu.au/enrolment/school-fees/"
    ],
-   "note": "School fees page shows no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the eldest child (Australian residents and citizens); educational expense charge and IT levy per student and building fund levy per family added",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 8430
+     },
+     {
+      "years": "7-8",
+      "tuition": 9260
+     },
+     {
+      "years": "9-10",
+      "tuition": 9680
+     },
+     {
+      "years": "11-12",
+      "tuition": 10280
+     }
+    ],
+    "other_compulsory": "Educational expense charge $320-$640 and IT levy $210-$520 per student; building fund levy $100 per family",
+    "source": "school_website",
+    "source_url": "https://tyndale.policyconnect.com.au/module/908/page/89e63148-9d3f-4c03-8314-bff387202b7d.md",
+    "components": [
+     {
+      "name": "Educational Expense Charge",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K-5",
+        "amount": 320
+       },
+       {
+        "years": "6-8",
+        "amount": 430
+       },
+       {
+        "years": "9-10",
+        "amount": 530
+       },
+       {
+        "years": "11-12",
+        "amount": 640
+       }
+      ]
+     },
+     {
+      "name": "Information Technology Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K-2",
+        "amount": 210
+       },
+       {
+        "years": "3-6",
+        "amount": 310
+       },
+       {
+        "years": "7-12",
+        "amount": 520
+       }
+      ]
+     },
+     {
+      "name": "Building Fund Levy",
+      "unit": "per_family",
+      "amount": 100
+     }
+    ],
+    "sibling": "Younger siblings pay reduced tuition (K-6: $5,900 2nd, $4,215 3rd, $0 4th); tuition linked to family income on application.",
+    "notes": "Tuition includes textbooks, excursions, sport and compulsory camps."
+   }
   },
   "43784": {
    "school_name": "Key College",
@@ -114325,7 +114399,7 @@
   "53146": {
    "school_name": "Havenport MSL College",
    "website": "http://www.havenportmsl.org.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 2,
@@ -114334,7 +114408,7 @@
    "fee_pages": [
     "https://www.havenportmsl.org.au/enrolment-and-fees"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "note": "The enrolment and fees page has no content beyond navigation; no fee figures published."
   },
   "53152": {
    "school_name": "Northern Beaches Catholic Primary School",
@@ -115785,7 +115859,7 @@
   "53335": {
    "school_name": "Islamic College of Sport",
    "website": "https://islamiccollegeofsport.com.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 4,
@@ -115794,7 +115868,26 @@
    "fee_pages": [
     "https://islamiccollegeofsport.com.au/fees/"
    ],
-   "note": "Fee figures are in the text, but the table could not be matched to year levels, a stated period, or a single per-student amount."
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "billing_unit": "per_student",
+    "basis": "published annual college fee (\"entry fee\") per student for the sports education program",
+    "by_year": [
+     {
+      "years": "11",
+      "tuition": 5870
+     },
+     {
+      "years": "12",
+      "tuition": 6180
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://islamiccollegeofsport.com.au/fees/",
+    "notes": "Fees include tuition, VET Certificate III, uniform allocation and some excursions. The page does not state the year."
+   }
   },
   "53336": {
    "school_name": "Mernda Hills Christian College",
