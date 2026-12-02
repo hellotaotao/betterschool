@@ -83752,7 +83752,7 @@
   "48916": {
    "school_name": "Aquinas College",
    "website": "http://www.aquinas.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 16,
@@ -83761,7 +83761,47 @@
    "fee_pages": [
     "https://www.aquinas.wa.edu.au/community/holygroundcoffee"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per day student; book hire and other charges added",
+    "by_year": [
+     {
+      "years": "PP",
+      "tuition": 11403
+     },
+     {
+      "years": "1-3",
+      "tuition": 14742
+     },
+     {
+      "years": "4-6",
+      "tuition": 18828
+     },
+     {
+      "years": "7-10",
+      "tuition": 25083
+     },
+     {
+      "years": "11-12",
+      "tuition": 26559
+     }
+    ],
+    "other_compulsory": "Book hire $440 (Years 3-6) and $645 (Years 7-12)",
+    "source": "school_website",
+    "source_url": "https://issuu.com/aquinas67/docs/fees_and_charges_local_2026",
+    "notes": "The schedule takes effect from 1 January 2027. Boarding (Years 7-12) $35,847 a year.",
+    "read_via": "schedule published only as an Issuu flipbook, page images read by eye",
+    "ocr_unconfirmed": [
+     11403,
+     14742,
+     18828,
+     25083,
+     26559,
+     440,
+     645
+    ]
+   }
   },
   "48917": {
    "school_name": "Sacred Heart College",
@@ -87779,7 +87819,7 @@
   "49034": {
    "school_name": "Bunbury Cathedral Grammar School",
    "website": "https://www.bcgs.wa.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 16,
@@ -87788,7 +87828,87 @@
    "fee_pages": [
     "https://www.bcgs.wa.edu.au/enrolments/fees"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student (Year 12 billed over 3 terms); building levy per family and resource and stationery levies per student added",
+    "by_year": [
+     {
+      "years": "PP-3",
+      "tuition": 11446
+     },
+     {
+      "years": "4-5",
+      "tuition": 12620
+     },
+     {
+      "years": "6",
+      "tuition": 13807
+     },
+     {
+      "years": "7",
+      "tuition": 18524
+     },
+     {
+      "years": "8-11",
+      "tuition": 20301
+     },
+     {
+      "years": "12",
+      "tuition": 20301,
+      "terms": 3
+     }
+    ],
+    "other_compulsory": "Buildings and facilities levy $820 per family; resource levy $480 (PP-Year 4) to $3,980 (Year 10) per student",
+    "source": "school_website",
+    "source_url": "https://cdn.sanity.io/files/6n61s1t5/production/7bd2099dca6a713bd8cc493b5035751982f95a2e.pdf",
+    "components": [
+     {
+      "name": "Buildings and Facilities Levy",
+      "unit": "per_family",
+      "amount": 820
+     },
+     {
+      "name": "Resource Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "PP-4",
+        "amount": 480
+       },
+       {
+        "years": "5",
+        "amount": 650
+       },
+       {
+        "years": "6",
+        "amount": 2940
+       },
+       {
+        "years": "7",
+        "amount": 1960
+       },
+       {
+        "years": "8",
+        "amount": 3160
+       },
+       {
+        "years": "9",
+        "amount": 2960
+       },
+       {
+        "years": "10",
+        "amount": 3980
+       },
+       {
+        "years": "11-12",
+        "amount": 1910
+       }
+      ]
+     }
+    ],
+    "notes": "Full-time boarding $26,407 a year."
+   }
   },
   "49035": {
    "school_name": "Carmel School",
