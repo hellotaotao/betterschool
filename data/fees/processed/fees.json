@@ -29992,7 +29992,7 @@
   "43489": {
    "school_name": "Good Samaritan Catholic College",
    "website": "https://www.goodsamaritan.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -30001,7 +30001,7 @@
    "fee_pages": [
     "https://www.goodsamaritan.nsw.edu.au/schedule-of-fees-charges"
    ],
-   "note": "Fee page describes the fee components but shows no figures."
+   "note": "The schedule of fees page embeds its fee table in a widget that renders empty; linked documents cover payment methods only."
   },
   "43492": {
    "school_name": "Aquinas Catholic College",
@@ -42661,7 +42661,7 @@
   "43919": {
    "school_name": "Al Amanah College",
    "website": "https://www.alamanah.nsw.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 4,
@@ -42670,7 +42670,7 @@
    "fee_pages": [
     "https://www.alamanah.nsw.edu.au/school-fees/"
    ],
-   "note": "The school fees page shows no figures, in the fetched text or in a browser."
+   "note": "The school fees page shows no fee figures; its only image dates from 2017."
   },
   "43920": {
    "school_name": "Kambala",
@@ -45133,7 +45133,7 @@
   "43987": {
    "school_name": "Presbyterian Ladies' College Sydney",
    "website": "http://www.plc.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 14,
@@ -45142,7 +45142,121 @@
    "fee_pages": [
     "https://www.plc.nsw.edu.au/enrolments/college-fees/"
    ],
-   "note": "The college fees page shows no figures, in the fetched text or in a browser."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual domestic tuition fee per student (billed per term; Year 12 over 3 terms); total is the published annual total including the resource fee",
+    "by_year": [
+     {
+      "years": "K-1",
+      "tuition": 26880,
+      "total": 28560
+     },
+     {
+      "years": "2",
+      "tuition": 26880,
+      "total": 29100
+     },
+     {
+      "years": "3-4",
+      "tuition": 33780,
+      "total": 36000
+     },
+     {
+      "years": "5-6",
+      "tuition": 35400,
+      "total": 37620
+     },
+     {
+      "years": "7",
+      "tuition": 43200,
+      "total": 45840
+     },
+     {
+      "years": "8-9",
+      "tuition": 45360,
+      "total": 48000
+     },
+     {
+      "years": "10",
+      "tuition": 45360,
+      "total": 47160
+     },
+     {
+      "years": "11",
+      "tuition": 46860,
+      "total": 49500
+     },
+     {
+      "years": "12",
+      "tuition": 46860,
+      "total": 48660,
+      "terms": 3
+     }
+    ],
+    "other_compulsory": "Resource fee $1,680-$2,640 per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://issuu.com/plcsydney/docs/2024_college_fees",
+    "components": [
+     {
+      "name": "Resource Fee",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K-1",
+        "amount": 1680
+       },
+       {
+        "years": "2-6",
+        "amount": 2220
+       },
+       {
+        "years": "7-9",
+        "amount": 2640
+       },
+       {
+        "years": "10",
+        "amount": 1800
+       },
+       {
+        "years": "11",
+        "amount": 2640
+       },
+       {
+        "years": "12",
+        "amount": 1800
+       }
+      ]
+     }
+    ],
+    "sibling": "Tuition discounts: 10% for the first and second siblings, 35% for the third and later.",
+    "notes": "The Issuu document at this address is titled Schedule of Fees 2026; the college sets 2027 fees in Term 4, 2026. Boarding $41,676 a year.",
+    "read_via": "schedule published only as an Issuu flipbook, page images read by eye",
+    "ocr_unconfirmed": [
+     26880,
+     28560,
+     26880,
+     29100,
+     33780,
+     36000,
+     35400,
+     37620,
+     43200,
+     45840,
+     45360,
+     48000,
+     45360,
+     47160,
+     46860,
+     49500,
+     46860,
+     48660,
+     1680,
+     2220,
+     2640,
+     1800
+    ]
+   }
   },
   "43988": {
    "school_name": "The Athena School",
