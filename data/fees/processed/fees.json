@@ -7031,7 +7031,7 @@
   "43150": {
    "school_name": "St Mary's Primary School",
    "website": "http://www.stmarysyoung.nsw.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stmarysyoung.nsw.edu.au/school-fees"
@@ -7040,7 +7040,22 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Fees page says the 2027 table is below, but the table is not in the page text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_family",
+    "basis": "annual school fees for a family with one child at the school (tuition and school resource fee per family, student resource fee per child)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "total": 3673
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stmarysyoung.nsw.edu.au/school-fees",
+    "sibling": "Family totals: 4277.00 for 2 children, 4881.00 for 3.",
+    "read_via": "fee table rendered by script, read in a browser"
+   }
   },
   "43151": {
    "school_name": "Carroll College",
@@ -87079,7 +87094,7 @@
   "49050": {
    "school_name": "Southern Hills Christian College",
    "website": "https://www.southernhills.wa.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 6,
@@ -87088,7 +87103,59 @@
    "fee_pages": [
     "https://www.southernhills.wa.edu.au/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 4494,
+      "child_2": 3820,
+      "child_3": 2696,
+      "child_4": 1124
+     },
+     {
+      "years": "7",
+      "tuition": 6052,
+      "child_2": 5144,
+      "child_3": 3631,
+      "child_4": 1513
+     },
+     {
+      "years": "8-9",
+      "tuition": 6352,
+      "child_2": 5400,
+      "child_3": 3812,
+      "child_4": 1588
+     },
+     {
+      "years": "10",
+      "tuition": 7626,
+      "child_2": 6482,
+      "child_3": 4576,
+      "child_4": 1907
+     },
+     {
+      "years": "11-12",
+      "tuition": 7673,
+      "child_2": 6522,
+      "child_3": 4604,
+      "child_4": 1918
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
+    "source": "school_website",
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/SHCC-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   }
   },
   "49051": {
    "school_name": "Pioneer Village School",
@@ -87404,37 +87471,100 @@
     "errors": 0
    },
    "fees": {
-    "fee_year": 2026,
-    "basis": "annual tuition fee",
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
     "by_year": [
      {
       "years": "P",
-      "tuition": 6680
+      "tuition": 6997,
+      "child_2": 5947,
+      "child_3": 4198,
+      "child_4": 1749
      },
      {
       "years": "1-3",
-      "tuition": 7042
+      "tuition": 7376,
+      "child_2": 6270,
+      "child_3": 4426,
+      "child_4": 1844
      },
      {
       "years": "4-6",
-      "tuition": 7190
+      "tuition": 7532,
+      "child_2": 6402,
+      "child_3": 4519,
+      "child_4": 1883
      },
      {
       "years": "7-9",
-      "tuition": 9414
+      "tuition": 9861,
+      "child_2": 8382,
+      "child_3": 5917,
+      "child_4": 2465
      },
      {
       "years": "10-11",
-      "tuition": 9606
+      "tuition": 10062,
+      "child_2": 8553,
+      "child_3": 6037,
+      "child_4": 2516
      },
      {
       "years": "12",
-      "tuition": 9962
+      "tuition": 10435,
+      "child_2": 8870,
+      "child_3": 6261,
+      "child_4": 2609
      }
     ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
     "source": "school_website",
-    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2025/12/21-SCC-Final_3.pdf"
-   }
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/SCC-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   },
+   "fees_history": [
+    {
+     "fee_year": 2026,
+     "basis": "annual tuition fee",
+     "by_year": [
+      {
+       "years": "P",
+       "tuition": 6680
+      },
+      {
+       "years": "1-3",
+       "tuition": 7042
+      },
+      {
+       "years": "4-6",
+       "tuition": 7190
+      },
+      {
+       "years": "7-9",
+       "tuition": 9414
+      },
+      {
+       "years": "10-11",
+       "tuition": 9606
+      },
+      {
+       "years": "12",
+       "tuition": 9962
+      }
+     ],
+     "source": "school_website",
+     "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2025/12/21-SCC-Final_3.pdf",
+     "superseded": "2026-12-02"
+    }
+   ]
   },
   "49065": {
    "school_name": "Dale Christian College WA",
@@ -87511,7 +87641,7 @@
   "49067": {
    "school_name": "Kalamunda Christian School",
    "website": "http://www.kalamundacs.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.kalamundacs.wa.edu.au/enrol/fees/"
@@ -87520,7 +87650,45 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 5241,
+      "child_2": 4455,
+      "child_3": 3145,
+      "child_4": 1310
+     },
+     {
+      "years": "1-3",
+      "tuition": 5714,
+      "child_2": 4857,
+      "child_3": 3428,
+      "child_4": 1429
+     },
+     {
+      "years": "4-6",
+      "tuition": 6752,
+      "child_2": 5739,
+      "child_3": 4051,
+      "child_4": 1688
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
+    "source": "school_website",
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/KCS-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   }
   },
   "49068": {
    "school_name": "Kingsway Christian College",
@@ -87863,7 +88031,7 @@
   "49077": {
    "school_name": "Cornerstone Christian College",
    "website": "http://www.cornerstone.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 7,
@@ -87873,7 +88041,47 @@
     "https://www.cornerstone.wa.edu.au/enrolment/fee-information",
     "https://www.cornerstone.wa.edu.au/enrolment/fee-information/pre-kindy"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee for the first child; child_2 is the published fee for the second child (10% off); third and later children are not charged",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 3520,
+      "child_2": 3168
+     },
+     {
+      "years": "1-2",
+      "tuition": 3660,
+      "child_2": 3294
+     },
+     {
+      "years": "3-5",
+      "tuition": 4280,
+      "child_2": 3852
+     },
+     {
+      "years": "6",
+      "tuition": 4590,
+      "child_2": 4131
+     },
+     {
+      "years": "7-10",
+      "tuition": 5970,
+      "child_2": 5373
+     },
+     {
+      "years": "11-12",
+      "tuition": 6440,
+      "child_2": 5796
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://fees.ccmschools.app/cornerstone/"
+   }
   },
   "49079": {
    "school_name": "Australian Islamic College (Thornlie)",
@@ -88119,7 +88327,7 @@
   "49085": {
    "school_name": "Beechboro Christian School",
    "website": "http://www.beechborocs.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.beechboro.wa.edu.au/fees/"
@@ -88128,7 +88336,45 @@
     "pages": 4,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 4511,
+      "child_2": 3834,
+      "child_3": 2707,
+      "child_4": 1128
+     },
+     {
+      "years": "1-3",
+      "tuition": 5398,
+      "child_2": 4588,
+      "child_3": 3239,
+      "child_4": 1350
+     },
+     {
+      "years": "4-6",
+      "tuition": 5996,
+      "child_2": 5097,
+      "child_3": 3598,
+      "child_4": 1499
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
+    "source": "school_website",
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/BCS-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   }
   },
   "49086": {
    "school_name": "Fremantle Christian College",
@@ -88178,29 +88424,85 @@
     "errors": 6
    },
    "fees": {
-    "fee_year": 2026,
-    "basis": "annual tuition fees per student",
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
     "by_year": [
      {
       "years": "P",
-      "tuition": 4717
+      "tuition": 4941,
+      "child_2": 4200,
+      "child_3": 2965,
+      "child_4": 1235
      },
      {
       "years": "1-3",
-      "tuition": 5440
+      "tuition": 5698,
+      "child_2": 4843,
+      "child_3": 3419,
+      "child_4": 1425
      },
      {
       "years": "4-6",
-      "tuition": 6858
+      "tuition": 6515,
+      "child_2": 5538,
+      "child_3": 3909,
+      "child_4": 1629
      },
      {
       "years": "7-10",
-      "tuition": 8572
+      "tuition": 8786,
+      "child_2": 7468,
+      "child_3": 5272,
+      "child_4": 2197
+     },
+     {
+      "years": "11-12",
+      "tuition": 9049,
+      "child_2": 7692,
+      "child_3": 5429,
+      "child_4": 2262
      }
     ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
     "source": "school_website",
-    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2025/11/26-MCC-Final.pdf"
-   }
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/MCC-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   },
+   "fees_history": [
+    {
+     "fee_year": 2026,
+     "basis": "annual tuition fees per student",
+     "by_year": [
+      {
+       "years": "P",
+       "tuition": 4717
+      },
+      {
+       "years": "1-3",
+       "tuition": 5440
+      },
+      {
+       "years": "4-6",
+       "tuition": 6858
+      },
+      {
+       "years": "7-10",
+       "tuition": 8572
+      }
+     ],
+     "source": "school_website",
+     "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2025/11/26-MCC-Final.pdf",
+     "superseded": "2026-12-02"
+    }
+   ]
   },
   "49088": {
    "school_name": "John Wollaston Anglican Community School",
@@ -88897,7 +89199,7 @@
   "49117": {
    "school_name": "Ellenbrook Christian College",
    "website": "http://www.ellenbrook.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 5,
@@ -88906,7 +89208,66 @@
    "fee_pages": [
     "https://www.ellenbrook.wa.edu.au/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 5150,
+      "child_2": 4378,
+      "child_3": 3090,
+      "child_4": 1288
+     },
+     {
+      "years": "1-3",
+      "tuition": 5692,
+      "child_2": 4838,
+      "child_3": 3415,
+      "child_4": 1423
+     },
+     {
+      "years": "4-6",
+      "tuition": 5956,
+      "child_2": 5063,
+      "child_3": 3574,
+      "child_4": 1489
+     },
+     {
+      "years": "7",
+      "tuition": 7348,
+      "child_2": 6246,
+      "child_3": 4409,
+      "child_4": 1837
+     },
+     {
+      "years": "8-10",
+      "tuition": 7903,
+      "child_2": 6718,
+      "child_3": 4742,
+      "child_4": 1976
+     },
+     {
+      "years": "11-12",
+      "tuition": 8250,
+      "child_2": 7013,
+      "child_3": 4950,
+      "child_4": 2063
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
+    "source": "school_website",
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/24_ECC_2027_Final_v7.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   }
   },
   "49118": {
    "school_name": "Peter Moyes Anglican Community School",
@@ -104375,32 +104736,81 @@
     "https://www.northshore.wa.edu.au/fees/"
    ],
    "fees": {
-    "fee_year": null,
-    "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+    "fee_year": 2027,
     "billing_unit": "per_student",
-    "basis": "annual tuition per child",
+    "basis": "annual tuition for the eldest child; child_2/3/4 are the published fees after the 15%, 40% and 75% sibling discounts",
     "by_year": [
      {
       "years": "P-2",
-      "tuition": 4761
+      "tuition": 4200,
+      "child_2": 3570,
+      "child_3": 2520,
+      "child_4": 1050
      },
      {
       "years": "3-6",
-      "tuition": 4875
+      "tuition": 4390,
+      "child_2": 3732,
+      "child_3": 2634,
+      "child_4": 1098
      },
      {
       "years": "7-9",
-      "tuition": 5075
+      "tuition": 5820,
+      "child_2": 4947,
+      "child_3": 3492,
+      "child_4": 1455
      },
      {
       "years": "10-12",
-      "tuition": 5175
+      "tuition": 5900,
+      "child_2": 5015,
+      "child_3": 3540,
+      "child_4": 1475
      }
     ],
-    "other_compulsory": "School development fund $150",
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School development fund $250 per student",
     "source": "school_website",
-    "source_url": "https://www.northshore.wa.edu.au/wp-content/uploads/sites/8/2026/11/Northshore-Christian-Grammar-School_2023.1.pdf"
-   }
+    "source_url": "https://www.scea.wa.edu.au/wp-content/uploads/2026/11/NCGS-Tuition-fee-schedule-2027-Charis.pdf",
+    "components": [
+     {
+      "name": "School development fund",
+      "unit": "per_student",
+      "amount": 250
+     }
+    ]
+   },
+   "fees_history": [
+    {
+     "fee_year": null,
+     "year_note": "The school fee page does not state the year (checked 2026-11-30).",
+     "billing_unit": "per_student",
+     "basis": "annual tuition per child",
+     "by_year": [
+      {
+       "years": "P-2",
+       "tuition": 4761
+      },
+      {
+       "years": "3-6",
+       "tuition": 4875
+      },
+      {
+       "years": "7-9",
+       "tuition": 5075
+      },
+      {
+       "years": "10-12",
+       "tuition": 5175
+      }
+     ],
+     "other_compulsory": "School development fund $150",
+     "source": "school_website",
+     "source_url": "https://www.northshore.wa.edu.au/wp-content/uploads/sites/8/2026/11/Northshore-Christian-Grammar-School_2023.1.pdf",
+     "superseded": "2026-12-02"
+    }
+   ]
   },
   "52395": {
    "school_name": "St Patrick's Catholic Primary School",
