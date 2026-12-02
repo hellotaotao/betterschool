@@ -46369,14 +46369,75 @@
   "45640": {
    "school_name": "Sacred Heart School",
    "website": "http://www.shnewport.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 4,
     "errors": 0
    },
-   "note": "The enrolment page names a 2026 fee schedule, but no figures were on the pages fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual school fees per family; capital fee per family and per-child levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2820
+     }
+    ],
+    "other_compulsory": "Capital fee $300 per family; per child: curriculum levy $645, swimming $155 (Prep-Year 4) or $135 (Years 5-6), excursion/incursion $170, technology $40, device levy $300 (Years 4-6); camps $120-$540",
+    "source": "school_website",
+    "source_url": "https://www.shnewport.catholic.edu.au/enrolment",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 300
+     },
+     {
+      "name": "Curriculum Levy",
+      "unit": "per_student",
+      "amount": 645
+     },
+     {
+      "name": "Excursion/Incursion Levy",
+      "unit": "per_student",
+      "amount": 170
+     },
+     {
+      "name": "Technology Levy",
+      "unit": "per_student",
+      "amount": 40
+     },
+     {
+      "name": "Swimming Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-4",
+        "amount": 155
+       },
+       {
+        "years": "5-6",
+        "amount": 135
+       }
+      ]
+     }
+    ],
+    "notes": "The school says it moves to a tiered family fee structure in 2027.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     2820,
+     300,
+     645,
+     155,
+     135,
+     170,
+     40,
+     300
+    ]
+   }
   },
   "45641": {
    "school_name": "St Mary's School",
@@ -47011,7 +47072,7 @@
   "45668": {
    "school_name": "St Augustine's School",
    "website": "http://www.sacreswick.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.sacreswick.catholic.edu.au/enrolment-information/fees/",
@@ -47022,7 +47083,43 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "The fees page links a 2026 schedule, but no figures were in the pages fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual family tuition fee (charged per family); capital fee and fundraising levy per family and student tuition fee per student are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1120
+     }
+    ],
+    "other_compulsory": "Capital fee $100 and fundraising levy $100 per family; student tuition fee $210 per student (stationery and consumables)",
+    "source": "school_website",
+    "source_url": "https://www.sacreswick.catholic.edu.au/wp-content/uploads/2026/03/School-Fees-2026.pdf",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 100
+     },
+     {
+      "name": "Fundraising Levy",
+      "unit": "per_family",
+      "amount": 100
+     },
+     {
+      "name": "Student Tuition Fee",
+      "unit": "per_student",
+      "amount": 210
+     }
+    ],
+    "read_via": "scanned PDF rendered in the browser and read by eye",
+    "ocr_unconfirmed": [
+     1120,
+     100,
+     210
+    ]
+   }
   },
   "45669": {
    "school_name": "St Monica's School",
@@ -49834,7 +49931,7 @@
   "45782": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjmalvern.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.sjmalvern.catholic.edu.au/tuitionfees"
@@ -49843,7 +49940,47 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "The tuition fee page shows only camp levies; the fee schedule itself is not in the page text."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual family fee for a one-child family (charged per family); capital fee per family and per-student levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 3050
+     }
+    ],
+    "other_compulsory": "Capital $1,050 per family; curriculum levy $940 and swimming $155 per student; camps $350 (Years 3-4) and $550 (Years 5-6)",
+    "source": "school_website",
+    "source_url": "https://www.sjmalvern.catholic.edu.au/tuitionfees",
+    "components": [
+     {
+      "name": "Capital",
+      "unit": "per_family",
+      "amount": 1050
+     },
+     {
+      "name": "Curriculum",
+      "unit": "per_student",
+      "amount": 940
+     },
+     {
+      "name": "Swimming",
+      "unit": "per_student",
+      "amount": 155
+     }
+    ],
+    "sibling": "Family fee: 2 children $3,485, 3 or more children $4,025.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     3050,
+     3485,
+     4025,
+     1050,
+     940,
+     155
+    ]
+   }
   },
   "45783": {
    "school_name": "St Mary's School",
@@ -50986,7 +51123,7 @@
   "45831": {
    "school_name": "St Roch's School",
    "website": "http://www.srgleniris.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://20e561d7-72ff-487e-9c9f-293f931b880b.filesusr.com/ugd/f8842f_570e8f5c1add4eb7b83ce2e5c2639919.docx?dn=Concessional-Fee-Program-Procedures-School-website-version-2026%20(3).docx",
@@ -50996,7 +51133,7 @@
     "pages": 12,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The website publishes only the MACS concessional fee procedures and a $500 holding deposit; no fee schedule."
   },
   "45833": {
    "school_name": "St Anne's School",
@@ -52093,7 +52230,7 @@
   "45883": {
    "school_name": "St Mary's School",
    "website": "http://www.smalexandra.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://smalexandra.catholic.edu.au/feed/"
@@ -52102,7 +52239,7 @@
     "pages": 5,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The website has no fee page and publishes no fee figures."
   },
   "45885": {
    "school_name": "Holy Spirit School",
