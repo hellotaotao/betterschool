@@ -177,14 +177,35 @@
   "40006": {
    "school_name": "Larmenier Catholic School",
    "website": "https://www.larmenier.tas.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 2290
+     }
+    ],
+    "other_compulsory": "Capital levy $335 per family; camps $200-$350 in Grades 3-6",
+    "source": "school_website",
+    "source_url": "https://larmeniercs.schoolzineplus.com/_file/media/6855/schedule_of_fees_larmenier_2027.pdf",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 335
+     }
+    ],
+    "sibling": "Tasmanian Catholic family discount: 10% off tuition for each child with 3 children enrolled, 20% with 4, 30% with 5 or more."
+   }
   },
   "40007": {
    "school_name": "Launceston Church Grammar School",
@@ -2242,14 +2263,46 @@
   "40269": {
    "school_name": "Australian Christian College - Launceston",
    "website": "https://www.acc.edu.au/launceston/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 2545,
+      "child_2": 2240,
+      "child_3": 1910,
+      "child_4": 0
+     },
+     {
+      "years": "P-6",
+      "tuition": 3660,
+      "child_2": 3220,
+      "child_3": 2560,
+      "child_4": 0
+     },
+     {
+      "years": "7-10",
+      "tuition": 4000,
+      "child_2": 3520,
+      "child_3": 2800,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "One-off levies and trips in some year groups; amounts not published",
+    "source": "school_website",
+    "source_url": "https://www.acc.edu.au/launceston/on-campus/fees/",
+    "sibling": "Columns are child 1 (eldest enrolled), child 2, child 3, child 4 and later."
+   }
   },
   "40270": {
    "school_name": "Emmanuel Christian School",
@@ -36359,14 +36412,14 @@
   "43701": {
    "school_name": "St Philip's Christian College Dynamic Learning",
    "website": "https://www.spcc.nsw.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "The Dynamic Learning College fee structure page publishes no figures and asks families to contact the college accounts team."
   },
   "43702": {
    "school_name": "Dubbo Christian School",
@@ -38507,14 +38560,60 @@
   "43793": {
    "school_name": "St Philip's Christian College - Cessnock",
    "website": "http://www.spcc.nsw.edu.au/index.php?c=18",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the resource levy (including camp) and technology levy",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 6190,
+      "total": 7210
+     },
+     {
+      "years": "3",
+      "tuition": 6190,
+      "total": 7350
+     },
+     {
+      "years": "4",
+      "tuition": 6190,
+      "total": 7500
+     },
+     {
+      "years": "5-6",
+      "tuition": 6190,
+      "total": 8290
+     },
+     {
+      "years": "7-8",
+      "tuition": 7730,
+      "total": 10210
+     },
+     {
+      "years": "9-10",
+      "tuition": 9430,
+      "total": 12730
+     },
+     {
+      "years": "11-12",
+      "tuition": 9880,
+      "total": 12810
+     }
+    ],
+    "other_compulsory": "Resource levy (including camp) and technology levy per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://d1yqkwoy71afcw.cloudfront.net/assets/Cessnock/7_Fee_Schedule_CESSNOCK_2027.pdf",
+    "sibling": "Tuition discount: 13% for the second child, 40% for the third, 65% for the fourth and later.",
+    "notes": "Tuition discount of 3.5% if paid in full by 31 December 2026. Voluntary building fund contributions are extra."
+   }
   },
   "43794": {
    "school_name": "Lycee Condorcet The International French School Of Sydney",
@@ -41899,14 +41998,80 @@
   "43889": {
    "school_name": "St Philip's Christian College - Port Stephens",
    "website": "http://www.spcc.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the resource levy (including camp) and technology levy",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 6130,
+      "total": 6850
+     },
+     {
+      "years": "1-2",
+      "tuition": 6130,
+      "total": 7010
+     },
+     {
+      "years": "3-4",
+      "tuition": 6130,
+      "total": 7410
+     },
+     {
+      "years": "5",
+      "tuition": 8040,
+      "total": 10430
+     },
+     {
+      "years": "6",
+      "tuition": 8040,
+      "total": 10580
+     },
+     {
+      "years": "7",
+      "tuition": 8870,
+      "total": 11370
+     },
+     {
+      "years": "8",
+      "tuition": 8870,
+      "total": 11570
+     },
+     {
+      "years": "9",
+      "tuition": 9520,
+      "total": 11870
+     },
+     {
+      "years": "10",
+      "tuition": 9520,
+      "total": 12250
+     },
+     {
+      "years": "11",
+      "tuition": 10940,
+      "total": 13630
+     },
+     {
+      "years": "12",
+      "tuition": 10990,
+      "total": 13170
+     }
+    ],
+    "other_compulsory": "Resource levy (including camp) and technology levy per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://d1yqkwoy71afcw.cloudfront.net/assets/2027_Fee_Schedule_Port_Stephens.pdf",
+    "sibling": "Tuition discount: 13% for the second child, 40% for the third, 65% for the fourth and later.",
+    "notes": "Tuition discount of 3.5% if paid in full by 31 December 2026. Voluntary building fund contributions are extra."
+   }
   },
   "43890": {
    "school_name": "Oxley College",
@@ -42942,23 +43107,93 @@
   "43924": {
    "school_name": "Southern Highlands Christian School",
    "website": "http://www.shcs.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student, all inclusive",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 6850
+     },
+     {
+      "years": "3-4",
+      "tuition": 8700
+     },
+     {
+      "years": "5-6",
+      "tuition": 8800
+     },
+     {
+      "years": "7-8",
+      "tuition": 10250
+     },
+     {
+      "years": "9-10",
+      "tuition": 11900
+     },
+     {
+      "years": "11",
+      "tuition": 12930
+     },
+     {
+      "years": "12",
+      "tuition": 12990
+     }
+    ],
+    "other_compulsory": "Capital levy $500 per family",
+    "source": "school_website",
+    "source_url": "https://shcs.nsw.edu.au/images/SHCS-2027-School-Fees-for-website.pdf",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 500
+     }
+    ],
+    "sibling": "Sibling discount: 25% second child, 50% third, 75% fourth, 100% after that.",
+    "notes": "5% discount if paid in full by 31 December 2026. Year 12 fees are paid over three terms."
+   }
   },
   "43925": {
    "school_name": "Amity College Illawarra Campus",
    "website": "https://www.amity.nsw.edu.au/homepage",
-   "status": "campus",
+   "status": "found",
    "checked": "2026-11-12",
    "parent_acara_sml_id": 44001,
    "parent_name": "Amity College, Prestons",
-   "website_source": "parent_school"
+   "website_source": "parent_school",
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (charged over four terms; Year 12 over three)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 3290
+     },
+     {
+      "years": "7-10",
+      "tuition": 4010
+     },
+     {
+      "years": "11-12",
+      "tuition": 4550
+     }
+    ],
+    "other_compulsory": "Technology levy, subject levies, excursions and textbooks are charged on top; amounts not published",
+    "source": "school_website",
+    "source_url": "https://amity.nsw.edu.au/enrolment/school-fees/illawarra",
+    "sibling": "Tuition discount for younger siblings: 50% second, 100% third and later.",
+    "notes": "9% early payment discount on tuition paid by 11 December 2026."
+   }
   },
   "43926": {
    "school_name": "St Euphemia College",
@@ -43184,14 +43419,85 @@
   "43931": {
    "school_name": "St Philip's Christian College - Waratah",
    "website": "http://www.spcc.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the resource levy (including camp) and technology levy",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 9150,
+      "total": 9900
+     },
+     {
+      "years": "1",
+      "tuition": 9150,
+      "total": 10200
+     },
+     {
+      "years": "2",
+      "tuition": 9320,
+      "total": 10440
+     },
+     {
+      "years": "3",
+      "tuition": 9320,
+      "total": 10840
+     },
+     {
+      "years": "4",
+      "tuition": 9320,
+      "total": 11110
+     },
+     {
+      "years": "5",
+      "tuition": 10120,
+      "total": 12740
+     },
+     {
+      "years": "6",
+      "tuition": 10120,
+      "total": 12660
+     },
+     {
+      "years": "7",
+      "tuition": 11780,
+      "total": 14920
+     },
+     {
+      "years": "8",
+      "tuition": 11780,
+      "total": 14750
+     },
+     {
+      "years": "9-10",
+      "tuition": 12230,
+      "total": 15470
+     },
+     {
+      "years": "11",
+      "tuition": 14310,
+      "total": 17520
+     },
+     {
+      "years": "12",
+      "tuition": 14310,
+      "total": 16620
+     }
+    ],
+    "other_compulsory": "Resource levy (including camp) and technology levy per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://d1yqkwoy71afcw.cloudfront.net/assets/Newcastle/Newcastle-Documents/Newcastle-Documents/6_Fee-Schedule_NEWCASTLE-2027.pdf",
+    "sibling": "Tuition discount: 13% for the second child, 40% for the third, 65% for the fourth and later.",
+    "notes": "Tuition discount of 3.5% if paid in full by 31 December 2026. Voluntary building fund contributions are extra. The Waratah campus is the group's Newcastle College."
+   }
   },
   "43932": {
    "school_name": "Sydney Grammar School - St Ives Preparatory School",
@@ -43600,14 +43906,35 @@
   "43943": {
    "school_name": "Arkana College",
    "website": "http://www.arkana.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "tuition per term, first child (second and third $934, fourth and fifth $824)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "per_term": 1098,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Maintenance levy $83 per child per term; textbook and paper levy $290 per year",
+    "source": "school_website",
+    "source_url": "https://www.arkana.nsw.edu.au/wp-content/uploads/2026/11/Conditions-of-Enrolment-and-Fees-2027_updated-11112026.pdf",
+    "components": [
+     {
+      "name": "Textbook and Paper Levy",
+      "unit": "per_student",
+      "amount": 290
+     }
+    ]
+   }
   },
   "43944": {
    "school_name": "The Illawarra Grammar School",
@@ -44626,14 +44953,70 @@
   "43971": {
    "school_name": "St Philip's Christian College - Gosford",
    "website": "http://www.spcc.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the resource levy (including camp) and technology levy",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 6980,
+      "total": 7630
+     },
+     {
+      "years": "3-4",
+      "tuition": 6980,
+      "total": 8000
+     },
+     {
+      "years": "5",
+      "tuition": 8040,
+      "total": 10120
+     },
+     {
+      "years": "6",
+      "tuition": 8040,
+      "total": 10140
+     },
+     {
+      "years": "7-8",
+      "tuition": 9810,
+      "total": 12210
+     },
+     {
+      "years": "9",
+      "tuition": 10130,
+      "total": 12410
+     },
+     {
+      "years": "10",
+      "tuition": 10130,
+      "total": 12360
+     },
+     {
+      "years": "11",
+      "tuition": 10480,
+      "total": 12760
+     },
+     {
+      "years": "12",
+      "tuition": 10480,
+      "total": 12690
+     }
+    ],
+    "other_compulsory": "Resource levy (including camp) and technology levy per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://d1yqkwoy71afcw.cloudfront.net/assets/Gosford/Gosford-Documents/Fee-Schedule_GOSFORD-2027.pdf",
+    "sibling": "Tuition discount: 13% for the second child, 40% for the third, 65% for the fourth and later.",
+    "notes": "Tuition discount of 3.5% if paid in full by 31 December 2026. Voluntary building fund contributions are extra."
+   }
   },
   "43972": {
    "school_name": "Green Point Christian College",
@@ -45368,14 +45751,40 @@
   "43988": {
    "school_name": "The Athena School",
    "website": "http://www.athena.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 2,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only two pages reachable; no fee page."
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "billing_unit": "per_student",
+    "basis": "tuition per term, four terms; materials, excursion and IT support charge extra ($200 Prep, $300 primary, $420 high school per term)",
+    "by_year": [
+     {
+      "years": "Prep (Kindy minus 1)",
+      "per_term": 2500,
+      "terms": 4
+     },
+     {
+      "years": "Primary",
+      "per_term": 2430,
+      "terms": 4
+     },
+     {
+      "years": "High school",
+      "per_term": 2800,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Materials, excursion and IT support charge $200-$420 per term",
+    "source": "school_website",
+    "source_url": "https://www.athena.nsw.edu.au/_files/ugd/8a078b_6e4aea41972743a9b28a92eb45872aa1.pdf",
+    "sibling": "Tuition discount: 20% second child, 40% third, later children free."
+   }
   },
   "43989": {
    "school_name": "Redfield College",
@@ -45713,7 +46122,7 @@
   "44001": {
    "school_name": "Amity College, Prestons",
    "website": "https://www.amity.nsw.edu.au/homepage",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 0,
@@ -45721,7 +46130,30 @@
     "home_error": "TypeError"
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (charged over four terms; Year 12 over three)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 6300
+     },
+     {
+      "years": "7-10",
+      "tuition": 7680
+     },
+     {
+      "years": "11-12",
+      "tuition": 8720
+     }
+    ],
+    "other_compulsory": "Technology levy, subject levies, excursions and textbooks are charged on top; amounts not published",
+    "source": "school_website",
+    "source_url": "https://amity.nsw.edu.au/enrolment/school-fees/prestons",
+    "sibling": "Tuition discount for younger siblings: 20% second, 30% third, 50% fourth, 100% fifth and later.",
+    "notes": "9% early payment discount on tuition paid by 11 December 2026."
+   }
   },
   "44002": {
    "school_name": "Sydney Japanese International School",
@@ -45789,11 +46221,27 @@
   "44006": {
    "school_name": "Amity College Auburn Campus",
    "website": "https://www.amity.nsw.edu.au/homepage",
-   "status": "campus",
+   "status": "found",
    "checked": "2026-11-14",
    "parent_acara_sml_id": 44001,
    "parent_name": "Amity College, Prestons",
-   "website_source": "parent_school"
+   "website_source": "parent_school",
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (charged over four terms; Year 12 over three)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 6300
+     }
+    ],
+    "other_compulsory": "Technology levy, subject levies, excursions and textbooks are charged on top; amounts not published",
+    "source": "school_website",
+    "source_url": "https://amity.nsw.edu.au/enrolment/school-fees/auburn",
+    "sibling": "Tuition discount for younger siblings: 30% second, 50% third, 100% fourth and later.",
+    "notes": "Years 7-12 are taught at the Prestons campus. 9% early payment discount on tuition paid by 11 December 2026."
+   }
   },
   "44007": {
    "school_name": "Wahroonga Adventist School",
@@ -46642,14 +47090,85 @@
   "44029": {
    "school_name": "Australian Christian College - Singleton",
    "website": "https://www.acc.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student; student levy added",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 4700,
+      "child_2": 4135,
+      "child_3": 3525,
+      "child_4": 0
+     },
+     {
+      "years": "3-6",
+      "tuition": 4920,
+      "child_2": 4330,
+      "child_3": 3690,
+      "child_4": 0
+     },
+     {
+      "years": "7-8",
+      "tuition": 5970,
+      "child_2": 5255,
+      "child_3": 4475,
+      "child_4": 0
+     },
+     {
+      "years": "9-10",
+      "tuition": 6750,
+      "child_2": 5940,
+      "child_3": 5065,
+      "child_4": 0
+     },
+     {
+      "years": "11-12",
+      "tuition": 7070,
+      "child_2": 6220,
+      "child_3": 5300,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Student levy $120-$735 per student by year",
+    "source": "school_website",
+    "source_url": "https://www.acc.edu.au/singleton/fees/",
+    "components": [
+     {
+      "name": "Student Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 120
+       },
+       {
+        "years": "3-4",
+        "amount": 475
+       },
+       {
+        "years": "5-8",
+        "amount": 685
+       },
+       {
+        "years": "9-12",
+        "amount": 735
+       }
+      ]
+     }
+    ],
+    "sibling": "Columns are child 1 (eldest enrolled), child 2, child 3, child 4 and later.",
+    "notes": "Prep is charged at $73 per day, minimum two days a week."
+   }
   },
   "45629": {
    "school_name": "Parade College",
@@ -56650,14 +57169,49 @@
   "46062": {
    "school_name": "Don Bosco School",
    "website": "http://www.dbnarre.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1932
+     }
+    ],
+    "other_compulsory": "Capital levy $272 per family; curriculum levy $140, excursion levy $132 and ICT levy $70 per child; swimming, sport, camp and graduation fees by grade",
+    "source": "school_website",
+    "source_url": "https://dbps.schoolzineplus.com/_file/media/695/2026_school_fees.pdf",
+    "components": [
+     {
+      "name": "Capital levy",
+      "unit": "per_family",
+      "amount": 272
+     },
+     {
+      "name": "Curriculum levy",
+      "unit": "per_student",
+      "amount": 140
+     },
+     {
+      "name": "Excursion/Incursion levy",
+      "unit": "per_student",
+      "amount": 132
+     },
+     {
+      "name": "ICT levy",
+      "unit": "per_student",
+      "amount": 70
+     }
+    ]
+   }
   },
   "46063": {
    "school_name": "Our Lady Star of the Sea School",
@@ -62779,7 +63333,7 @@
   "46265": {
    "school_name": "Fitzroy Community School",
    "website": "http://www.fcs.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
@@ -62787,7 +63341,21 @@
     "errors": 3,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "tuition per term (Health Care Card holders $1,500)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "per_term": 3000,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Auxiliary fee $360 and lunch fund $580 per term; suggested building fund contribution $710 per term",
+    "source": "school_website",
+    "source_url": "http://www.fcs.vic.edu.au/docs/compliance/FCS%20FEE%20POLICY.pdf"
+   }
   },
   "46266": {
    "school_name": "Creek Street Christian College",
@@ -92352,14 +92920,53 @@
   "49125": {
    "school_name": "Australian Christian College - Southlands",
    "website": "https://www.acc.edu.au/southlands/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student",
+    "by_year": [
+     {
+      "years": "K (5 days)",
+      "tuition": 1975,
+      "child_2": 1975,
+      "child_3": 1975,
+      "child_4": 1975
+     },
+     {
+      "years": "PP-6",
+      "tuition": 4125,
+      "child_2": 3630,
+      "child_3": 3095,
+      "child_4": 0
+     },
+     {
+      "years": "7-10",
+      "tuition": 5095,
+      "child_2": 4485,
+      "child_3": 3820,
+      "child_4": 0
+     },
+     {
+      "years": "11-12",
+      "tuition": 5775,
+      "child_2": 5080,
+      "child_3": 4330,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.acc.edu.au/southlands/on-campus/fees/",
+    "sibling": "Columns are child 1 (eldest enrolled), child 2, child 3, child 4 and later."
+   }
   },
   "49126": {
    "school_name": "Goldfields Baptist College",
@@ -96435,14 +97042,37 @@
   "49792": {
    "school_name": "Temple Christian College",
    "website": "http://www.templecc.sa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual all-inclusive school fee per student (laptop hire, textbook hire, excursions, compulsory camps included)",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 7432
+     },
+     {
+      "years": "8-10",
+      "tuition": 8512
+     },
+     {
+      "years": "11-12",
+      "tuition": 8704
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://tcc.sa.edu.au/images/PDFs/mile-end/enrolments/2027/TCC_ME_2027_Annual__School_Fees.pdf",
+    "sibling": "Discount across Temple and Sunrise Christian School: 2 students 20%, 3 students 30%, 4 students 40%, 5th and later free.",
+    "notes": "5% settlement discount if paid in full by 12 February 2027. Building fund donation of $300 per family is voluntary."
+   }
   },
   "49793": {
    "school_name": "Concordia College",
@@ -96985,11 +97615,35 @@
   "49806": {
    "school_name": "Temple Christian College - Bethany Campus",
    "website": "http://www.templecc.sa.edu.au",
-   "status": "campus",
+   "status": "found",
    "checked": "2026-11-30",
    "parent_acara_sml_id": 49792,
    "parent_name": "Temple Christian College",
-   "website_source": "parent_school"
+   "website_source": "parent_school",
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual all-inclusive school fee per student (laptop hire, textbook hire, excursions, compulsory camps included)",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 7432
+     },
+     {
+      "years": "8-10",
+      "tuition": 8512
+     },
+     {
+      "years": "11-12",
+      "tuition": 8704
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://tcc.sa.edu.au/images/PDFs/paralowie/enrolment/2027/TCC_PA_2027_Annual__School_Fees.pdf",
+    "sibling": "Discount across Temple and Bethany Christian School: 2 students 20%, 3 students 30%, 4 students 40%, 5th and later 50%.",
+    "notes": "5% settlement discount if paid in full by 12 February 2027. Building fund donation of $300 per family is voluntary."
+   }
   },
   "49807": {
    "school_name": "Saint Spyridon College",
@@ -106583,7 +107237,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "note": "No fee page on the site; the Young Parents College enrolment page publishes no fee figures."
   },
   "52072": {
    "school_name": "Alesco Secondary College - Abermain Campus",
@@ -114278,14 +114932,51 @@
   "53090": {
    "school_name": "Sidrah Gardens School",
    "website": "https://www.sidrahgardens.com.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "tuition per term, first child (second and later children 90%); four terms",
+    "by_year": [
+     {
+      "years": "P-2",
+      "per_term": 1440,
+      "terms": 4
+     },
+     {
+      "years": "3-4",
+      "per_term": 1470,
+      "terms": 4
+     },
+     {
+      "years": "5-6",
+      "per_term": 1582,
+      "terms": 4
+     },
+     {
+      "years": "7-9",
+      "per_term": 1640,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Library, camp and excursion charges per term; building levy $400 per family per year",
+    "source": "school_website",
+    "source_url": "https://www.sidrahgardens.com.au/uploads/1/0/6/8/106806973/school_fee_schedule_2027.pdf",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 400
+     }
+    ],
+    "notes": "Fees include a school-prepared recess and lunch. 6% tuition discount for paying the year in advance."
+   }
   },
   "53091": {
    "school_name": "Urban College",
@@ -116092,11 +116783,27 @@
   "53321": {
    "school_name": "Amity College Leppington Campus",
    "website": "https://www.amity.nsw.edu.au/homepage",
-   "status": "campus",
+   "status": "found",
    "checked": "2026-11-14",
    "parent_acara_sml_id": 44001,
    "parent_name": "Amity College, Prestons",
-   "website_source": "parent_school"
+   "website_source": "parent_school",
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (charged over four terms; Year 12 over three)",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 6300
+     }
+    ],
+    "other_compulsory": "Technology levy, subject levies, excursions and textbooks are charged on top; amounts not published",
+    "source": "school_website",
+    "source_url": "https://amity.nsw.edu.au/enrolment/school-fees/leppington",
+    "sibling": "Tuition discount for younger siblings: 20% second, 30% third, 50% fourth, 100% fifth and later.",
+    "notes": "9% early payment discount on tuition paid by 11 December 2026."
+   }
   },
   "53322": {
    "school_name": "Margaret Jurd College Tuncurry Campus",
@@ -117408,14 +118115,28 @@
   "53469": {
    "school_name": "Mastery Schools Victoria",
    "website": "https://msv.vic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 0
    },
-   "note": "Only the home page could be fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "tuition per term, billed one term in advance",
+    "by_year": [
+     {
+      "years": "4-10",
+      "per_term": 1000,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://msv.vic.edu.au/wp-content/uploads/2026/11/VIC0027-Fee-Schedule.pdf"
+   }
   },
   "53470": {
    "school_name": "OakTree College",
