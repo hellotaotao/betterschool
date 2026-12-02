@@ -962,7 +962,7 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "No fee page on the site; the page first recorded was its RSS feed."
   },
   "40031": {
    "school_name": "Launceston Christian School",
@@ -3536,7 +3536,7 @@
    },
    "website_source": "lookup",
    "website_note": "ACARA lists the old diocesan address, which now redirects to the diocese sign-up page; the school site moved to this subdomain, whose home page title names the school (checked 2026-11-19).",
-   "note": "The school fee page on the current site shows no figures."
+   "note": "No fee page on the site."
   },
   "40381": {
    "school_name": "Highfields Preparatory and Kindergarten School",
@@ -3933,7 +3933,7 @@
     "https://www.spic.nsw.edu.au/vi/news-events/facebook-feed/",
     "https://www.spic.nsw.edu.au/ja/news-events/facebook-feed/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "note": "No fee page on the site; the pages first recorded were its Facebook feed."
   },
   "40613": {
    "school_name": "Wongutha Christian Aboriginal Parent-Directed School",
@@ -4225,7 +4225,7 @@
   "40680": {
    "school_name": "NT Christian College",
    "website": "https://www.ntcc.nt.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.ntcc.nt.edu.au/wp-content/uploads/sites/4/2024/10/FACTS-Tuition-Flyer.pdf"
@@ -4234,7 +4234,7 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The only fee document is a FACTS payment-plan flyer; no fee amounts are published."
   },
   "40684": {
    "school_name": "St Patrick's College",
@@ -4525,7 +4525,7 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "No fee page for the school; the operator Atwea publishes fees for VET courses only."
   },
   "40728": {
    "school_name": "CathWest Innovation College",
@@ -4644,7 +4644,7 @@
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "note": "Pages read in a browser show no fee schedule; the site refuses automated requests."
+   "note": "No fee schedule on the pages read in a browser; the site refuses automated requests."
   },
   "40783": {
    "school_name": "St Patrick's Technical College",
@@ -6732,7 +6732,7 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "No fee page on the site; the page first recorded was its newsletter feed."
   },
   "43132": {
    "school_name": "St Joseph's Primary School",
@@ -32560,7 +32560,7 @@
   "43567": {
    "school_name": "All Hallows Catholic Primary School Gulgong",
    "website": "https://www.allhallowsgulgong.catholic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.allhallowsgulgong.catholic.edu.au/fee-agreement"
@@ -32569,7 +32569,7 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "No fee figures on the fee agreement page."
+   "note": "The fee agreement page links only an instalment request form; no amounts."
   },
   "43568": {
    "school_name": "St Patrick's Catholic Primary School Lithgow",
@@ -33611,7 +33611,7 @@
   "43608": {
    "school_name": "St Patrick's Primary School",
    "website": "http://web.spgww.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://web.spgww.catholic.edu.au/school-fee-repayment-calculator.html"
@@ -33620,7 +33620,7 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The site offers only a repayment calculator where families enter their own fee total; no amounts published."
   },
   "43609": {
    "school_name": "St Patrick's Primary School",
@@ -35806,7 +35806,7 @@
     "home_error": "HTTP 403"
    },
    "fee_pages": [],
-   "note": "Pages read in a browser show no fee schedule; the site refuses automated requests."
+   "note": "No fee schedule on the pages read in a browser; the site refuses automated requests."
   },
   "43685": {
    "school_name": "St Edmund's College",
@@ -37045,7 +37045,7 @@
   "43751": {
    "school_name": "Liberty College",
    "website": "http://www.libertychurch.com.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.libertychurch.com.au/liberty-primary-school/enrolment-and-fees/"
@@ -37054,7 +37054,7 @@
     "pages": 2,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee page says to contact the office for current fee schedules."
   },
   "43752": {
    "school_name": "The Lakes Christian College",
@@ -51166,14 +51166,14 @@
   "45810": {
    "school_name": "Loreto Mandeville Hall",
    "website": "http://www.loretotoorak.vic.edu.au",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "Enrolment pages give enrolment fees only; tuition not in the text fetched."
+   "note": "The enrolment page publishes application, enrolment and commencement fees only; no tuition amounts."
   },
   "45811": {
    "school_name": "St Dominic's School",
@@ -65641,7 +65641,7 @@
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "note": "The listed domain now hosts unrelated content."
+   "note": "The listed domain now hosts unrelated content; no current domain for the school was found."
   },
   "46358": {
    "school_name": "Global Village Learning",
@@ -67617,7 +67617,7 @@
   "47687": {
    "school_name": "Our Lady of Mount Carmel School",
    "website": "http://www.mtcarmelcoorparoo.qld.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.mtcarmelcoorparoo.qld.edu.au/enrolments/school-fees"
@@ -67626,7 +67626,41 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); capital levy and resource and activity levy included in the total",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2524,
+      "total": 4592
+     }
+    ],
+    "other_compulsory": "Capital levy $1,024 per family; resource and activity levy $1,044 per child",
+    "source": "school_website",
+    "source_url": "https://mybcecatholicedu-my.sharepoint.com/:b:/g/personal/larissa_tyas_bne_catholic_edu_au/IQCa-da76-g3Soy-ENGGJbbLAdUKAeAvuZTst2hZFVpOa8Q?e=Je4Vxe",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 1024
+     },
+     {
+      "name": "Resource & Activity Levy",
+      "unit": "per_student",
+      "amount": 1044
+     }
+    ],
+    "sibling": "Total per year by family size: 2 children $7,148, 3 children $9,204, 4 children $10,752.",
+    "read_via": "schedule shared as a OneDrive PDF that only opens in the browser viewer; page read by eye",
+    "ocr_unconfirmed": [
+     2524,
+     4592,
+     1024,
+     1044
+    ]
+   }
   },
   "47688": {
    "school_name": "Our Lady of the Angels' School",
@@ -69010,7 +69044,7 @@
   "47730": {
    "school_name": "St Peter Chanel Primary School",
    "website": "http://www.spcthegap.qld.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.spcthegap.qld.edu.au/enrolment/fees"
@@ -69019,7 +69053,7 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee page gives only the P&F levy ($27.50 per term); its current fee schedule link has no target."
   },
   "47731": {
    "school_name": "St Peter's Catholic Primary School",
@@ -69872,7 +69906,7 @@
   "47754": {
    "school_name": "St Mary's School",
    "website": "http://www.stmarysbeaudesert.qld.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.stmarysbeaudesert.qld.edu.au/enrolments-fees/enrolment-enquiry",
@@ -69885,7 +69919,7 @@
     "pages": 11,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee page links a 2026 schedule PDF that returns HTTP 404; the page itself gives no amounts."
   },
   "47755": {
    "school_name": "St Mary's School",
@@ -72130,7 +72164,7 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "Audit decision: listed under TCE systemic Primary Schools on tsv.catholic.edu.au, but smptsv.catholic.edu.au publishes no School Fees page and remote Palm Island community fee schedule cannot be verified online — excluded from diocese_schedule backfill"
+   "note": "No fee page on the school site (smptsv.catholic.edu.au)."
   },
   "47832": {
    "school_name": "Good Counsel Primary School",
@@ -85310,7 +85344,7 @@
   "48918": {
    "school_name": "St Vincent's School",
    "website": "http://www.stvincents.wa.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stvincents.wa.edu.au/fees/",
@@ -85320,7 +85354,7 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures; the fee image on the page is a photograph."
+   "note": "The fee page publishes no amounts; its fees image is a photograph of a student."
   },
   "48919": {
    "school_name": "St Mary's School",
@@ -89706,12 +89740,12 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Only a waiting-list information sheet was found; no fee schedule."
+   "note": "No fee page on the site; it gives only a $77 application fee and a waiting-list sheet."
   },
   "49049": {
    "school_name": "All Saints' College",
    "website": "http://www.allsaints.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 16,
@@ -89721,7 +89755,97 @@
     "https://www.allsaints.wa.edu.au/enrolments/fee-calculator",
     "https://www.allsaints.wa.edu.au/enrolments/admissions-faq/~board/admissions-faqs/post/if-my-child-is-offered-a-place-what-fees-are-payable-to-confirm-their-enrolment"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; IT charge added",
+    "by_year": [
+     {
+      "years": "K 4 days",
+      "tuition": 13483
+     },
+     {
+      "years": "K 5 days",
+      "tuition": 16854
+     },
+     {
+      "years": "PP",
+      "tuition": 17541
+     },
+     {
+      "years": "1-4",
+      "tuition": 19617
+     },
+     {
+      "years": "5-6",
+      "tuition": 23112
+     },
+     {
+      "years": "7",
+      "tuition": 26716
+     },
+     {
+      "years": "8",
+      "tuition": 27644
+     },
+     {
+      "years": "9-12",
+      "tuition": 30604
+     }
+    ],
+    "other_compulsory": "IT charge $135-$940 per student by year",
+    "source": "school_website",
+    "source_url": "https://resources.finalsite.net/images/v1770181309/allsaintswaeduau/aeau9kwkfykql1vf3i16/ASCFeesBrochure2026V6.pdf",
+    "components": [
+     {
+      "name": "IT Charge",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K",
+        "amount": 135
+       },
+       {
+        "years": "PP-1",
+        "amount": 155
+       },
+       {
+        "years": "2",
+        "amount": 345
+       },
+       {
+        "years": "3",
+        "amount": 380
+       },
+       {
+        "years": "4-5",
+        "amount": 415
+       },
+       {
+        "years": "6",
+        "amount": 465
+       },
+       {
+        "years": "7-8",
+        "amount": 840
+       },
+       {
+        "years": "9",
+        "amount": 940
+       },
+       {
+        "years": "10-11",
+        "amount": 840
+       },
+       {
+        "years": "12",
+        "amount": 940
+       }
+      ]
+     }
+    ],
+    "notes": "2027 fees are offered only through a fee estimator. One-off endowment fee on enrolment: $6,800 for the first child, $3,400 for the second."
+   }
   },
   "49050": {
    "school_name": "Southern Hills Christian College",
@@ -91554,7 +91678,7 @@
   "49102": {
    "school_name": "Golden Hill Steiner School",
    "website": "http://www.goldenhill.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
@@ -91562,7 +91686,79 @@
     "home_error": "HTTP 500"
    },
    "fee_pages": [],
-   "note": "The site did not respond to the crawler; an earlier reading found the 2027 schedule lists amounts without readable class labels."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; total adds the annual levies (building levy $200 per family extra)",
+    "by_year": [
+     {
+      "years": "K4 (2 days a week)",
+      "tuition": 4532,
+      "total": 5012
+     },
+     {
+      "years": "K5 (5 days a fortnight)",
+      "tuition": 3720,
+      "total": 4200
+     },
+     {
+      "years": "K6 (5 days a week)",
+      "tuition": 4992,
+      "total": 5647
+     },
+     {
+      "years": "1",
+      "tuition": 4992,
+      "total": 5874
+     },
+     {
+      "years": "2",
+      "tuition": 4992,
+      "total": 5789
+     },
+     {
+      "years": "3",
+      "tuition": 4992,
+      "total": 5684
+     },
+     {
+      "years": "4-6",
+      "tuition": 4992,
+      "total": 6134
+     },
+     {
+      "years": "7-8",
+      "tuition": 4992,
+      "total": 6447
+     },
+     {
+      "years": "9-10",
+      "tuition": 4992,
+      "total": 6482
+     },
+     {
+      "years": "11",
+      "tuition": 10800,
+      "total": 12290
+     },
+     {
+      "years": "12",
+      "tuition": 10800
+     }
+    ],
+    "other_compulsory": "Annual levies $480-$1,490 per student; building fund levy $200 per family",
+    "source": "school_website",
+    "source_url": "https://goldenhill.schoolzineplus.com/_file/media/8408/2027_fee_schedule.pdf",
+    "components": [
+     {
+      "name": "Building Fund Levy",
+      "unit": "per_family",
+      "amount": 200
+     }
+    ],
+    "sibling": "Tuition relief: 2nd child 15%, 3rd child 25%, 4th and later 35%.",
+    "notes": "Years 11-12 run the IB Career-related Programme from 2027."
+   }
   },
   "49103": {
    "school_name": "Australian Islamic College (Dianella)",
@@ -95455,14 +95651,36 @@
   "49766": {
    "school_name": "Tenison Woods Catholic Primary School",
    "website": "http://www.twcs.catholic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 7,
     "errors": 9
    },
-   "note": "The 2027 fee policy PDF gives its fee amounts only as images and the file could not be downloaded for rendering; the text layer has no annual fee figure."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student (first child)",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3080
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.twcs.catholic.edu.au/__files/f/40441/Fees_policy_2027_1.pdf",
+    "sibling": "Second child $2,926, third child $2,772. Low Income (School Card) fee $1,848 for the first child.",
+    "notes": "Camps and sport carnival fees are charged on top.",
+    "read_via": "fee tables are images inside the PDF, rendered in the browser and read by eye",
+    "ocr_unconfirmed": [
+     3080,
+     2926,
+     2772,
+     1848
+    ]
+   }
   },
   "49768": {
    "school_name": "St Bernadette's School",
@@ -96915,7 +97133,7 @@
   "49810": {
    "school_name": "Seymour College",
    "website": "http://www.seymour.sa.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.seymour.sa.edu.au/early-years-fee-schedule-request/",
@@ -96928,7 +97146,7 @@
     "pages": 15,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fee schedule is shown only after submitting a contact form."
   },
   "49811": {
    "school_name": "Prince Alfred College",
@@ -100994,7 +101212,7 @@
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "note": "The listed website is the operator Communities at Work; its Galilee School page states no fees."
+   "note": "No fee page for the school; the listed website is the operator Communities at Work and its Galilee School page states no fees."
   },
   "49998": {
    "school_name": "Trinity Christian School",
@@ -103217,7 +103435,7 @@
     "https://www.goodschools.com.au/insights/education-updates/what-you-need-to-know-about-academic-tuition",
     "https://www.goodschools.com.au/start-here/financing-your-childs-education/school-fees"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "note": "The listed address is a Good Schools Guide profile, not the school; no current domain for the school was found."
   },
   "50506": {
    "school_name": "Western Grammar School",
@@ -105506,7 +105724,7 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fees pages list VET training courses only."
+   "note": "No fee page for the school; the operator Cire publishes fees for VET training courses only."
   },
   "51486": {
    "school_name": "ECG Secondary College - Pakenham Campus",
@@ -108293,7 +108511,7 @@
     "pages": 4,
     "errors": 0
    },
-   "note": "No fee figures on the pages fetched."
+   "note": "No fee page on the site; the only PDF found describes a student development fund."
   },
   "52437": {
    "school_name": "Allegra School Coffs Harbour",
@@ -108767,7 +108985,7 @@
   "52488": {
    "school_name": "Atlantis Beach Baptist College",
    "website": "https://www.abbc.wa.edu.au/",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
@@ -108775,7 +108993,13 @@
     "home_error": "HTTP 500"
    },
    "fee_pages": [],
-   "note": "The 2026 fee sheet lists Kindergarten $1 025.00, Pre-Primary to Year 6 $1 295.00 and Years 7-12 $1 510.00 without stating whether these are per term or per year."
+   "fees_description": {
+    "fee_year": 2026,
+    "pricing_model": "custom",
+    "summary": "The 2026 fee sheet lists tuition per student of $1,025 (Kindergarten, 5 days a fortnight), $1,295 (Pre-Primary to Year 6) and $1,510 (Years 7-12) without saying whether these are per term or per year.",
+    "source": "school_website",
+    "source_url": "https://atlantisbbc.schoolzineplus.com/_file/media/834/abbc_2026_enrolment_fees.pdf"
+   }
   },
   "52489": {
    "school_name": "Austin Cove Baptist College - California Crescent Campus",
@@ -115740,7 +115964,7 @@
     "pages": 7,
     "errors": 1
    },
-   "note": "Only a teaching scholarship page was found; no school fee schedule."
+   "note": "No fee page for the school; the diocese site has only a teaching scholarship page."
   },
   "53290": {
    "school_name": "EOC Broken Bay - Lake Munmorah",
