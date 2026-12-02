@@ -66817,7 +66817,7 @@
   "47716": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjosephsbardon.qld.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.stjosephsbardon.qld.edu.au/enrolments/school-fees"
@@ -66826,7 +66826,22 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for a one-child family; total is the published per-annum total including resource, stationery, P&F and capital levies",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2010,
+      "total": 4895
+     }
+    ],
+    "other_compulsory": "Prep levy $770; technology levy $295 (Years 1-6); device levy $565 (Years 2-6)",
+    "source": "school_website",
+    "source_url": "https://www.stjosephsbardon.qld.edu.au/ArticleDocuments/306/Bardon%202026%20School%20Fees%20Schedule%20and%20Policy.pdf?Embed=Y",
+    "sibling": "Published family totals: $7,715 for 2 children, $10,135 for 3, $12,155 for 4."
+   }
   },
   "47717": {
    "school_name": "St Joseph's Primary School",
@@ -82917,7 +82932,7 @@
   "48900": {
    "school_name": "Our Lady of Mount Carmel School",
    "website": "http://www.olmchilt.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://olmchilt.wa.edu.au/our-school/fees/",
@@ -82927,7 +82942,63 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; total is the published one-student total including student and family charges; child_2/3 are the published tuition fees after 20% and 40% discounts; fourth and later free",
+    "by_year": [
+     {
+      "years": "P-2",
+      "tuition": 1604,
+      "total": 2825,
+      "child_2": 1283,
+      "child_3": 962
+     },
+     {
+      "years": "3",
+      "tuition": 1604,
+      "total": 2855,
+      "child_2": 1283,
+      "child_3": 962
+     },
+     {
+      "years": "4",
+      "tuition": 1604,
+      "total": 2835,
+      "child_2": 1283,
+      "child_3": 962
+     },
+     {
+      "years": "5",
+      "tuition": 1604,
+      "total": 3157,
+      "child_2": 1283,
+      "child_3": 962
+     },
+     {
+      "years": "6",
+      "tuition": 1604,
+      "total": 3558,
+      "child_2": 1283,
+      "child_3": 962
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://olmchilt.wa.edu.au/wp-content/uploads/2026/02/2026_Fee_Schedule-1.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1604,
+     2825,
+     1283,
+     962,
+     2855,
+     2835,
+     3157,
+     3558
+    ]
+   }
   },
   "48901": {
    "school_name": "St Peter's Primary School",
@@ -83059,7 +83130,7 @@
   "48905": {
    "school_name": "St Mary's Primary School",
    "website": "http://www.stmkalg.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stmkalg.wa.edu.au/enrolments/fees-charges/"
@@ -83068,7 +83139,29 @@
     "pages": 6,
     "errors": 1
    },
-   "note": "Only the fee setting and collection policy was found; no fee schedule."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; child_2/3 are the published tuition fees after 20% and 40% discounts; fourth child free (family and student levies are added)",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1570,
+      "child_2": 1256,
+      "child_3": 942
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Family levies $400 (building, P&F, yearbook); student levies by year level",
+    "source": "school_website",
+    "source_url": "https://stmkalg.wa.edu.au/wp-content/uploads/2026/06/c26dca_d360ee2cdc104debb1754209624c856c.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1570,
+     1256,
+     942
+    ]
+   }
   },
   "48906": {
    "school_name": "Our Lady of Good Counsel School",
@@ -85322,7 +85415,7 @@
   "48977": {
    "school_name": "Assumption Catholic Primary School",
    "website": "http://www.assumption.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.assumption.wa.edu.au/school-fees/",
@@ -85332,7 +85425,63 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total is the published total including building, amenities, P&F and other levies",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 1140,
+      "total": 2096
+     },
+     {
+      "years": "1",
+      "tuition": 1140,
+      "total": 2179
+     },
+     {
+      "years": "2",
+      "tuition": 1140,
+      "total": 2214
+     },
+     {
+      "years": "3",
+      "tuition": 1140,
+      "total": 2318
+     },
+     {
+      "years": "4",
+      "tuition": 1140,
+      "total": 2434
+     },
+     {
+      "years": "5",
+      "tuition": 1140,
+      "total": 2433
+     },
+     {
+      "years": "6",
+      "tuition": 1140,
+      "total": 2920
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.assumption.wa.edu.au/wp-content/uploads/2026/02/2026-Fee-Schedule.pdf",
+    "sibling": "Discounts on tuition, amenities and education packs: 20% for the 2nd child, 40% for the 3rd, 100% for the 4th and later.",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1140,
+     2096,
+     2179,
+     2214,
+     2318,
+     2434,
+     2433,
+     2920
+    ]
+   }
   },
   "48978": {
    "school_name": "Corpus Christi College",
@@ -85906,7 +86055,7 @@
   "48997": {
    "school_name": "Matthew Gibney Catholic Primary School",
    "website": "http://www.gibney.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://gibney.wa.edu.au/information/school-fees/",
@@ -85917,7 +86066,69 @@
     "pages": 9,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total is the published first-child school fees including family and student levies; child_2/3/4 are the published totals after tuition discounts of 20%, 40% and 100%",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 1450,
+      "total": 2152,
+      "child_2": 1494,
+      "child_3": 862,
+      "child_4": 230
+     },
+     {
+      "years": "1-2",
+      "tuition": 1450,
+      "total": 2232,
+      "child_2": 1574,
+      "child_3": 942,
+      "child_4": 310
+     },
+     {
+      "years": "3-5",
+      "tuition": 1450,
+      "total": 2382,
+      "child_2": 1724,
+      "child_3": 1092,
+      "child_4": 460
+     },
+     {
+      "years": "6",
+      "tuition": 1450,
+      "total": 2712,
+      "child_2": 2054,
+      "child_3": 1422,
+      "child_4": 790
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://gibney.wa.edu.au/wp-content/uploads/2026/02/Fees-2026-1.pdf",
+    "read_via": "fee table published only as an image in the PDF, read by eye",
+    "ocr_unconfirmed": [
+     1450,
+     2152,
+     1494,
+     862,
+     230,
+     2232,
+     1574,
+     942,
+     310,
+     2382,
+     1724,
+     1092,
+     460,
+     2712,
+     2054,
+     1422,
+     790
+    ]
+   }
   },
   "48999": {
    "school_name": "Mandurah Catholic College",
