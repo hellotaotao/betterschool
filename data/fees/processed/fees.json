@@ -47313,7 +47313,7 @@
   "45681": {
    "school_name": "St Mary's School",
    "website": "http://www.smcastlemaine.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.smcastlemaine.catholic.edu.au/enrolment-information/school-fees/"
@@ -47322,7 +47322,7 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "School fees page has a heading only and publishes no fee information."
   },
   "45682": {
    "school_name": "Sacred Heart College",
@@ -47614,7 +47614,7 @@
   "45693": {
    "school_name": "FCJ College",
    "website": "http://www.fcjbenalla.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.fcjbenalla.catholic.edu.au/future-families/join-us/fees"
@@ -47623,7 +47623,7 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "Fee page says to contact the finance team; its 2026 composite fee table is empty."
   },
   "45694": {
    "school_name": "St Patrick's School",
@@ -50158,7 +50158,7 @@
   "45799": {
    "school_name": "Mary Immaculate School",
    "website": "http://www.miivanhoe.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.miivanhoe.catholic.edu.au/enrolment-information/school-fees/"
@@ -50167,7 +50167,7 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "Fee page says a full list of fees and levies can be obtained by contacting the school office."
   },
   "45800": {
    "school_name": "St Joseph's School",
@@ -50229,7 +50229,7 @@
   "45802": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjorbost.catholic.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stjorbost.catholic.edu.au/enrolment-information/school-fees-and-uniform/"
@@ -50238,7 +50238,7 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The school fees and uniform page covers uniform only; no fee information is published."
   },
   "45803": {
    "school_name": "St Mary's School",
@@ -50708,7 +50708,7 @@
   "45827": {
    "school_name": "Salesian College Sunbury",
    "website": "http://www.scr.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 16,
@@ -50721,7 +50721,38 @@
     "https://www.salesiansunbury.vic.edu.au/uploads/Documents/Fees/CSEF-application-form-2026.pdf",
     "https://www.salesiansunbury.vic.edu.au/uploads/Documents/Fees/CSEF-Frequently-Asked-Questions-Provided-by-Department-of-Education.pdf"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; ICT levy and building levy added",
+    "by_year": [
+     {
+      "years": "7-12",
+      "tuition": 10460
+     }
+    ],
+    "other_compulsory": "ICT levy $1,000 per student; building levy $1,000 per new student",
+    "source": "school_website",
+    "source_url": "https://view.flipdocs.com/?ID=10026167_324344",
+    "components": [
+     {
+      "name": "ICT Levy",
+      "unit": "per_student",
+      "amount": 1000
+     },
+     {
+      "name": "Building Levy",
+      "unit": "per_student",
+      "amount": 1000
+     }
+    ],
+    "sibling": "Tuition discount: 10% for the second student, 20% for the third or more.",
+    "read_via": "schedule published only as a Flipdocs flipbook, page images read by eye",
+    "ocr_unconfirmed": [
+     10460,
+     1000
+    ]
+   }
   },
   "45828": {
    "school_name": "St Patrick's School",
