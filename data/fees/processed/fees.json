@@ -92056,7 +92056,7 @@
   "49717": {
    "school_name": "St Paul's College",
    "website": "http://www.stpauls.sa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stpauls.sa.edu.au/tours-enrolment/fees"
@@ -92065,7 +92065,53 @@
     "pages": 13,
     "errors": 3
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual all-inclusive tuition fee per student (covers stationery, excursions, camps; voluntary $60 Edmund Rice Foundation donation not counted)",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 4145
+     },
+     {
+      "years": "3",
+      "tuition": 4450
+     },
+     {
+      "years": "4",
+      "tuition": 4925
+     },
+     {
+      "years": "5-6",
+      "tuition": 5430
+     },
+     {
+      "years": "7",
+      "tuition": 5900
+     },
+     {
+      "years": "8",
+      "tuition": 7095
+     },
+     {
+      "years": "9",
+      "tuition": 7680
+     },
+     {
+      "years": "10",
+      "tuition": 8270
+     },
+     {
+      "years": "11-12",
+      "tuition": 8860
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stpauls.sa.edu.au/__files/f/43489/2027_Finance_Information_Package.pdf",
+    "sibling": "Tuition discounts for younger siblings: 10% for the 2nd child, 20% for the 3rd, 40% for the 4th or more."
+   }
   },
   "49718": {
    "school_name": "Star of the Sea School",
@@ -92381,7 +92427,7 @@
   "49727": {
    "school_name": "Our Lady Queen of Peace School",
    "website": "http://www.olqp.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olqp.catholic.edu.au/enrolment/school-fees"
@@ -92390,12 +92436,30 @@
     "pages": 10,
     "errors": 6
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child; child_2/3/4 are the published fees for the second, third and fourth child",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 2250,
+      "child_2": 1687.5,
+      "child_3": 1462.5,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.olqp.catholic.edu.au/__files/d/33011/2026_School_Fees_FINAL_0126.pdf",
+    "notes": "Lower income (School Card) fee $1,230 for the first child."
+   }
   },
   "49728": {
    "school_name": "Our Lady of the River School",
    "website": "http://www.olor.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.olor.catholic.edu.au/enrolment/school-fees"
@@ -92404,7 +92468,21 @@
     "pages": 7,
     "errors": 9
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual full tuition fee for a one-child family; billed per family",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 1600
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.olor.catholic.edu.au/__files/d/12026/04._FEE_STRUCTURE__FINANCIAL_INFO_FOR_FAMILIES_2026.pdf",
+    "sibling": "Family full fees: $2,880 for 2 children, $3,840 for 3 or more. School Card fee $960 for one child."
+   }
   },
   "49730": {
    "school_name": "Immaculate Heart of Mary School",
@@ -93154,7 +93232,7 @@
   "49757": {
    "school_name": "St Joseph's School",
    "website": "http://www.stjomb.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.stjomb.catholic.edu.au/enrolments/fees"
@@ -93163,7 +93241,25 @@
     "pages": 12,
     "errors": 4
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first student; child_2/3/4 are the published fees for the second, third and fourth student",
+    "by_year": [
+     {
+      "years": "R-9",
+      "tuition": 2000,
+      "child_2": 1800,
+      "child_3": 1400,
+      "child_4": 400
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.stjomb.catholic.edu.au/__files/d/116298/2025_School_Fee_Schedule.pdf",
+    "notes": "School Card fee $1,200 for the first student."
+   }
   },
   "49758": {
    "school_name": "St Joseph's Memorial School",
@@ -93355,7 +93451,7 @@
   "49765": {
    "school_name": "Rosary School",
    "website": "http://www.rosary.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.rosary.catholic.edu.au/enrolment/fees"
@@ -93364,7 +93460,32 @@
     "pages": 9,
     "errors": 7
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual full fee for the first child (covers tuition, levies and charges); child_2/3/4 are the published fees for the second, third and fourth child; technology fee added",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3280,
+      "child_2": 2972,
+      "child_3": 2664,
+      "child_4": 2356
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Technology fee $200 per student",
+    "source": "school_website",
+    "source_url": "https://www.rosary.catholic.edu.au/__files/d/3299084/Rosary_School_2027_Fee_Structure_and_Financial_Information.pdf",
+    "components": [
+     {
+      "name": "Technology fee",
+      "unit": "per_student",
+      "amount": 200
+     }
+    ],
+    "notes": "Lower income fee $2,048 for the first child."
+   }
   },
   "49766": {
    "school_name": "Tenison Woods Catholic Primary School",
@@ -95169,7 +95290,7 @@
   "49817": {
    "school_name": "Westminster School",
    "website": "http://www.westminster.sa.edu.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.westminster.sa.edu.au/enrolments/fee-schedule"
@@ -95178,12 +95299,12 @@
     "pages": 15,
     "errors": 1
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "Fee page offers the schedule only by request form; no figures published."
   },
   "49818": {
    "school_name": "Wilderness School",
    "website": "http://www.wilderness.com.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://wilderness.com.au/fees"
@@ -95192,7 +95313,7 @@
     "pages": 16,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "Fee page says to contact the Enrolments Manager; no figures published."
   },
   "49819": {
    "school_name": "Willunga Waldorf School",
@@ -100091,7 +100212,7 @@
    "fee_pages": [
     "https://hyis.qld.edu.au/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "note": "Fee page holds only placeholder text (lorem ipsum); no fee information."
   },
   "50375": {
    "school_name": "St Clare's Catholic School",
@@ -100164,7 +100285,7 @@
   "50385": {
    "school_name": "Mother Teresa Primary School",
    "website": "http://www.motherteresawestmead.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.shwestmead.catholic.edu.au/enrolment/school-fees",
@@ -100174,7 +100295,75 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "The listed website redirects to Sacred Heart Primary Westmead; the fees there are not this school's."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "first child, annual, diocesan published total (tuition, building levy, school charges); child_2/3/4 are the published totals for later children",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 1473,
+      "total": 2976,
+      "child_2": 1623,
+      "child_3": 1254,
+      "child_4": 516
+     },
+     {
+      "years": "1-5",
+      "tuition": 1905,
+      "total": 3408,
+      "child_2": 1944,
+      "child_3": 1470,
+      "child_4": 516
+     },
+     {
+      "years": "6",
+      "tuition": 1905,
+      "total": 3819,
+      "child_2": 2355,
+      "child_3": 1881,
+      "child_4": 927
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.shwestmead.catholic.edu.au/enrolment/school-fees",
+    "components": [
+     {
+      "name": "Diocesan Building Levy",
+      "unit": "per_family",
+      "amount": 987
+     },
+     {
+      "name": "Resource Fee",
+      "unit": "per_student",
+      "amount": 516
+     },
+     {
+      "name": "Overnight Excursion",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "6",
+        "amount": 321
+       }
+      ]
+     },
+     {
+      "name": "Overnight Meal",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "6",
+        "amount": 90
+       }
+      ]
+     }
+    ],
+    "sibling": "Diocesan tuition reduced for 2nd and 3rd child, free from 4th child; building levy charged once per family.",
+    "read_via": "fee table rendered by script, read in a browser"
+   }
   },
   "50387": {
    "school_name": "St Justin's Catholic Primary School",
@@ -101788,7 +101977,7 @@
   "50601": {
    "school_name": "Salamah College",
    "website": "http://www.salamah.nsw.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 7,
@@ -101797,7 +101986,7 @@
    "fee_pages": [
     "https://salamah.nsw.edu.au/about-us/fees/"
    ],
-   "note": "The fees page shows no figures, in the fetched text or in a browser."
+   "note": "Fee page asks families to email or complete an enquiry form; no figures published."
   },
   "50602": {
    "school_name": "Mother Teresa Catholic College",
@@ -102181,7 +102370,7 @@
   "50698": {
    "school_name": "Marist College Bendigo",
    "website": "http://www.marist.vic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.marist.vic.edu.au/our-college/college-fees"
@@ -102190,7 +102379,34 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual total fee per student (all compulsory tuition costs including the technology levy)",
+    "by_year": [
+     {
+      "years": "F-4",
+      "tuition": 3824
+     },
+     {
+      "years": "5-6",
+      "tuition": 4720
+     },
+     {
+      "years": "7-8",
+      "tuition": 7340
+     },
+     {
+      "years": "9-12",
+      "tuition": 7606
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://drive.usercontent.google.com/download?id=1JGkhLYHfnxhvGeZ4g5nYLddDSX4JyPJH&export=download",
+    "sibling": "Sibling discount: none for the 1st and 2nd child, 20% for the 3rd, 90% for the 4th and later.",
+    "notes": "Schedule embedded on the fee page from Google Drive."
+   }
   },
   "50699": {
    "school_name": "St Brendan's Catholic Primary School",
