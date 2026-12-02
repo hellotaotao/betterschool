@@ -58655,14 +58655,86 @@
   "46167": {
    "school_name": "The Hamilton and Alexandra College",
    "website": "http://www.hamiltoncollege.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 10,
     "errors": 0
    },
-   "note": "The 2027 fee advice lists curriculum and other fees, but the tuition fee is not in the text."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per domestic day student (Year 12 billed over 3 terms); curriculum/technology/library fee added",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 7136
+     },
+     {
+      "years": "1",
+      "tuition": 9620
+     },
+     {
+      "years": "2",
+      "tuition": 13516
+     },
+     {
+      "years": "3-4",
+      "tuition": 16224
+     },
+     {
+      "years": "5-6",
+      "tuition": 18648
+     },
+     {
+      "years": "7",
+      "tuition": 23832
+     },
+     {
+      "years": "8",
+      "tuition": 25500
+     },
+     {
+      "years": "9-11",
+      "tuition": 27308
+     },
+     {
+      "years": "12",
+      "tuition": 27309,
+      "terms": 3
+     }
+    ],
+    "other_compulsory": "Curriculum/technology/library fee $988 (Prep-5), $1,480 (Year 6), $1,844 (Years 7-11), $1,845 (Year 12); refundable bond $350 per family",
+    "source": "school_website",
+    "source_url": "https://static1.squarespace.com/static/695de415fe8ee2206c46b032/t/6aec071d4185db0fe7a39d1d/1793853214034/2027+Fees+Advice+and+Policy.pdf",
+    "components": [
+     {
+      "name": "Curriculum/Technology/Library fee",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-5",
+        "amount": 988
+       },
+       {
+        "years": "6",
+        "amount": 1480
+       },
+       {
+        "years": "7-11",
+        "amount": 1844
+       },
+       {
+        "years": "12",
+        "amount": 1845
+       }
+      ]
+     }
+    ],
+    "sibling": "Tuition concessions: 10% for the 2nd eldest, 40% for the 3rd, 60% for the 4th, 90% for the 5th and later.",
+    "notes": "Boarding $15,032 (Year 7) to $25,089 (Year 12) a year."
+   }
   },
   "46168": {
    "school_name": "The Hamilton and Alexandra College - Junior Campus",
@@ -60239,7 +60311,7 @@
   "46210": {
    "school_name": "Henderson College",
    "website": "https://henderson.vic.edu.au/",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://henderson.vic.edu.au/enrolment/fees",
@@ -60249,7 +60321,13 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "Only kindergarten fee information was found; no school fee schedule."
+   "fees_description": {
+    "fee_year": 2026,
+    "pricing_model": "estimator_only",
+    "summary": "School fees are given only through an embedded fee calculator (based on 2026 fees); the page itself publishes early learning centre fees only.",
+    "source": "school_website",
+    "source_url": "https://henderson.vic.edu.au/enrolment/fees"
+   }
   },
   "46211": {
    "school_name": "Nunawading Christian College - Primary",
@@ -61287,7 +61365,7 @@
   "46241": {
    "school_name": "Wimmera Lutheran College - Nhill Lutheran School",
    "website": "http://www.nhillls.vic.edu.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.nhillls.vic.edu.au/fees/",
@@ -61297,7 +61375,7 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "The enrolments and fees page shows no figures."
+   "note": "The fees pages describe tax-deductible building ($100) and library ($50) fund contributions but publish no tuition fee."
   },
   "46242": {
    "school_name": "Holy Trinity Lutheran College",
@@ -64100,14 +64178,14 @@
   "46331": {
    "school_name": "Erasmus Primary School",
    "website": "http://erasmus.vic.edu.au",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 7,
     "errors": 0
    },
-   "note": "The 2027 fee notice lists additional charges, but the tuition fee is not in the text."
+   "note": "The website has no fee page; enrolment pages publish no fee figures."
   },
   "46332": {
    "school_name": "Kardinia International College",
@@ -106029,19 +106107,25 @@
   "52297": {
    "school_name": "Phillip Island Village School",
    "website": "https://www.pivillageschool.org.au/",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
     "pages": 7,
     "errors": 0
    },
-   "note": "Only the fee policy was found; the fee schedule it refers to was not reached."
+   "fees_description": {
+    "fee_year": 2026,
+    "pricing_model": "per_term_unspecified",
+    "summary": "Fees in 2026 are $1,088.75 per child per term (two school cycles), including lunch, snacks, most excursions, camps and learning materials; the number of terms is not stated.",
+    "source": "school_website",
+    "source_url": "https://www.pivillageschool.org.au/enrolment"
+   }
   },
   "52298": {
    "school_name": "Newmark Primary",
    "website": "https://www.newmark.vic.edu.au/",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.newmark.vic.edu.au/fees"
@@ -106050,7 +106134,7 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "The fee page links a fee summary that was not in the pages fetched."
+   "note": "The fees page lists sibling discounts, clothing and camp costs; its tuition table is an embedded widget that renders empty."
   },
   "52300": {
    "school_name": "St Michael's Collegiate School - Sports Campus",
