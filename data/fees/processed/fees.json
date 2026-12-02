@@ -49111,7 +49111,7 @@
   "45756": {
    "school_name": "St Thomas' School",
    "website": "http://www.stterang.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stterang.catholic.edu.au/fees-and-charges",
@@ -49124,7 +49124,37 @@
     "pages": 16,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "annual family fee for a one-child family (charged per family); capital fee per family and student fees per child are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1120
+     }
+    ],
+    "other_compulsory": "Capital fee $255 per family; student fee $300 and excursion fee $100 per student; camps $200 (Years 3/4) and $325 (Years 5/6)",
+    "source": "school_website",
+    "source_url": "https://stterang.schoolzineplus.com/_file/media/589/school_fees_2025.pdf",
+    "components": [
+     {
+      "name": "Capital fee",
+      "unit": "per_family",
+      "amount": 255
+     },
+     {
+      "name": "Student fee",
+      "unit": "per_student",
+      "amount": 300
+     },
+     {
+      "name": "Excursion fee",
+      "unit": "per_student",
+      "amount": 100
+     }
+    ]
+   }
   },
   "45757": {
    "school_name": "St Joseph's School",
@@ -49587,7 +49617,7 @@
   "45777": {
    "school_name": "St James School",
    "website": "http://www.stjamesnng.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.stjamesnng.catholic.edu.au/fee-information",
@@ -49598,7 +49628,38 @@
     "pages": 15,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2025."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_family",
+    "basis": "annual family fee for a one-child family (charged per family); total is the published per-family total including capital and maintenance fees; per-student levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1610,
+      "total": 2100
+     }
+    ],
+    "other_compulsory": "Curriculum levy $440 per student; swimming and camp levies in some year levels",
+    "source": "school_website",
+    "source_url": "https://stjamesnng.schoolzineplus.com/_file/media/1106/fee_information_2025.pdf",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 290
+     },
+     {
+      "name": "Maintenance Fee",
+      "unit": "per_family",
+      "amount": 200
+     },
+     {
+      "name": "Curriculum levy",
+      "unit": "per_student",
+      "amount": 440
+     }
+    ]
+   }
   },
   "45778": {
    "school_name": "St Mary's School",
@@ -55093,7 +55154,7 @@
   "46039": {
    "school_name": "St Anthony's School",
    "website": "http://www.sameltonsth.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.sameltonsth.catholic.edu.au/school-fees-and-levies-for-2024/"
@@ -55102,7 +55163,37 @@
     "pages": 5,
     "errors": 1
    },
-   "note": "The only fee schedule published is for 2024."
+   "fees": {
+    "fee_year": 2024,
+    "billing_unit": "per_family",
+    "basis": "annual school fee for a one-child family (charged per family); per-child levies are added",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 1240
+     }
+    ],
+    "other_compulsory": "Curriculum/stationery levy $315, excursion/incursion levy $85 and swimming levy $45 per child",
+    "source": "school_website",
+    "source_url": "https://www.sameltonsth.catholic.edu.au/school-fees-and-levies-for-2024/",
+    "components": [
+     {
+      "name": "Curriculum/Stationery Levy",
+      "unit": "per_student",
+      "amount": 315
+     },
+     {
+      "name": "Excursion/Incursion Levy",
+      "unit": "per_student",
+      "amount": 85
+     },
+     {
+      "name": "Swimming Levy",
+      "unit": "per_student",
+      "amount": 45
+     }
+    ]
+   }
   },
   "46040": {
    "school_name": "St Thomas the Apostle School",
