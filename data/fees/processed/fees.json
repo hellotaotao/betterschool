@@ -58560,7 +58560,7 @@
   "46164": {
    "school_name": "Firbank Grammar School",
    "website": "http://www.firbank.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 0,
@@ -58568,7 +58568,116 @@
     "home_error": "HTTP 403"
    },
    "fee_pages": [],
-   "note": "The 2027 fee schedule is published only as a Flipsnack flipbook, and the site blocks the crawler."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per local student; total is the published total annual fee including the government payroll tax recovery surcharge",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 24300,
+      "total": 25678
+     },
+     {
+      "years": "1",
+      "tuition": 27995,
+      "total": 29373
+     },
+     {
+      "years": "2",
+      "tuition": 28950,
+      "total": 30328
+     },
+     {
+      "years": "3-4",
+      "tuition": 32800,
+      "total": 34178
+     },
+     {
+      "years": "5",
+      "tuition": 36300,
+      "total": 37678
+     },
+     {
+      "years": "6",
+      "tuition": 38800,
+      "total": 40178
+     },
+     {
+      "years": "7",
+      "tuition": 40550,
+      "total": 42102
+     },
+     {
+      "years": "8",
+      "tuition": 42850,
+      "total": 44402
+     },
+     {
+      "years": "9",
+      "tuition": 44750,
+      "total": 46302
+     },
+     {
+      "years": "10-11",
+      "tuition": 44250,
+      "total": 45802
+     },
+     {
+      "years": "12",
+      "tuition": 44500,
+      "total": 46052
+     }
+    ],
+    "other_compulsory": "Payroll tax recovery surcharge $1,378 (Prep-Year 6) and $1,552 (Years 7-12); Year 12 events charge $1,220",
+    "source": "school_website",
+    "source_url": "https://www.flipsnack.com/7E5B96ED75E/schedule-of-fees-2027-local",
+    "components": [
+     {
+      "name": "Gov't Payroll Tax Recovery Surcharge",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-6",
+        "amount": 1378
+       },
+       {
+        "years": "7-12",
+        "amount": 1552
+       }
+      ]
+     }
+    ],
+    "notes": "Tuition includes compulsory excursions. Boarding $38,730 a year.",
+    "read_via": "schedule published only as a Flipsnack flipbook, page read by eye in the browser",
+    "ocr_unconfirmed": [
+     24300,
+     25678,
+     27995,
+     29373,
+     28950,
+     30328,
+     32800,
+     34178,
+     36300,
+     37678,
+     38800,
+     40178,
+     40550,
+     42102,
+     42850,
+     44402,
+     44750,
+     46302,
+     44250,
+     45802,
+     44500,
+     46052,
+     1378,
+     1552,
+     1220
+    ]
+   }
   },
   "46165": {
    "school_name": "Firbank Grammar School - Sandringham Campus",
@@ -63413,7 +63522,7 @@
   "46305": {
    "school_name": "Japanese School of Melbourne",
    "website": "http://www.jsm.vic.edu.au",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -63422,7 +63531,68 @@
    "fee_pages": [
     "https://jsm.vic.edu.au/guide/regular_fee/"
    ],
-   "note": "Fees are published per term in Japanese for primary year groups; secondary rows were not reached."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual general tuition (tuition A, paid per term over 4 terms); total is the published annual tuition total including the materials fee (tuition B). Japanese grades mapped: elementary grade N to Year N, junior high grades 1-3 to Years 7-9",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 7824,
+      "total": 8004
+     },
+     {
+      "years": "1",
+      "tuition": 7824,
+      "total": 8268
+     },
+     {
+      "years": "2",
+      "tuition": 7824,
+      "total": 8280
+     },
+     {
+      "years": "3",
+      "tuition": 7824,
+      "total": 8340
+     },
+     {
+      "years": "4",
+      "tuition": 7824,
+      "total": 8352
+     },
+     {
+      "years": "5",
+      "tuition": 7824,
+      "total": 8412
+     },
+     {
+      "years": "6",
+      "tuition": 7824,
+      "total": 8388
+     },
+     {
+      "years": "7",
+      "tuition": 8928,
+      "total": 9456
+     },
+     {
+      "years": "8",
+      "tuition": 8928,
+      "total": 9504
+     },
+     {
+      "years": "9",
+      "tuition": 8928,
+      "total": 9420
+     }
+    ],
+    "other_compulsory": "Entrance fee $800; refundable school bond $500 per child",
+    "source": "school_website",
+    "source_url": "https://jsm.vic.edu.au/guide/regular_fee/",
+    "sibling": "Tuition A is halved for the third and later concurrently enrolled sibling.",
+    "notes": "Regular tuition applies to non-student visa holders (subclass 403, 457, 482, 485 etc.). The page publishes the fiscal year Reiwa 8 (2026) fees in Japanese."
+   }
   },
   "46306": {
    "school_name": "King's College",
@@ -63753,7 +63923,7 @@
   "46315": {
    "school_name": "Lighthouse Christian College",
    "website": "http://www.lighthouse.vic.edu.au",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 7,
@@ -63762,7 +63932,7 @@
    "fee_pages": [
     "https://www.lighthouse.vic.edu.au/enrolment/fees-scholarships/"
    ],
-   "note": "The 2027 fee brochure opens only in a OneDrive viewer; no text copy could be saved."
+   "note": "The 2027 fee schedule is linked only through a SharePoint file that requires a Microsoft account sign-in; no public copy."
   },
   "46316": {
    "school_name": "Alphington Grammar School",
@@ -63810,7 +63980,7 @@
   "46317": {
    "school_name": "Mooroolbark Grammar",
    "website": "https://mooroolbarkgrammar.com.au/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 5,
@@ -63820,7 +63990,7 @@
     "http://melbourneappliedscholasticsschool.com.au/fees/",
     "https://melbourneappliedscholasticsschool.com.au/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "note": "The fees page lists sibling discounts and payment methods but publishes no fee amounts."
   },
   "46318": {
    "school_name": "Castlemaine Steiner School & Kindergarten",
