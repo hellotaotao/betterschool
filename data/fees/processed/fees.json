@@ -82989,7 +82989,7 @@
   "48895": {
    "school_name": "Sacred Heart Catholic School",
    "website": "http://www.shcsgoom.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.shcsgoom.wa.edu.au/school-feesc76c9f2f",
@@ -82999,7 +82999,47 @@
     "pages": 6,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-02).",
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total is the published school fees per student including amenities, IT, excursion, resources and camp charges",
+    "by_year": [
+     {
+      "years": "PP",
+      "tuition": 857,
+      "total": 1191
+     },
+     {
+      "years": "1-2",
+      "tuition": 857,
+      "total": 1237
+     },
+     {
+      "years": "3-4",
+      "tuition": 857,
+      "total": 1235
+     },
+     {
+      "years": "5-6",
+      "tuition": 857,
+      "total": 1385
+     }
+    ],
+    "other_compulsory": "Building levy $165 per family",
+    "source": "school_website",
+    "source_url": "https://www.shcsgoom.wa.edu.au/school-feesc76c9f2f",
+    "sibling": "Discounts: 20% for the 2nd child, 40% for the 3rd, 100% for the 4th.",
+    "read_via": "fee table published only as an image on the page, read by eye",
+    "ocr_unconfirmed": [
+     857,
+     1191,
+     1237,
+     1235,
+     1385,
+     165
+    ]
+   }
   },
   "48896": {
    "school_name": "Mary's Mount Primary School",
@@ -84757,7 +84797,7 @@
   "48949": {
    "school_name": "Sacred Heart Primary School",
    "website": "http://www.shthorn.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://shthorn.wa.edu.au/school-fees/",
@@ -84768,7 +84808,88 @@
     "pages": 11,
     "errors": 0
    },
-   "note": "Fee pages reached show only the early-learning centre schedule."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition for the first child; total is the published total fees for one child including all charges; child_2/3/4 are the published tuition fees for later children",
+    "by_year": [
+     {
+      "years": "PP",
+      "tuition": 1447,
+      "total": 2417,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "1",
+      "tuition": 1447,
+      "total": 2391,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "2",
+      "tuition": 1447,
+      "total": 2411,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "3",
+      "tuition": 1447,
+      "total": 2298,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "4",
+      "tuition": 1447,
+      "total": 2497,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "5",
+      "tuition": 1447,
+      "total": 2472,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     },
+     {
+      "years": "6",
+      "tuition": 1447,
+      "total": 2492,
+      "child_2": 1157.6,
+      "child_3": 868.2,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Building levy $300 and P&F levy $100 per family; technology, amenities and per-year charges added",
+    "source": "school_website",
+    "source_url": "https://shthorn.wa.edu.au/school-fees/",
+    "read_via": "fee table published only as an image on the page, read by eye",
+    "ocr_unconfirmed": [
+     1447,
+     2417,
+     1157.6,
+     868.2,
+     2391,
+     2411,
+     2298,
+     2497,
+     2472,
+     2492,
+     300,
+     100
+    ]
+   }
   },
   "48950": {
    "school_name": "St Kieran Catholic Primary School",
@@ -87427,7 +87548,7 @@
   "49028": {
    "school_name": "Scotch College",
    "website": "http://www.scotch.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 7,
@@ -87436,7 +87557,78 @@
    "fee_pages": [
     "https://www.scotch.wa.edu.au/admissions/fees/"
    ],
-   "note": "Fee pages were reached but show no figures."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual fee per local student (covers sport, education, excursions and compulsory camps; annual device levy added)",
+    "by_year": [
+     {
+      "years": "PP",
+      "tuition": 20624
+     },
+     {
+      "years": "1-2",
+      "tuition": 26000
+     },
+     {
+      "years": "3-4",
+      "tuition": 29140
+     },
+     {
+      "years": "5",
+      "tuition": 31316
+     },
+     {
+      "years": "6",
+      "tuition": 33172
+     },
+     {
+      "years": "7-12",
+      "tuition": 37920
+     }
+    ],
+    "other_compulsory": "Annual device levy $240 (Pre-Primary), $490 (Years 1-2), $560 (Years 3-4), $890 (Years 5-12)",
+    "source": "school_website",
+    "source_url": "https://e.issuu.com/embed.html?pubId=03003fa785299fb5911b6607f8ef6723",
+    "components": [
+     {
+      "name": "Annual device levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "PP",
+        "amount": 240
+       },
+       {
+        "years": "1-2",
+        "amount": 490
+       },
+       {
+        "years": "3-4",
+        "amount": 560
+       },
+       {
+        "years": "5-12",
+        "amount": 890
+       }
+      ]
+     }
+    ],
+    "notes": "Boarding fee $33,612 a year.",
+    "read_via": "schedule published only as an Issuu flipbook, read by eye in a browser",
+    "ocr_unconfirmed": [
+     20624,
+     26000,
+     29140,
+     31316,
+     33172,
+     37920,
+     240,
+     490,
+     560,
+     890
+    ]
+   }
   },
   "49029": {
    "school_name": "The Montessori School",
@@ -87531,7 +87723,7 @@
   "49031": {
    "school_name": "TSH (Teach, Speak, Hear)",
    "website": "http://www.tsh.org.au",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.tsh.org.au/fee-relief/"
@@ -87540,7 +87732,7 @@
     "pages": 2,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The only fee page is about donor-funded fee relief for early intervention programs; no school fee schedule is published."
   },
   "49032": {
    "school_name": "Lance Holt School",
