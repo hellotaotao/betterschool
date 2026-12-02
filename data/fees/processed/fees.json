@@ -40142,7 +40142,7 @@
   "43845": {
    "school_name": "Avondale School",
    "website": "https://www.avondaleschool.nsw.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 8,
@@ -40153,7 +40153,60 @@
     "https://www.avondaleschool.nsw.edu.au/enrolment/fees/school-fees",
     "https://www.avondaleschool.nsw.edu.au/enrolment/fees/elc-fees"
    ],
-   "note": "Fee figures are in the text, but the table could not be matched to year levels, a stated period, or a single per-student amount."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition inclusion per student; total is the published total fee payable including resource and technology fees; building levy per family added",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 5580,
+      "total": 6280
+     },
+     {
+      "years": "3-4",
+      "tuition": 6020,
+      "total": 6720
+     },
+     {
+      "years": "5-6",
+      "tuition": 5690,
+      "total": 7050
+     },
+     {
+      "years": "7-8",
+      "tuition": 6990,
+      "total": 8350
+     },
+     {
+      "years": "9",
+      "tuition": 7980,
+      "total": 9740
+     },
+     {
+      "years": "10",
+      "tuition": 8090,
+      "total": 9970
+     },
+     {
+      "years": "11-12",
+      "tuition": 8200,
+      "total": 10080
+     }
+    ],
+    "other_compulsory": "Building levy $250 per family; resource fee $520-$1,280 and technology fee $180-$600 per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://digistorm-websites.s3.amazonaws.com/as-au-nsw-152-website/documents/Fee-Schedule-2027.pdf?v=1789357409",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 250
+     }
+    ],
+    "sibling": "Discounts: 30% for the 2nd child, 60% for the 3rd, 80% for the 4th and later.",
+    "notes": "Fees include compulsory excursions and camps, textbook hire and devices."
+   }
   },
   "43846": {
    "school_name": "Pymble Ladies' College",
@@ -43705,7 +43758,7 @@
   "43951": {
    "school_name": "Heritage College Lake Macquarie",
    "website": "https://lakemac.heritage.edu.au/",
-   "status": "not_extracted",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 6,
@@ -43714,7 +43767,143 @@
    "fee_pages": [
     "https://lakemac.heritage.edu.au/fees"
    ],
-   "note": "Fee figures are in the text, but the table could not be matched to year levels, a stated period, or a single per-student amount."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student; resource and activity levies added",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 4500
+     },
+     {
+      "years": "3-6",
+      "tuition": 4880
+     },
+     {
+      "years": "7-10",
+      "tuition": 6500
+     },
+     {
+      "years": "11-12",
+      "tuition": 7350
+     }
+    ],
+    "other_compulsory": "Resource levy $165-$425 and activity levy $170-$780 per student by year",
+    "source": "school_website",
+    "source_url": "https://lakemac.heritage.edu.au/fees",
+    "components": [
+     {
+      "name": "Resource Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K",
+        "amount": 200
+       },
+       {
+        "years": "1",
+        "amount": 255
+       },
+       {
+        "years": "2",
+        "amount": 305
+       },
+       {
+        "years": "3-4",
+        "amount": 365
+       },
+       {
+        "years": "5-6",
+        "amount": 375
+       },
+       {
+        "years": "7-10",
+        "amount": 425
+       },
+       {
+        "years": "11-12",
+        "amount": 165
+       }
+      ]
+     },
+     {
+      "name": "Activity Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K",
+        "amount": 170
+       },
+       {
+        "years": "1-2",
+        "amount": 210
+       },
+       {
+        "years": "3",
+        "amount": 215
+       },
+       {
+        "years": "4",
+        "amount": 225
+       },
+       {
+        "years": "5",
+        "amount": 510
+       },
+       {
+        "years": "6",
+        "amount": 655
+       },
+       {
+        "years": "7-8",
+        "amount": 680
+       },
+       {
+        "years": "9",
+        "amount": 750
+       },
+       {
+        "years": "10",
+        "amount": 780
+       },
+       {
+        "years": "11",
+        "amount": 215
+       },
+       {
+        "years": "12",
+        "amount": 240
+       }
+      ]
+     }
+    ],
+    "sibling": "Tuition reductions: 25% for the 2nd child, 40% for the 3rd, 65% for the 4th, no tuition for further children.",
+    "read_via": "schedule published only as an image on the fee page, read by eye",
+    "ocr_unconfirmed": [
+     4500,
+     4880,
+     6500,
+     7350,
+     200,
+     255,
+     305,
+     365,
+     375,
+     425,
+     165,
+     170,
+     210,
+     215,
+     225,
+     510,
+     655,
+     680,
+     750,
+     780,
+     240
+    ]
+   }
   },
   "43952": {
    "school_name": "Al-Faisal College",
@@ -61459,7 +61648,7 @@
   "46240": {
    "school_name": "Cheshire School",
    "website": "https://www.bestchance.org.au/cheshire-school/",
-   "status": "not_found",
+   "status": "not_published",
    "checked": "2026-12-01",
    "fee_pages": [
     "https://www.bestchance.org.au/cheshire-school-fee-concession-application/",
@@ -61469,7 +61658,7 @@
     "pages": 3,
     "errors": 0
    },
-   "note": "Fee pages were reached but show no figures."
+   "note": "The operator Bestchance publishes only a fee concession application for Cheshire School; no fee schedule."
   },
   "46241": {
    "school_name": "Wimmera Lutheran College - Nhill Lutheran School",
@@ -63276,7 +63465,7 @@
   "46297": {
    "school_name": "Australian International Academy of Education",
    "website": "http://www.aia.vic.edu.au/",
-   "status": "not_extracted",
+   "status": "not_published",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 8,
@@ -63285,7 +63474,7 @@
    "fee_pages": [
     "https://www.aia.vic.edu.au/parents/online-tuition-fee-payments"
    ],
-   "note": "Tuition payment page text holds no figures."
+   "note": "The website has only an online tuition payment page; no fee schedule is published."
   },
   "46298": {
    "school_name": "Australian International Academy of Education - Senior Campus",
