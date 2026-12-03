@@ -294,6 +294,122 @@ Korowal 只公布按季度（Quarterly）分期的金额，记为 `per_term` × 
 
 四个州共 475 条私校记录全部抓取（`fees-common.mjs` 新增 `sa-all`、`tas-all`、`act-all`、`nt-all` 范围），抓到有数字页面的 282 所逐校读数，读不出的再用浏览器补：
 
+| 州 | 私校记录 | 有答案 | 其中拿到学费 | 文字说明 | 沿用主校的分校区 |
+|---|---|---|---|---|---|
+| SA | 257 | 195（75.9%） | 154 | 5 | 36 |
+| TAS | 96 | 65（67.7%） | 54 | 0 | 11 |
+| ACT | 55 | 47（85.5%） | 41 | 0 | 6 |
+| NT | 67 | 34（50.7%） | 23 | 1 | 10 |
+
+“有答案”的口径同第 7 节：拿到学费、文字说明收费规则、声明免学费，加上主校有答案的分校区。
+
+- **四个州都没有教区统一学费表**：南澳天主教（CESA）、塔州天主教（CET）、堪培拉天主教（CECG/CACGEL）和北领地天主教都由各校自定或只给指引，所以逐校读。塔州天主教学校格式统一：学费按学生收，另有按家庭的 capital levy（2026 年多为 $320），第 3、4、5 个孩子起按 10%、20%、30% 减免；Kindergarten 在塔州是 Prep 前一年，不进年费行。
+- **堪培拉天主教小学**按“家庭年费”收：表里按这所学校有几个孩子、系统内中学有几个孩子查一个家庭总额。记录取“一个孩子、没有中学生”那一格（`billing_unit: per_family`），2 到 5 个孩子的家庭总额写进 `sibling`。不少学校的表只有图片，看图读数并记 `read_via`。
+- **北领地天主教**各校表格同一模板（Full School Fee per student，含学费和各类 levy）；北领地基督教学校（NT Christian Schools）同一套兄弟姐妹折扣（第 2 个孩子 35%、第 3 个 75%、第 4 个起 90%），每孩金额照抄进 `child_2..4`。
+- **借助浏览器拿到的**：PDF 链接由脚本生成或藏在翻页书、Google Drive、文档网关里（Sacred Heart College Marcellin、Friends' School、Holy Spirit Darwin 等），以及拒绝爬虫但浏览器能打开的网站（Trinity College 六个校区、Thomas More、Antonio、Cedar College、Milkwood）。Christian Community Ministries 旗下学校的学费在 `fees.ccmschools.app/<学校>/` 一个统一网页上（Brindabella、Blakes Crossing）。
+- **未公开**：Prince Alfred College、Immanuel College 要填表或下载招生手册才给收费表；OneSchool Global 全国校区都不在网上公布学费（新州、维州、西澳、南澳、塔州共 16 条记为 `not_published`）。Bethany Christian School 要过人机验证，按规定不绕过。
+
+### 旧年份学费表和其他州补抓（2026-12-01）
+
+按新规则（见第 4 节年份规则），把之前因“只有 2024 或 2025 年表”记成 `not_found` 的学校重新读入：全国 38 所，另加四个州新发现的若干所。2023 年或更早的仍记 `not_found`。
+
+其他州被拦截或打不开的 70 所用浏览器和网络搜索重试，拿到 Northern Beaches Christian School、Reddam House、OLSH Bentleigh、OLMC Heidelberg、St Alipius、Tarrington Lutheran 等。剩下的多半是网址已失效（西澳 15 所、维州 5 所、新州 6 所），需要查到新网址后用 `website_source: "lookup"` 重抓。
+
+新州和维州早先记成“没找到”或“读不出”的 497 所，用现在的爬虫（能读站点地图和 Word 文档）重抓：有数字的 157 所逐校读，补进 47 所；其余多是只有 MACS 或 DOBCEL 的优惠学费政策、学前班收费或页面没有数字，恢复原来的状态和说明。悉尼天主教系统（SCS）用 `fetch-fees-scs.mjs` 整体重跑，141 所全部更新为 2027 年学费，2026 年的数字自动移入 `fees_history`。
+
+### 未读学费页逐所补读（2026-12-03）
+
+开始时有 227 条记录“找到了学费页但没读出数字”（包括沿用主校原因的分校区）。全部逐所打开处理后：
+
+| 去向 | 记录 |
+|---|---|
+| 拿到学费（含沿用主校学费的分校区 22 条） | 107 |
+| 文字说明收费规则（含 1 个分校区） | 14 |
+| 声明免学费 | 2 |
+| 确认不在网上公布 | 63 |
+| 确认没有学费页 | 36 |
+| 网址指向别的内容、只有课程费用或只有 2023 年前的表 | 5 |
+
+拿到学费的 85 所主校里，41 所是 2027 年表、29 所 2026 年、8 所 2025 年、3 所 2024 年，4 所文件没写年份（`fee_year` 为空）。全国有答案的记录从 2,703 增加到 2,826。
+
+用到的读法：
+- **图片表格**：Wix 图片取原图地址；Issuu 翻页书在浏览器里找到页面图片（`image.isu.pub/<docid>/jpg/page_N.jpg`）；Flipsnack 打开播放器放大看；扫描件或程序打不开的 PDF 在浏览器里用 pdf.js 渲染成图再读。这些都记 `read_via` 和 `ocr_unconfirmed`。
+- **浏览器才能拿到的文字**：标签页里的表格（例如 Maarif 的 2027 和 2026 两个标签，只取当前显示的 2027 年那一个）和 PolicyConnect 文档，用 `save-browser-text.mjs` 存原文。
+- **按学期列出、没说一年几个学期的学费**：不自己乘，记 `described` 加 `per_term_unspecified`（Elonera、Vistara、Hills Montessori 等）。Atlantis Beach Baptist College 的表连按学期还是按年都没写，记 `described` 加 `custom`。
+- **不算公布**：OneDrive 或 SharePoint 文件下载要登录的（Lighthouse Christian College）、学费表链接 404 的（St Mary's Beaudesert）、只有 Feesable 估算器的（Faith Lutheran 记 `estimator_only`）。能在浏览器里公开打开的 SharePoint 文件照常看图读数（Our Lady of Mt Carmel Coorparoo）。
+
+### 只抓到首页的学校补查（2026-12-03）
+
+开始时有 141 条记录的爬虫只抓到首页（99 所主校加 42 个分校区）。做法分三步：先用脚本从首页往下走一层，每站最多 30 个子页，找学费链接；再试 `/fees`、`/school-fees` 等常见路径（一无所获）；脚本走不下去的站点在浏览器里看渲染后的菜单。ACARA 网址已失效的，用搜索找到现行官网再读。
+
+| 去向 | 记录 |
+|---|---|
+| 拿到学费（含 4 个有自己学费表的分校区，2 个沿用主校学费的分校区） | 29 |
+| 文字说明收费规则 | 1 |
+| 声明免学费 | 1 |
+| 首页加子页都没有学费页 | 88 |
+| 不在网上公布 | 9 |
+| 网址失效且查不到现行官网 | 10 |
+| 只有成人教育课程费或学前班费用 | 2 |
+| 学费页找到但没读（Canva 网站上的按钮指向一堆未命名的 SharePoint 文件） | 1 |
+
+拿到学费的 23 所主校里，20 所是 2027 年表、6 所 2026 年（含分校区），1 所没写年份。有答案的记录从 2,826 增加到 2,857。
+
+要点：
+- **爬虫走不下去的原因**多数是菜单由脚本生成，或学费表挂在第二层（St Philip's 各校区的“Fee Structure”页只有一个指向 PDF 的按钮，ACC 各校区的表格行名由脚本填入，Amity 是 React 页面）。
+- **分校区各有学费表的**直接给分校区记 `found`，不沿用主校：Amity 的 Auburn、Leppington、Illawarra 三个校区学费和兄弟姐妹折扣都不同；Temple Christian College 的 Paralowie 校区学费和主校相同，但兄弟姐妹折扣不同。
+- **改名或换域名的学校**：Gold Coast Christian College 现名 Graceview；MacKillop Catholic Regional College 现用 mackillop.vic.edu.au；St Elizabeth's Hocking、St Joseph's Mernda、St Mary's Coptic Orthodox College 都换了域名。这些都写在记录的 `notes` 里。
+- **两个数字对不上的**：Southern Cross Baptist Church Christian School 的招生手册先说全额学费 $4,179，表里第一个孩子又是 $4,387.95，记 `described` 并照抄两个数。
+- 缺失原因脚本新增一条规则：说明里写“adult education course fees”的归入“只有海外生、学前班或课程费用”。
+
+### 失效网址的学校补查（2026-12-03）
+
+开始时有 81 条记录的网址打不开、被拦截，或 ACARA 登记的网址属于别的学校（56 所主校加 25 个分校区）。做法：先按校名猜常见的新域名（去掉 `www`、换成 `.wa.edu.au` 或 schoolzineplus 子域名）直接试；猜不中的用网络搜索找现行官网；程序请求被拦（403）的在浏览器里正常打开读取，不绕过任何人机验证。
+
+| 去向 | 记录 |
+|---|---|
+| 拿到学费（17 所主校，加 1 个沿用主校学费的分校区） | 18 |
+| 文字说明收费规则（St Bernard's Kojonup：天主教西澳低收费项目，学费封顶 $300，未写年份） | 1 |
+| 找到现行官网，但网站上没有学费表（含 13 个跟随主校的分校区） | 25 |
+| 仍然打不开或查不到现行官网 | 37 |
+
+拿到学费的 17 所里，8 所是 2027 年表、9 所 2026 年。有答案的记录从 2,857 增加到 2,876。
+
+要点：
+- **ACARA 网址属于另一州同名学校**的有三所：昆州 St Mary MacKillop Birkdale 和 Our Lady of Lourdes Sunnybank 登记的是新州同名学校的网站，塔州 Our Lady of Lourdes Devonport 登记的是新州 Seven Hills 的。三所都找到了自己的网站和学费表。
+- **换域名的**：Melbourne Montessori School 的两个校区现在是 Melbourne Montessori College（mmc.vic.edu.au）；Hurstbridge Learning Co-op 现用 learningcooperative.vic.edu.au；Catholic Regional College North Keilor 现用 crcnk.vic.edu.au；Calderwood Christian School 现用 calderwood.nsw.edu.au；西澳几所天主教小学换到了 schoolzineplus 子域名或去掉了 `web.` 前缀。新网址都写在记录的 `notes` 里。
+- **同名不同校**：ggs.wa.edu.au 是 Guildford Grammar，不是 Geraldton Grammar，没有采用。
+- **找到官网但没有学费的**写成“No fee schedule on the school site (now …)”，缺失原因从“网址失效”改归“全站没有学费页”；仍然查不到的保留“no current domain was found”。
+- Bethany Christian School（南澳）对程序请求返回 403，在浏览器里正常打开就能读，学费原文用 `save-browser-text.mjs` 存证。第 6 节南澳那一段写它“要过人机验证”，那是当时的情况。
+
+### 中学试点记录（2026-11-14）
+
+ACARA 把分校区单列成记录（多数不是独立招生的学校，例如 MLC 的音乐中心、Ravenswood 的寄宿楼），下表把它们并入主校后计数：
+
+| 范围 | ACARA 记录 | 独立学校 | 拿到学费 | 天主教 | 独立学校（sector） |
+|---|---|---|---|---|---|
+| 悉尼带中学的私校 | 295 | 238 | 171（72%） | 66 / 69 | 105 / 169 |
+| 新州其他地区 | 242 | 185 | 105（57%） | 33 / 56 | 72 / 129 |
+| 墨尔本带中学的私校 | 378 | 197 | 111（56%） | 42 / 62 | 69 / 135 |
+| 昆士兰带中学的私校 | 394 | 298 | 158（53%） | 71 / 105 | 87 / 193 |
+| 西澳带中学的私校 | 246 | 166 | 75（45%） | 22 / 43 | 53 / 123 |
+
+当时全澳 3,794 条私校记录里：781 所拿到了学费，140 个分校区显示主校的学费，799 条查过但没拿到（其中 331 个是主校没有学费的分校区），2,074 条还没查。
+
+**按家庭第几个孩子分档的学费表**各州都很常见，一律读“第一个孩子”那一档，后面孩子的折扣写进 `basis`。只有表里根本没有单人一行的（例如只列“一个小学生加一个中学生”这类家庭组合）才记为读不出来。
+
+**2026-11-14 复查“读不出来”的学校：**证据卡片的兜底规则原先只认 `$1,770` 这种带千位逗号的金额，`$1770.00` 或只在表头写一次 `$` 的表都被显示成“没有金额”，272 所里有 179 所其实已经抓到了能读的文字。修好卡片后补读了 95 所；另有 10 所的学费 PDF 是纯图片，用 OCR 转成文字存进原文目录，其中 4 所读出了学费，每个数都对照过渲染出来的页面图（`fees.read_via` 记明）。用浏览器渲染脚本加载的学费页没有多出任何金额，这条路不再试。仍读不出来的学校，状态表的 `fee_pages` 字段存着学费页链接，方便人工核对。
+
+没拿到的主要原因：学费在图片 PDF 或脚本渲染的表格里读不出来；页面上没有学费；网站拒绝程序访问；ACARA 里的网址已失效。墨尔本天主教教区（MACS）没有可以批量导入的统一来源；Wollongong 教区页面上的“预估年费”没写年份，且低于其学校自己公布的 2026 年数字，不采用（各校自己的 Drive 文件见上一节）。
+
+最初“ACARA 没有网址”的 60 所里，57 所是分校区，按 `rolled_school_id` 归到主校；Leppington Anglican College（lac.nsw.edu.au）和 Marsden Park Anglican College（mpac.nsw.edu.au）按域名找到并核对了首页标题；Oasis College Surry Hills 查不到。
+
+## 7. 进度、维护与待办
+
+### 各州当前进度（2026-12-03）
+
+下表由 `node scripts/fees-tools/gap-report.mjs` 生成（加州名参数如 `VIC` 可看该州每条原因的原始说明）。“有答案”包括：拿到学费（`found`）、文字说明收费规则（`described`）、声明免学费（`fee_free`），以及沿用主校学费的分校区。没答案的分校区按主校的原因归类。
+
 | 州 | 私校记录 | 有答案 | 缺失 | 不用再追 | 值得跟进 |
 |---|---|---|---|---|---|
 | NSW | 1,207 | 995（82.4%） | 212 | 193 | 19 |
