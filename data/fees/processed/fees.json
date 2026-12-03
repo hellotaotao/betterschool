@@ -315,7 +315,7 @@
   "40009": {
    "school_name": "Our Lady of Lourdes Catholic School",
    "website": "http://www.ololshills.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.ololshills.catholic.edu.au/enrolment/school-fees",
@@ -325,7 +325,29 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "The website listed by ACARA (ololshills.catholic.edu.au) belongs to Our Lady of Lourdes, Seven Hills, NSW, not this Devonport school; no fee page for the Tasmanian school was found."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 2410
+     }
+    ],
+    "other_compulsory": "Capital levy $335 per family",
+    "source": "school_website",
+    "source_url": "https://olol.tas.edu.au/uploads/4/8/8/7/48873053/schedule_of_fees_2027.pdf",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 335
+     }
+    ],
+    "sibling": "Tasmanian Catholic family discount: 10% off tuition for each child with 3 children enrolled, 20% with 4, 30% with 5 or more.",
+    "notes": "The ACARA-listed site belongs to Our Lady of Lourdes, Seven Hills NSW; the current domain is olol.tas.edu.au."
+   }
   },
   "40010": {
    "school_name": "Our Lady of Mercy Catholic School",
@@ -3667,13 +3689,37 @@
   "40387": {
    "school_name": "Learning Co-Operative School",
    "website": "http://www.hurstbridgelearningcoop.vic.edu.au/",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 404"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "fee per child per term, four terms (materials, excursions, camps, music, swimming and gymnastics included)",
+    "by_year": [
+     {
+      "years": "P-5",
+      "per_term": 367,
+      "terms": 4
+     }
+    ],
+    "other_compulsory": "Camps and excursion fee $150 per child per year",
+    "source": "school_website",
+    "source_url": "https://www.learningcooperative.vic.edu.au/_files/ugd/a84405_3b5ec69e4aef4eaebba55cdd6d35f2f5.pdf",
+    "components": [
+     {
+      "name": "Camps and Excursion Fee",
+      "unit": "per_student",
+      "amount": 150
+     }
+    ],
+    "sibling": "Discount: 10% for the second child, 50% for the third and later.",
+    "notes": "Health Care Card holders pay $270 per child per term and no camps fee. The ACARA-listed domain (hurstbridgelearningcoop.vic.edu.au) returns 404; the current domain is learningcooperative.vic.edu.au."
    }
   },
   "40388": {
@@ -5168,14 +5214,15 @@
   "40832": {
    "school_name": "Lindfield Montessori Preschool",
    "website": "https://www.lindfieldmontessori.nsw.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ENOTFOUND"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "40834": {
    "school_name": "Banksia Montessori School",
@@ -5407,26 +5454,28 @@
   "40850": {
    "school_name": "Farmhouse Montessori School",
    "website": "http://farmhousemontessori.org.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ENOTFOUND"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "40852": {
    "school_name": "Geraldton Flexible School",
    "website": "http://youthplus.edu.au/geraldton-flc",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "CERT_HAS_EXPIRED"
-   }
+   },
+   "note": "The listed Youth+ page no longer exists and no current domain for the centre was found (checked 2026-12-03)."
   },
   "40854": {
    "school_name": "Cranbrook Junior School",
@@ -18470,7 +18519,7 @@
     "errors": 3,
     "home_error": "ENOTFOUND"
    },
-   "note": "The listed address does not resolve and no current domain was found."
+   "note": "The listed address does not resolve and no current domain was found; Catholic Schools Broken Bay publishes no per-school fees (checked 2026-12-03)."
   },
   "43233": {
    "school_name": "St Bernard's Catholic Primary School",
@@ -36976,14 +37025,15 @@
   "43739": {
    "school_name": "Thomas More Christian Montessori School",
    "website": "http://begamontessori.nsw.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ECONNREFUSED"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "43740": {
    "school_name": "Giant Steps Sydney",
@@ -37840,14 +37890,61 @@
   "43770": {
    "school_name": "Calderwood Christian School",
    "website": "http://www.calderwoodcs.nsw.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 1
    },
    "fee_pages": [],
-   "note": "The listed domain now redirects to an unrelated marketing site."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (all inclusive: textbooks, laptop from Year 7, excursions, camps)",
+    "by_year": [
+     {
+      "years": "K-2",
+      "tuition": 6700,
+      "child_2": 4860,
+      "child_3": 3020,
+      "child_4": 1340
+     },
+     {
+      "years": "3-6",
+      "tuition": 6910,
+      "child_2": 5010,
+      "child_3": 3110,
+      "child_4": 1380
+     },
+     {
+      "years": "7-8",
+      "tuition": 8250,
+      "child_2": 5980,
+      "child_3": 3710,
+      "child_4": 1650
+     },
+     {
+      "years": "9-10",
+      "tuition": 8540,
+      "child_2": 6190,
+      "child_3": 3840,
+      "child_4": 1710
+     },
+     {
+      "years": "11-12",
+      "tuition": 9480,
+      "child_2": 6870,
+      "child_3": 4270,
+      "child_4": 1900
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.calderwood.nsw.edu.au/documents/124/2027_School_Fee_Schedule_Calderwood_v2.pdf",
+    "sibling": "Columns are the first, second, third and fourth child; fifth and later children are not charged.",
+    "notes": "5% discount if paid in full by 1 December 2026. Enrolment acceptance fee $500, credited to the first year. The listed domain (calderwoodcs.nsw.edu.au) redirects to an unrelated site; the current domain is calderwood.nsw.edu.au."
+   }
   },
   "43771": {
    "school_name": "Summerland Christian College",
@@ -37984,7 +38081,7 @@
     "pages": 3,
     "errors": 2
    },
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now nextsenseschool.edu.au); enrolment starts with an eligibility enquiry and no amounts are published (checked 2026-12-03)."
   },
   "43777": {
    "school_name": "Moama Anglican Grammar School",
@@ -38224,7 +38321,7 @@
     "errors": 0
    },
    "fee_pages": [],
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now unitygrammar.nsw.edu.au); its enrolment pages publish no amounts (checked 2026-12-03)."
   },
   "43783": {
    "school_name": "Tyndale Christian School",
@@ -39557,7 +39654,7 @@
     "https://scots.college/wp-content/uploads/General-Tuition-and-Boarding-Bursaries-2026.pdf",
     "https://scots.college/wp-content/uploads/General-Tuition-and-Boarding-Bursaries_2023_Updated.pdf"
    ],
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now scots.college); its enrolment and FAQ pages publish no amounts (checked 2026-12-03)."
   },
   "43822": {
    "school_name": "OneSchool Global NSW - Armidale",
@@ -44495,7 +44592,7 @@
     "pages": 3,
     "errors": 2
    },
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now nextsenseschool.edu.au); enrolment starts with an eligibility enquiry and no amounts are published (checked 2026-12-03)."
   },
   "43956": {
    "school_name": "Elonera Montessori School",
@@ -45843,14 +45940,15 @@
   "43990": {
    "school_name": "Richard Johnson Anglican College",
    "website": "http://www.rjas.nsw.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 525"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The school site (rjas.nsw.edu.au) fails with an SSL handshake error in every browser request; no other current domain was found (checked 2026-12-03)."
   },
   "43993": {
    "school_name": "Coast Christian School",
@@ -46214,7 +46312,7 @@
     "pages": 3,
     "errors": 2
    },
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now nextsenseschool.edu.au); enrolment starts with an eligibility enquiry and no amounts are published (checked 2026-12-03)."
   },
   "44005": {
    "school_name": "The King's School, Tudor House",
@@ -49654,14 +49752,15 @@
   "45727": {
    "school_name": "St Joseph's School",
    "website": "http://www.sjcollingwood.catholic.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "CERT_HAS_EXPIRED"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "45728": {
    "school_name": "St Mary's School",
@@ -56462,14 +56561,15 @@
   "46026": {
    "school_name": "Holy Saviour Parish School",
    "website": "https://www.hsvs.catholic.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "UND_ERR_CONNECT_TIMEOUT"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "46027": {
    "school_name": "St Clare's School",
@@ -57298,14 +57398,52 @@
   "46064": {
    "school_name": "Catholic Regional College North Keilor",
    "website": "http://www.crcnk.com.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "crawl": {
     "pages": 1,
     "errors": 0
    },
    "fee_pages": [],
-   "note": "The listed address (crcnk.com.au) now belongs to an unrelated Keilor community site; no current domain was found."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds the composite levy and laptop levy",
+    "by_year": [
+     {
+      "years": "7",
+      "tuition": 6240,
+      "total": 8120
+     },
+     {
+      "years": "8",
+      "tuition": 6240,
+      "total": 7840
+     },
+     {
+      "years": "9",
+      "tuition": 6240,
+      "total": 8280
+     },
+     {
+      "years": "10",
+      "tuition": 6240,
+      "total": 7760
+     }
+    ],
+    "other_compulsory": "Composite levy $980-$1,520 and laptop levy $530-$660 per student, included in the total; capital development levy $360 per family",
+    "source": "school_website",
+    "source_url": "https://media.digistormhosting.com.au/crcnk-au-vic-770-website-2025/content/Schedule-of-Fees-Levies-2027.pdf?v=1791953669",
+    "components": [
+     {
+      "name": "Capital Development Levy",
+      "unit": "per_family",
+      "amount": 360
+     }
+    ],
+    "sibling": "$400 discount per student when siblings attend a Catholic Regional College Federation school.",
+    "notes": "Early payment discount of $200 per student. The ACARA-listed domain (crcnk.com.au) now belongs to an unrelated site; the current domain is crcnk.vic.edu.au."
+   }
   },
   "46065": {
    "school_name": "St Bernadette's Catholic Primary School",
@@ -62713,14 +62851,49 @@
   "46244": {
    "school_name": "Melbourne Montessori College - Caulfield South Campus",
    "website": "http://www.mms.vic.edu.au/",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-20",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (both campuses)",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 19430
+     },
+     {
+      "years": "1-3",
+      "tuition": 19430
+     },
+     {
+      "years": "4-6",
+      "tuition": 19430
+     },
+     {
+      "years": "7-8",
+      "tuition": 26930
+     },
+     {
+      "years": "9-10",
+      "tuition": 26930
+     },
+     {
+      "years": "11-12",
+      "tuition": 27950
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://mmc.vic.edu.au/wp-content/uploads/2026/10/2027-mmc-fee-schedule-and-business-regulations-3.pdf",
+    "notes": "3.5% early payment discount on the annual invoice. Acceptance fee $2,000 per student. Voluntary building fund donation suggested at $1,000 per child. Sibling discounts apply to tuition; rates are not in the schedule. The ACARA-listed domain (mms.vic.edu.au) no longer resolves; the college is now at mmc.vic.edu.au."
+   }
   },
   "46245": {
    "school_name": "North-Eastern Montessori School",
@@ -66317,7 +66490,7 @@
   "46357": {
    "school_name": "Freshwater Creek Steiner School",
    "website": "http://www.fwcss.com.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-12-01",
    "fee_pages": [],
    "crawl": {
@@ -66325,7 +66498,45 @@
     "errors": 1,
     "home_error": "HTTP 403"
    },
-   "note": "The listed domain now hosts unrelated content; no current domain for the school was found."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student",
+    "by_year": [
+     {
+      "years": "P",
+      "tuition": 8585
+     },
+     {
+      "years": "1-2",
+      "tuition": 8709
+     },
+     {
+      "years": "3",
+      "tuition": 9696
+     },
+     {
+      "years": "4",
+      "tuition": 9882
+     },
+     {
+      "years": "5-6",
+      "tuition": 10022
+     }
+    ],
+    "other_compulsory": "Site maintenance levy $776 per year (primary school)",
+    "source": "school_website",
+    "source_url": "https://fwcss.vic.edu.au/s/2027-Fees-Schedule.pdf",
+    "components": [
+     {
+      "name": "Site Maintenance Levy",
+      "unit": "per_student",
+      "amount": 776
+     }
+    ],
+    "sibling": "Tuition discount: 20% second child, 30% third, fourth and later free.",
+    "notes": "4.5% discount for tuition paid in full by 15 February 2027; concession card holders 25% off. Enrolment bond $2,000 (Prep-6). The ACARA-listed domain (fwcss.com.au) now hosts unrelated content; the current domain is fwcss.vic.edu.au."
+   }
   },
   "46358": {
    "school_name": "Global Village Learning",
@@ -67375,7 +67586,7 @@
   "47652": {
    "school_name": "St Mary MacKillop Primary School",
    "website": "http://www.mackilloppenrith.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.mackilloppenrith.catholic.edu.au/enrolment/school-fees",
@@ -67385,7 +67596,50 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "The website ACARA lists belongs to a New South Wales school of the same name; its fees are not this school's."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); tiered: 2 children $2,200, 3 children $2,350, 4 or more $2,500",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2050
+     }
+    ],
+    "other_compulsory": "Capital fee $550 per family; student levy $590-$1,200 per child by year",
+    "source": "school_website",
+    "source_url": "https://stmmb.catholic.edu.au/parents/school-fees/",
+    "components": [
+     {
+      "name": "Capital Fee",
+      "unit": "per_family",
+      "amount": 550
+     },
+     {
+      "name": "Student Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P-2",
+        "amount": 590
+       },
+       {
+        "years": "3",
+        "amount": 950
+       },
+       {
+        "years": "4",
+        "amount": 1100
+       },
+       {
+        "years": "5-6",
+        "amount": 1200
+       }
+      ]
+     }
+    ],
+    "notes": "The ACARA-listed site belongs to St Mary MacKillop, Penrith NSW; the current domain is stmmb.catholic.edu.au."
+   }
   },
   "47653": {
    "school_name": "Southern Cross Catholic College",
@@ -68286,7 +68540,7 @@
   "47686": {
    "school_name": "Our Lady of Lourdes Primary School",
    "website": "http://www.ololbhills.catholic.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-20",
    "fee_pages": [
     "https://www.ololbhills.catholic.edu.au/enrolment/school-fees",
@@ -68296,7 +68550,77 @@
     "pages": 8,
     "errors": 0
    },
-   "note": "The website ACARA lists belongs to a New South Wales school of the same name; its fees are not this school's."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); tiered: 2 children $3,276, 3 children $4,096, 4 children $4,504",
+    "by_year": [
+     {
+      "years": "P-6",
+      "tuition": 2048
+     }
+    ],
+    "other_compulsory": "P&F levy $165 and capital levy $660 per family; student levy $470-$800 and camp levy $130-$400 per child by year",
+    "source": "school_website",
+    "source_url": "https://www.ourladyoflourdes.qld.edu.au/ArticleDocuments/1133/2026%20School%20Fees%20and%20Levies.pdf?Embed=Y",
+    "components": [
+     {
+      "name": "Parents & Friends Levy",
+      "unit": "per_family",
+      "amount": 165
+     },
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 660
+     },
+     {
+      "name": "Student Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "P",
+        "amount": 470
+       },
+       {
+        "years": "1-2",
+        "amount": 530
+       },
+       {
+        "years": "3",
+        "amount": 600
+       },
+       {
+        "years": "4",
+        "amount": 700
+       },
+       {
+        "years": "5-6",
+        "amount": 800
+       }
+      ]
+     },
+     {
+      "name": "Camp Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "4",
+        "amount": 130
+       },
+       {
+        "years": "5",
+        "amount": 330
+       },
+       {
+        "years": "6",
+        "amount": 400
+       }
+      ]
+     }
+    ],
+    "notes": "The ACARA-listed site belongs to Our Lady of Lourdes, Baulkham Hills NSW; the current domain is ourladyoflourdes.qld.edu.au."
+   }
   },
   "47687": {
    "school_name": "Our Lady of Mount Carmel School",
@@ -84224,14 +84548,97 @@
   "48860": {
    "school_name": "St Joseph's College",
    "website": "http://web.sjc-albany.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ENOTFOUND"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds amenities, levies, subject fees, camps and text hire per student (family levies extra)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 892,
+      "total": 1080
+     },
+     {
+      "years": "PP-2",
+      "tuition": 1785,
+      "total": 2346
+     },
+     {
+      "years": "3-4",
+      "tuition": 1785,
+      "total": 2378
+     },
+     {
+      "years": "5",
+      "tuition": 1785,
+      "total": 2355
+     },
+     {
+      "years": "6",
+      "tuition": 1785,
+      "total": 2470
+     },
+     {
+      "years": "7",
+      "tuition": 2490,
+      "total": 3499
+     },
+     {
+      "years": "8",
+      "tuition": 2490,
+      "total": 3936
+     },
+     {
+      "years": "9",
+      "tuition": 2490,
+      "total": 3615
+     },
+     {
+      "years": "10",
+      "tuition": 2843,
+      "total": 4177
+     },
+     {
+      "years": "11",
+      "tuition": 2843,
+      "total": 4291
+     },
+     {
+      "years": "12",
+      "tuition": 2843,
+      "total": 4575
+     }
+    ],
+    "other_compulsory": "Family levies $272 (Kindergarten) or $455 (Pre-Primary to Year 12), once per family",
+    "source": "school_website",
+    "source_url": "https://www.sjc.wa.edu.au/docs/SchoolFees2026.pdf",
+    "components": [
+     {
+      "name": "Family Levies",
+      "unit": "per_family",
+      "by_year": [
+       {
+        "years": "K",
+        "amount": 272
+       },
+       {
+        "years": "PP-12",
+        "amount": 455
+       }
+      ]
+     }
+    ],
+    "sibling": "Discount on compulsory fees and charges: 20% second child, 40% third, 100% fourth and later.",
+    "notes": "Health Care Card holders pay lower tuition. The ACARA-listed address (web.sjc-albany.wa.edu.au) no longer resolves; the current domain is sjc.wa.edu.au."
+   }
   },
   "48861": {
    "school_name": "St Benedict's School",
@@ -84714,37 +85121,137 @@
   "48874": {
    "school_name": "St Mary's Catholic School",
    "website": "http://www.stmarysbbk.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student, first child",
+    "by_year": [
+     {
+      "years": "PP-6",
+      "tuition": 350,
+      "child_2": 280,
+      "child_3": 210
+     },
+     {
+      "years": "K",
+      "tuition": 150
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Building levy $105 per family",
+    "source": "school_website",
+    "source_url": "https://stmarysbbk.wa.edu.au/_file/media/64/2026_schools_fees_.pdf",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 105
+     }
+    ],
+    "sibling": "Pre-Primary to Year 6 columns are the first, second (20% off), third child (40% off); the fourth child is free.",
+    "notes": "3-year-old program $25 per day, billed termly. The ACARA-listed address (www.stmarysbbk.wa.edu.au) does not resolve; the current site is stmarysbbk.wa.edu.au without www."
    }
   },
   "48875": {
    "school_name": "St Brigid's School",
    "website": "http://www.stbrigidsbt.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total adds per-student levies (building levy and P&F levy per family extra)",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 350,
+      "total": 565
+     },
+     {
+      "years": "PP",
+      "tuition": 350,
+      "total": 565
+     },
+     {
+      "years": "1-3",
+      "tuition": 350,
+      "total": 590
+     },
+     {
+      "years": "4",
+      "tuition": 350,
+      "total": 615
+     },
+     {
+      "years": "5",
+      "tuition": 350,
+      "total": 865
+     },
+     {
+      "years": "6",
+      "tuition": 350,
+      "total": 1015
+     }
+    ],
+    "other_compulsory": "Building levy $105 and P&F levy $30 per family",
+    "source": "school_website",
+    "source_url": "https://stbrigidsbt.schoolzineplus.com/_file/media/2242/schedule_of_fees_2026.pdf",
+    "components": [
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 105
+     },
+     {
+      "name": "P&F Levy",
+      "unit": "per_family",
+      "amount": 30
+     }
+    ],
+    "sibling": "Tuition discount: 20% for the second child, 40% for the third.",
+    "notes": "The ACARA-listed address no longer resolves; the current domain is stbrigidsbt.schoolzineplus.com."
    }
   },
   "48876": {
    "school_name": "St Michael's Catholic Primary School",
    "website": "http://web.stmichbruns.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "annual fee for a one-child family (tuition plus levies and charges); family totals: 2 children $3,485.60, 3 children $4,741.80, 4 children $5,355.60",
+    "by_year": [
+     {
+      "years": "PP-6",
+      "tuition": 1040,
+      "total": 2001
+     }
+    ],
+    "other_compulsory": "Building levy, amenities, IT charge, swimming, diary, year book and P&F levy included in the annual fee",
+    "source": "school_website",
+    "source_url": "https://stmichbruns.wa.edu.au/enrolment/fees/",
+    "notes": "Family tuition: 1 child $1,040, 2 children $1,872, 3 children $2,496, 4th child free. Kindergarten tuition is free; Kindy charges are listed separately. Concession card holders pay $350 tuition per family. The ACARA-listed address (web.stmichbruns.wa.edu.au) no longer resolves; the current domain is stmichbruns.wa.edu.au."
    }
   },
   "48877": {
@@ -84936,14 +85443,29 @@
   "48883": {
    "school_name": "Clontarf Aboriginal College",
    "website": "http://web.clontarf.wa.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
    },
-   "note": "The listed address shows only a default hosting page and no current domain was found."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "day school annual tuition per student ($375 per term)",
+    "by_year": [
+     {
+      "years": "7-12",
+      "tuition": 1500
+     }
+    ],
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://www.clontarf.wa.edu.au/wp-content/uploads/2025/12/2026-Fees-Charges.pdf",
+    "sibling": "Tuition discount: 20% second student, 30% third, no fees for the fourth.",
+    "notes": "Boarding is $7,521 per term; Abstudy support may be available. The ACARA-listed address (web.clontarf.wa.edu.au) shows only a default hosting page; the current domain is clontarf.wa.edu.au."
+   }
   },
   "48885": {
    "school_name": "St Brigid's School",
@@ -85715,14 +86237,22 @@
   "48908": {
    "school_name": "St Bernard's School",
    "website": "http://web.stbernards.wa.edu.au",
-   "status": "not_found",
+   "status": "described",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 1,
     "errors": 1
    },
-   "note": "The listed address shows only a default hosting page and no current domain was found."
+   "fees_description": {
+    "fee_year": null,
+    "year_note": "The school fee page does not state the year (checked 2026-12-03).",
+    "pricing_model": "custom",
+    "summary": "Under Catholic Education WA's Affordable Schools Project, annual fees are capped at $300 plus a $90 building levy for each student; sibling discounts apply.",
+    "source": "school_website",
+    "source_url": "https://stbernards.wa.edu.au/our-parents-school-fees/",
+    "notes": "The ACARA-listed address (web.stbernards.wa.edu.au) shows only a default hosting page; the current domain is stbernards.wa.edu.au."
+   }
   },
   "48909": {
    "school_name": "St Joseph's School",
@@ -85946,14 +86476,15 @@
   "48914": {
    "school_name": "Christ the King Catholic School",
    "website": "http://www.djarlom.wa.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "No fee schedule on the school site (now djarlom.wa.edu.au, without www); its enrolment page publishes no amounts (checked 2026-12-03)."
   },
   "48915": {
    "school_name": "Kearnan College",
@@ -87178,13 +87709,65 @@
   "48950": {
    "school_name": "St Kieran Catholic Primary School",
    "website": "https://www.stkieran.wa.edu.au/",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total for the first child adds per-student charges and the family levies",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 804,
+      "total": 1507
+     },
+     {
+      "years": "PP",
+      "tuition": 1340,
+      "total": 2475
+     },
+     {
+      "years": "1",
+      "tuition": 1340,
+      "total": 2475
+     },
+     {
+      "years": "2",
+      "tuition": 1340,
+      "total": 2748
+     },
+     {
+      "years": "3",
+      "tuition": 1340,
+      "total": 2752
+     },
+     {
+      "years": "4",
+      "tuition": 1340,
+      "total": 2755
+     },
+     {
+      "years": "5",
+      "tuition": 1340,
+      "total": 2837
+     },
+     {
+      "years": "6",
+      "tuition": 1340,
+      "total": 2975
+     }
+    ],
+    "other_compulsory": "Family levies $300 (Kindergarten) or $502 (Pre-Primary to Year 6), included in the first-child total",
+    "source": "school_website",
+    "source_url": "https://stkierancps.schoolzineplus.com/_file/media/3450/2026_fees.pdf",
+    "sibling": "Catholic Education WA sibling discount: 20% of tuition for the second child, 40% third, 100% fourth.",
+    "notes": "The ACARA-listed address no longer resolves; the current domain is stkierancps.schoolzineplus.com."
    }
   },
   "48951": {
@@ -88483,13 +89066,58 @@
   "48990": {
    "school_name": "St Simon Peter Catholic Primary School",
    "website": "http://www.ssp.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 500"
+   },
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; total includes per-student charges and, for the eldest child, the family levies",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 1197,
+      "total": 2292,
+      "child_2": 1561.8,
+      "child_3": 1250.6,
+      "child_4": 317
+     },
+     {
+      "years": "PP-3",
+      "tuition": 1995,
+      "total": 3293,
+      "child_2": 2212.2,
+      "child_3": 1710.4,
+      "child_4": 205
+     },
+     {
+      "years": "4-5",
+      "tuition": 1995,
+      "total": 3369,
+      "child_2": 2288.2,
+      "child_3": 1786.4,
+      "child_4": 281
+     },
+     {
+      "years": "6",
+      "tuition": 1995,
+      "total": 3826,
+      "child_2": 2745.2,
+      "child_3": 2243.4,
+      "child_4": 738
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Family levies included in the eldest child total",
+    "source": "school_website",
+    "source_url": "https://sspcpsoceanreef.schoolzineplus.com/_file/media/8502/2026_school_fees_and_charges.pdf",
+    "sibling": "Columns give the total for the eldest child, then the second, third and fourth child.",
+    "notes": "The ACARA-listed address no longer resolves; the current domain is sspcpsoceanreef.schoolzineplus.com."
    }
   },
   "48991": {
@@ -88685,14 +89313,15 @@
   "48996": {
    "school_name": "Ursula Frayne Catholic College",
    "website": "http://www.ursulafrayne.wa.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "UND_ERR_CONNECT_TIMEOUT"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "No fee schedule on the school site (now ufcc.wa.edu.au); its enrolment page lists only the application fee and campus enrolment fees (checked 2026-12-03)."
   },
   "48997": {
    "school_name": "Matthew Gibney Catholic Primary School",
@@ -90410,7 +91039,7 @@
     "errors": 2
    },
    "fee_pages": [],
-   "note": "The listed address does not resolve and no current domain was found."
+   "note": "No fee schedule on the school site (now kulkarriya.wa.edu.au, without www) (checked 2026-12-03)."
   },
   "49044": {
    "school_name": "The Japanese School in Perth",
@@ -91809,14 +92438,15 @@
   "49084": {
    "school_name": "Christian Aboriginal Parent-Directed School Kurrawang",
    "website": "http://capskurrawang.wa.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "HTTP 404"
-   }
+   },
+   "note": "The listed address returns 404 and no current domain was found (checked 2026-12-03)."
   },
   "49085": {
    "school_name": "Beechboro Christian School",
@@ -92347,14 +92977,15 @@
   "49098": {
    "school_name": "Yakanarra Community School",
    "website": "https://www.yakanarraschool.wa.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 404"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The listed address returns 404 and no current domain was found (checked 2026-12-03)."
   },
   "49099": {
    "school_name": "Purnululu Aboriginal Independent Community School",
@@ -92598,14 +93229,15 @@
   "49109": {
    "school_name": "Geraldton Grammar School",
    "website": "http://www.geraldtongrammarschool.com.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The listed address does not resolve and no current domain was found; ggs.wa.edu.au belongs to Guildford Grammar (checked 2026-12-03)."
   },
   "49110": {
    "school_name": "Quinns Baptist College",
@@ -93020,14 +93652,15 @@
   "49122": {
    "school_name": "Byford John Calvin School",
    "website": "https://portal.frsa.asn.au/frsa/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 502"
-   }
+   },
+   "note": "The listed address is a Free Reformed Schools association portal, and no current domain for the school was found (checked 2026-12-03)."
   },
   "49123": {
    "school_name": "Casa Mia Montessori Community School",
@@ -93657,13 +94290,54 @@
   "49147": {
    "school_name": "Blue Gum Montessori School",
    "website": "http://www.bgms.wa.edu.au",
-   "status": "unreachable",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "ECONNREFUSED"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student; annual resource levy per student added",
+    "by_year": [
+     {
+      "years": "K-PP",
+      "tuition": 11960
+     },
+     {
+      "years": "1-6",
+      "tuition": 11960
+     }
+    ],
+    "other_compulsory": "Resource levy $600 (Kindergarten, Pre-Primary) or $920 (Years 1-6) per student; building fund levy $750 per family",
+    "source": "school_website",
+    "source_url": "https://cdn.prod.website-files.com/6a5815cbdc77720ca6ac11a3/6af6f921ebfd0790827fc44c_2027%20-%20Business%20Arrangements%20and%20Fee%20Schedule%20with%20ELC%20Final.pdf",
+    "components": [
+     {
+      "name": "Resource Levy",
+      "unit": "per_student",
+      "by_year": [
+       {
+        "years": "K-PP",
+        "amount": 600
+       },
+       {
+        "years": "1-6",
+        "amount": 920
+       }
+      ]
+     },
+     {
+      "name": "Building Fund Levy",
+      "unit": "per_family",
+      "amount": 750
+     }
+    ],
+    "sibling": "Tuition discount: 15% second sibling, 20% third and later.",
+    "notes": "Enrolment fee on acceptance: $2,320 first child, $1,740 second, $1,160 third and later. Pre-Kindergarten (mornings, Monday to Thursday) is charged separately. The ACARA-listed domain (bgms.wa.edu.au) no longer resolves; the current domain is bluegummontessori.wa.edu.au."
    }
   },
   "49148": {
@@ -99626,13 +100300,45 @@
   "49847": {
    "school_name": "Bethany Christian School Incorporated",
    "website": "http://www.bethany.sa.edu.au",
-   "status": "blocked",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 1,
     "home_error": "HTTP 403"
+   },
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fee per student by family position",
+    "by_year": [
+     {
+      "years": "R-6",
+      "tuition": 3532,
+      "child_2": 2318,
+      "child_3": 1676,
+      "child_4": 0
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "School resource fee $295 per student; school magazine fee $33 per family",
+    "source": "school_website",
+    "source_url": "https://www.bethany.sa.edu.au/for-parents/fee-information",
+    "components": [
+     {
+      "name": "School Resource Fee",
+      "unit": "per_student",
+      "amount": 295
+     },
+     {
+      "name": "School Magazine Fee",
+      "unit": "per_family",
+      "amount": 33
+     }
+    ],
+    "sibling": "Columns are the first, second, third and fourth or later child.",
+    "notes": "School Card (low income) rates for 2027: $2,390 first child, $1,574 second, $1,132 third. 5% discount for paying the year in full by 5 March 2027. The site blocks scripted requests; the page was read in the browser."
    }
   },
   "49848": {
@@ -100297,14 +101003,15 @@
   "49865": {
    "school_name": "St John's Lutheran School",
    "website": "http://www.stjohns-eudunda.sa.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "ENOTFOUND"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "49866": {
    "school_name": "St Michael's Lutheran School, Hahndorf Inc",
@@ -102718,14 +103425,15 @@
   "50160": {
    "school_name": "Nyangatjatjara College",
    "website": "http://www.nyangatjatjaracollege.org.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "UND_ERR_CONNECT_TIMEOUT"
-   }
+   },
+   "note": "The listed address does not resolve and no current domain was found (checked 2026-12-03)."
   },
   "50161": {
    "school_name": "Yipirinya School",
@@ -102850,7 +103558,7 @@
     "errors": 3,
     "home_error": "ENOTFOUND"
    },
-   "note": "No fee schedule on the pages fetched from the school's current domain."
+   "note": "No fee schedule on the school site (now wcgs.nsw.edu.au); its enrolment page publishes no amounts (checked 2026-12-03)."
   },
   "50221": {
    "school_name": "St Mary MacKillop School",
@@ -103894,14 +104602,15 @@
   "50452": {
    "school_name": "Saints College - North Melbourne Campus",
    "website": "http://www.youthplus.edu.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-20",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "CERT_HAS_EXPIRED"
-   }
+   },
+   "note": "No fee schedule on the school site (now saintscollege.vic.edu.au); enrolments are handled individually and no amounts are published (checked 2026-12-03)."
   },
   "50453": {
    "school_name": "MacKillop Specialist School - Whittington",
@@ -103945,14 +104654,15 @@
   "50476": {
    "school_name": "St Joseph's Catholic Flexible School",
    "website": "http://www.youthplus.edu.au/st-josephs-catholic-flc-alice-springs",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "CERT_HAS_EXPIRED"
-   }
+   },
+   "note": "The listed Youth+ page no longer exists and no current domain for the centre was found (checked 2026-12-03)."
   },
   "50477": {
    "school_name": "MacKillop Catholic College",
@@ -105342,14 +106052,15 @@
   "50693": {
    "school_name": "Communicare Academy",
    "website": "http://www.communicare.wa.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ERR_TLS_CERT_ALTNAME_INVALID"
-   }
+   },
+   "note": "No fee schedule on the school site (now communicareacademy.wa.edu.au); its enrolments page publishes no amounts (checked 2026-12-03)."
   },
   "50694": {
    "school_name": "St Paul the Apostle Catholic Primary School",
@@ -107914,14 +108625,15 @@
   "52290": {
    "school_name": "St Francis Flexible Learning Centre",
    "website": "http://youthplus.edu.au/st-francis-hobart-flc/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-30",
    "fee_pages": [],
    "crawl": {
     "pages": 0,
     "errors": 3,
     "home_error": "CERT_HAS_EXPIRED"
-   }
+   },
+   "note": "The listed Youth+ page no longer exists and no current domain for the centre was found (checked 2026-12-03)."
   },
   "52291": {
    "school_name": "Scotch Oakburn College - Valley Campus",
@@ -109569,7 +110281,7 @@
     "pages": 1,
     "errors": 0
    },
-   "note": "The listed address is a Montessori Australia directory page that returns a server error; no current domain was found."
+   "note": "No fee schedule on the school site (now montessorinoosa.qld.edu.au); its tours and enrolments page publishes no amounts (checked 2026-12-03)."
   },
   "52445": {
    "school_name": "Arethusa College - Windsor Campus",
@@ -111537,14 +112249,15 @@
   "52716": {
    "school_name": "Sydney Science College",
    "website": "https://www.sydneysciencecollege.nsw.edu.au/",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ENOTFOUND"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The listed address does not resolve and no current domain was found; the only schedule found (2025) sits on an unofficial staging host (checked 2026-12-03)."
   },
   "52719": {
    "school_name": "Indie School Wagga - Kincaid",
@@ -115117,14 +115830,15 @@
   "53085": {
    "school_name": "Maam Giingana Gumbaynggirr",
    "website": "https://www.giinganaschool.org.au",
-   "status": "unreachable",
+   "status": "not_found",
    "checked": "2026-11-18",
    "crawl": {
     "pages": 0,
     "errors": 2,
     "home_error": "ENOTFOUND"
    },
-   "fee_pages": []
+   "fee_pages": [],
+   "note": "The listed address returns 404 and no current domain was found (checked 2026-12-03)."
   },
   "53088": {
    "school_name": "Holy Cross Catholic Primary School",
