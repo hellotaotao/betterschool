@@ -851,7 +851,7 @@
   "40026": {
    "school_name": "Star of the Sea Catholic College",
    "website": "http://www.starsea.tas.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://starsea.tas.edu.au/wp-content/uploads/2017/09/Fee-structure-2017.pdf",
@@ -861,7 +861,41 @@
     "pages": 5,
     "errors": 0
    },
-   "note": "Only a 2017 fee structure was found; no current schedule among the pages fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition fees and levies per student",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 1850
+     },
+     {
+      "years": "7-10",
+      "tuition": 2570
+     }
+    ],
+    "other_compulsory": "Capital levy $335 per family; camps $185 (Years 7-8), $325 (Year 9), $425 (Year 10)",
+    "source": "school_website",
+    "source_url": "https://starsea.tas.edu.au/wp-content/uploads/2026/11/Shedule-of-fees-2027.pdf",
+    "components": [
+     {
+      "name": "Capital Levy",
+      "unit": "per_family",
+      "amount": 335
+     }
+    ],
+    "notes": "5% early payment discount on capital levy and tuition paid within 30 days of invoice.",
+    "read_via": "fee table is an image inside the PDF; page rendered in the browser and read by eye",
+    "ocr_unconfirmed": [
+     1850,
+     2570,
+     335,
+     185,
+     325,
+     425
+    ]
+   }
   },
   "40027": {
    "school_name": "Stella Maris Catholic School",
@@ -32944,7 +32978,7 @@
   "43575": {
    "school_name": "St Mary's Catholic Primary School Dubbo",
    "website": "http://www.stmarysdubbo.catholic.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-14",
    "fee_pages": [
     "https://www.stmarysdubbo.catholic.edu.au/fee-schedule",
@@ -32956,7 +32990,54 @@
     "pages": 12,
     "errors": 0
    },
-   "note": "The only fee schedule published is for 2023."
+   "fees": {
+    "fee_year": 2025,
+    "billing_unit": "per_student",
+    "basis": "annual school fee per student, covering all compulsory and curriculum-based charges for the year group",
+    "by_year": [
+     {
+      "years": "K",
+      "total": 1763
+     },
+     {
+      "years": "1-3",
+      "total": 1817
+     },
+     {
+      "years": "4",
+      "total": 1917
+     },
+     {
+      "years": "5",
+      "total": 2244
+     },
+     {
+      "years": "6",
+      "total": 2277
+     }
+    ],
+    "other_compulsory": "Diocesan capital works levy $586 per family",
+    "source": "school_website",
+    "source_url": "https://www.stmarysdubbo.catholic.edu.au/_file/media/2148/fee_schedule_2025.pdf",
+    "components": [
+     {
+      "name": "Capital Works Levy",
+      "unit": "per_family",
+      "amount": 586
+     }
+    ],
+    "sibling": "School fee discount: 15% second child, 30% third, 45% fourth and later.",
+    "notes": "The newest schedule on the site is for 2025.",
+    "read_via": "fee table is an image inside the PDF; page rendered in the browser and read by eye",
+    "ocr_unconfirmed": [
+     1763,
+     1817,
+     1917,
+     2244,
+     2277,
+     586
+    ]
+   }
   },
   "43576": {
    "school_name": "St Laurence's Catholic Primary School Dubbo",
@@ -45193,18 +45274,110 @@
   "43973": {
    "school_name": "Galstaun College",
    "website": "https://www.galstaun.nsw.edu.au/",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-12",
    "crawl": {
     "pages": 12,
     "errors": 0
    },
-   "note": "The only fee statement published is for 2022.",
    "fee_pages": [
     "https://www.galstaun.nsw.edu.au/enrolments/fees/",
     "https://www.galstaun.nsw.edu.au/wp-content/uploads/2026-School-Fees-.pdf",
     "https://www.galstaun.nsw.edu.au/wp-content/uploads/2022-Statement-of-Fees.pdf"
-   ]
+   ],
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student (first child); total adds building fund, library fund and IT levies",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 5528,
+      "total": 6033,
+      "child_2": 4589,
+      "child_3": 3483,
+      "child_4": 550
+     },
+     {
+      "years": "1-2",
+      "tuition": 6298,
+      "total": 6863,
+      "child_2": 5227,
+      "child_3": 3967,
+      "child_4": 550
+     },
+     {
+      "years": "3-4",
+      "tuition": 6470,
+      "total": 7035,
+      "child_2": 5370,
+      "child_3": 4076,
+      "child_4": 550
+     },
+     {
+      "years": "5-6",
+      "tuition": 6614,
+      "total": 7179,
+      "child_2": 5490,
+      "child_3": 4167,
+      "child_4": 550
+     },
+     {
+      "years": "7",
+      "tuition": 7030,
+      "total": 7775,
+      "child_2": 5835,
+      "child_3": 4429,
+      "child_4": 550
+     },
+     {
+      "years": "8",
+      "tuition": 7410,
+      "total": 8155,
+      "child_2": 6150,
+      "child_3": 4668,
+      "child_4": 550
+     },
+     {
+      "years": "9",
+      "tuition": 7570,
+      "total": 8315,
+      "child_2": 6284,
+      "child_3": 4769,
+      "child_4": 550
+     },
+     {
+      "years": "10",
+      "tuition": 7747,
+      "total": 8492,
+      "child_2": 6430,
+      "child_3": 4881,
+      "child_4": 550
+     },
+     {
+      "years": "11",
+      "tuition": 7542,
+      "total": 8287,
+      "child_2": 6260,
+      "child_3": 4752,
+      "child_4": 550
+     },
+     {
+      "years": "12",
+      "tuition": 8084,
+      "total": 8829,
+      "child_2": 6709,
+      "child_3": 5093,
+      "child_4": 550
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Building fund, library fund and IT levies per student, included in the total",
+    "source": "school_website",
+    "source_url": "https://www.galstaun.nsw.edu.au/wp-content/uploads/2026-School-Fees-.pdf",
+    "sibling": "Second, third and fourth child columns are tuition only.",
+    "notes": "Reception is read as Kindergarten; the Transition year is a preschool program. International students pay separate rates."
+   }
   },
   "43974": {
    "school_name": "Hawkesbury Independent School",
@@ -85540,7 +85713,7 @@
   "48888": {
    "school_name": "Holy Rosary School",
    "website": "http://www.hrsderby.wa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://hrsderby.wa.edu.au/school-fees-and-fee-assistance/",
@@ -85551,7 +85724,43 @@
     "pages": 7,
     "errors": 0
    },
-   "note": "The 2026 fee schedule is named on the site, but the only figures found are from 2022."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student, first child",
+    "by_year": [
+     {
+      "years": "K",
+      "tuition": 420,
+      "child_2": 336,
+      "child_3": 252
+     },
+     {
+      "years": "PP-6",
+      "tuition": 600,
+      "child_2": 480,
+      "child_3": 360
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": "Amenities $200 per student (second child $160, third $120); incursions and excursions $20 per student; building levy $105 per family",
+    "source": "school_website",
+    "source_url": "https://hrsderby.wa.edu.au/wp-content/uploads/2026/02/2026SchoolFeeSchedule-2.pdf",
+    "components": [
+     {
+      "name": "Amenities",
+      "unit": "per_student",
+      "amount": 200
+     },
+     {
+      "name": "Building Levy",
+      "unit": "per_family",
+      "amount": 105
+     }
+    ],
+    "sibling": "Columns are the first, second and third child; no additional fee for the fourth child.",
+    "notes": "Concession card holders pay $350 tuition. 10% discount on tuition paid in full within two weeks. 3-year-old kindergarten $40 per day."
+   }
   },
   "48889": {
    "school_name": "Our Lady's Assumption School",
@@ -100282,7 +100491,7 @@
   "49846": {
    "school_name": "Hope Christian College",
    "website": "http://www.hopecc.sa.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.hopecc.sa.edu.au/fees/",
@@ -100295,7 +100504,44 @@
     "pages": 15,
     "errors": 0
    },
-   "note": "Only a 2017 fee document was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2027,
+    "billing_unit": "per_student",
+    "basis": "annual tuition per student, all-inclusive (excursions, camps, workbooks, levies, textbook and laptop loan)",
+    "by_year": [
+     {
+      "years": "R-2",
+      "tuition": 3790,
+      "child_2": 3411
+     },
+     {
+      "years": "3-6",
+      "tuition": 4230,
+      "child_2": 3807
+     },
+     {
+      "years": "7",
+      "tuition": 4940,
+      "child_2": 4446
+     },
+     {
+      "years": "8-9",
+      "tuition": 5790,
+      "child_2": 5211
+     },
+     {
+      "years": "10-12",
+      "tuition": 6560,
+      "child_2": 5904
+     }
+    ],
+    "sibling_amounts_basis": "per_child",
+    "other_compulsory": null,
+    "source": "school_website",
+    "source_url": "https://fees.ccmschools.app/hope/",
+    "sibling": "Second child 10% off; third and later children are not charged.",
+    "notes": "5% discount for paying in full by 22 January 2027. School Card holders receive 35% off tuition. The college fee page now links to this Christian Community Ministries fee schedule."
+   }
   },
   "49847": {
    "school_name": "Bethany Christian School Incorporated",
@@ -101335,7 +101581,7 @@
   "49958": {
    "school_name": "Holy Spirit Primary School",
    "website": "http://www.holyspirit.act.edu.au",
-   "status": "not_found",
+   "status": "found",
    "checked": "2026-11-30",
    "fee_pages": [
     "https://www.holyspirit.act.edu.au/school-fees",
@@ -101346,7 +101592,36 @@
     "pages": 10,
     "errors": 0
    },
-   "note": "Only a 2019 fee schedule was found; no current figures among the pages fetched."
+   "fees": {
+    "fee_year": 2026,
+    "billing_unit": "per_family",
+    "basis": "one-child family, annual family fee (charged per family, not per child); one primary child, no secondary students; tuition and all school-based levies included",
+    "by_year": [
+     {
+      "years": "K-6",
+      "tuition": 4493
+     }
+    ],
+    "other_compulsory": "Facilities levy $625 per family in 2026",
+    "source": "school_website",
+    "source_url": "https://hscpsnicholls.schoolzineplus.com/_file/media/1723/school_fees_2026.pdf",
+    "components": [
+     {
+      "name": "Facilities Levy",
+      "unit": "per_family",
+      "amount": 625
+     }
+    ],
+    "sibling": "Annual family charge by number of primary children (no secondary students): 2 children $6,713, 3 children $8,087, 4 children $8,966, 5 children $9,885. Lower amounts apply when the family also has students at Catholic secondary schools.",
+    "read_via": "fee table is an image inside the PDF; page rendered in the browser and read by eye",
+    "ocr_unconfirmed": [
+     4493,
+     6713,
+     8087,
+     8966,
+     9885
+    ]
+   }
   },
   "49959": {
    "school_name": "Holy Trinity Primary School",
